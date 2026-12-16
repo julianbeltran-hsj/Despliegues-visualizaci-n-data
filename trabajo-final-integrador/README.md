@@ -23,6 +23,8 @@ Las ventas netas subieron 6,3 % en 2024, pero el crecimiento real (descontando 5
 
 Los datos de MercaHogar son simulados (`generador/generar_fuentes.py`, semilla fija). La inflación es real.
 
+**Modelo de datos:** diagrama del modelo estrella en [`modelo/README.md`](modelo/README.md).
+
 ## Estructura
 
 ```
@@ -31,7 +33,7 @@ trabajo-final-integrador/
 ├── generador/                 crea las fuentes simuladas
 ├── fuentes/                   las 5 fuentes crudas
 ├── etl/                       extracción, limpieza, sentimiento y modelo estrella
-├── modelo/                    tablas CSV del modelo estrella y log de calidad
+├── modelo/                    tablas CSV del modelo estrella, diagrama (README) y log de calidad
 └── informe/                   informe final en PDF y guion del video
 ```
 

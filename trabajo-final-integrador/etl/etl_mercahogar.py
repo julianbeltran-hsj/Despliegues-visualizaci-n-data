@@ -15,7 +15,8 @@ BASE = Path(__file__).resolve().parents[1]; F = BASE / "fuentes"; M = BASE / "mo
 M.mkdir(parents=True, exist_ok=True)
 log = {}
 
-# ---------- 1. SQL: ventas diarias ----------
+# ---------- BLOQUE 1 · EXTRAER Y LIMPIAR SQL: ventas diarias ----------
+# Lee la base SQLite, quita duplicados y canales vacíos, corrige unidades negativas y normaliza nombres de tienda.
 con = sqlite3.connect(F / "ventas_pos.db")
 v = pd.read_sql("SELECT * FROM ventas_diarias", con)
 tiendas = pd.read_sql("SELECT * FROM tiendas", con)
@@ -30,15 +31,18 @@ log["tiendas_nombre_normalizado"] = "BARRANQUILLA -> Barranquilla"
 v["fecha"] = pd.to_datetime(v.fecha); v["anio"] = v.fecha.dt.year; v["mes"] = v.fecha.dt.month
 v["venta_neta"] = v.venta_bruta - v.descuento
 
-# ---------- 2. Excel: metas e inventario ----------
+# ---------- BLOQUE 2 · EXTRAER EXCEL: metas e inventario ----------
+# Lee las dos hojas y convierte el periodo de texto ("2024-07") en año y mes numéricos.
 metas = pd.read_excel(F / "metas_inventario.xlsx", sheet_name="metas_2024")
 inv = pd.read_excel(F / "metas_inventario.xlsx", sheet_name="inventario_quiebres")
 inv[["anio", "mes"]] = inv.periodo.str.split("-", expand=True).astype(int); inv = inv.drop(columns="periodo")
 
-# ---------- 3. API: inflación ----------
+# ---------- BLOQUE 3 · CONSULTAR API: inflación ----------
+# Pide la inflación a la API del Banco Mundial; sin conexión usa el respaldo con cifras del DANE.
 macro = pd.DataFrame(obtener_inflacion()); log["api_fuente"] = macro.fuente.iloc[0]
 
-# ---------- 4. No estructurado: reseñas ----------
+# ---------- BLOQUE 4 · TEXTO NO ESTRUCTURADO: reseñas ----------
+# Normaliza el texto, cuenta palabras positivas y negativas (sentimiento de -1 a 1) y asigna un tema por palabras clave.
 def norm(s): return "".join(ch for ch in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(ch) != "Mn")
 POS = ["excelente", "amable", "buen", "buena", "variedad", "recomend", "rapid", "perfecto", "limpia", "ordenada", "volvere", "valieron", "facil", "encontre"]
 NEG = ["agotad", "vacio", "mala", "no habia", "demora", "tarde", "incompleto", "pesimo", "caro", "grosero", "lento", "largas", "nadie", "subieron"]
@@ -58,10 +62,12 @@ res["polaridad"] = pd.cut(res.sentimiento, [-1.01, -0.2, 0.2, 1.01], labels=["Ne
 res["tema"] = res.texto.map(tema); res["mes"] = pd.to_datetime(res.fecha).dt.month
 log["resenas_acuerdo_texto_vs_estrellas"] = round(float(((res.sentimiento > 0) == (res.calificacion >= 4)).mean()), 3)
 
-# ---------- 5. Tiempo real: flujo de eventos ----------
+# ---------- BLOQUE 5 · TIEMPO REAL: flujo de eventos ----------
+# Lee el archivo JSONL línea por línea, como llegarían los eventos desde una cola de mensajes.
 ev = pd.read_json(F / "stream_hoy.jsonl", lines=True); ev["ts"] = pd.to_datetime(ev.ts)
 
-# ---------- Modelo estrella ----------
+# ---------- BLOQUE 6 · MODELO ESTRELLA ----------
+# Arma 4 dimensiones y 5 tablas de hechos y las guarda como CSV en modelo/.
 dim_tienda = tiendas.rename(columns={"nombre": "tienda"})
 dim_categoria = cats.rename(columns={"nombre": "categoria"})
 dim_fecha = pd.DataFrame({"fecha": pd.date_range("2023-01-01", "2024-12-31")})
@@ -72,7 +78,8 @@ for name, df in dict(dim_tienda=dim_tienda, dim_categoria=dim_categoria, dim_fec
                      fact_resenas=res.merge(dim_tienda[["tienda_id", "tienda"]], on="tienda"), fact_stream=ev).items():
     df.to_csv(M / f"{name}.csv", index=False, encoding="utf-8")
 
-# ---------- Datos para el tablero web ----------
+# ---------- BLOQUE 7 · DATOS PARA EL TABLERO ----------
+# Agrega las ventas diarias a nivel mensual (70.108 -> 2.304 filas) y escribe data.json para el tablero.
 tn = dim_tienda.set_index("tienda_id").tienda.to_dict(); cn = dim_categoria.set_index("categoria_id").categoria.to_dict()
 mes = v.groupby(["anio", "mes", "tienda_id", "categoria_id", "canal"], as_index=False)[["venta_bruta", "descuento", "venta_neta", "costo"]].sum()
 mes["tienda"] = mes.tienda_id.map(tn); mes["categoria"] = mes.categoria_id.map(cn)
