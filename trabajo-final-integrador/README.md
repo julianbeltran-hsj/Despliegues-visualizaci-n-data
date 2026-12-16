@@ -31,8 +31,7 @@ trabajo-final-integrador/
 ├── generador/                 crea las fuentes simuladas
 ├── fuentes/                   las 5 fuentes crudas
 ├── etl/                       extracción, limpieza, sentimiento y modelo estrella
-├── modelo/                    tablas CSV del modelo (para Power BI) y log de calidad
-├── powerbi/                   guía de Power BI con medidas DAX
+├── modelo/                    tablas CSV del modelo estrella y log de calidad
 └── informe/                   informe final en PDF y guion del video
 ```
 
@@ -47,4 +46,4 @@ python -m http.server                 # abre http://localhost:8000
 
 ## Herramientas
 
-Python (pandas, sqlite3) · D3.js · Power BI · GitHub Pages
+Python (pandas, sqlite3) para el ETL y el modelo · D3.js para el tablero · GitHub Pages para la publicación

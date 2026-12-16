@@ -2,7 +2,7 @@
 
 Uso: python etl/etl_mercahogar.py
 Salidas:
-  modelo/*.csv          tablas del modelo estrella (para Power BI)
+  modelo/*.csv          tablas del modelo estrella
   modelo/log_etl.json   registro de calidad de datos
   data.json             datos agregados para el tablero web
 """

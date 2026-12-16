@@ -143,8 +143,8 @@ details li{line-height:1.5}
 <li><b>Fuente 3 · API pública:</b> inflación anual de Colombia. El ETL consulta la API del Banco Mundial y, sin conexión, usa las cifras oficiales del DANE (9,28 % en 2023 y 5,20 % en 2024).</li>
 <li><b>Fuente 4 · Texto no estructurado (JSON):</b> 1.022 reseñas de clientes, clasificadas por sentimiento y tema con un léxico en español.</li>
 <li><b>Fuente 5 · Tiempo real (JSONL):</b> flujo de 900 eventos de venta de un día, reproducido en el monitor.</li>
-<li><b>Modelo estrella:</b> dimensiones de fecha, tienda, categoría y macro; hechos de ventas, metas, inventario, reseñas y flujo. Se exporta en CSV para Power BI.</li>
-<li><b>Herramientas:</b> Python (pandas, sqlite3) para extracción, limpieza y modelado; D3.js para este tablero; Power BI como segunda herramienta de visualización sobre el mismo modelo; GitHub Pages para la publicación.</li>
+<li><b>Modelo estrella:</b> dimensiones de fecha, tienda, categoría y macro; hechos de ventas, metas, inventario, reseñas y flujo. Se exporta en CSV en la carpeta <code>modelo/</code> del repositorio.</li>
+<li><b>Herramientas:</b> Python (pandas, sqlite3) para extracción, limpieza, análisis de sentimiento y modelado; D3.js para este tablero, publicado en GitHub Pages.</li>
 <li><b>Limitación:</b> los datos de MercaHogar son simulados con patrones definidos para el caso. Las cifras ilustran el método, no el mercado real.</li>
 </ul></details>
 
