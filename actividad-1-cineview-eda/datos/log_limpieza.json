@@ -1,0 +1,72 @@
+{
+  "filas_iniciales": 50,
+  "nulos": 0,
+  "duplicados": 0,
+  "correccion_titulo": "Sobras del Tiempo -> Sombras del Tiempo",
+  "titulos_con_varios_generos": [
+    "Caminos Cruzados",
+    "Ciudad de Acero",
+    "El Viaje Final",
+    "Horizonte Perdido",
+    "Memoria Artificial",
+    "Planeta Azul",
+    "Ruptura Digital",
+    "Sombras del Tiempo"
+  ],
+  "outliers_iqr": {
+    "age": {
+      "q1": 28.0,
+      "q3": 48.0,
+      "lim_inf": -2.0,
+      "lim_sup": 78.0,
+      "n_outliers": 0
+    },
+    "duration_minutes": {
+      "q1": 95.0,
+      "q3": 137.0,
+      "lim_inf": 32.0,
+      "lim_sup": 200.0,
+      "n_outliers": 0
+    },
+    "rating": {
+      "q1": 3.0,
+      "q3": 5.0,
+      "lim_inf": 0.0,
+      "lim_sup": 8.0,
+      "n_outliers": 0
+    },
+    "satisfaction": {
+      "q1": 3.525,
+      "q3": 4.7,
+      "lim_inf": 1.7624999999999995,
+      "lim_sup": 6.4625,
+      "n_outliers": 0
+    }
+  },
+  "correlaciones": {
+    "age": {
+      "age": 1.0,
+      "duration_minutes": 0.332,
+      "rating": -0.166,
+      "satisfaction": -0.178
+    },
+    "duration_minutes": {
+      "age": 0.332,
+      "duration_minutes": 1.0,
+      "rating": 0.182,
+      "satisfaction": 0.15
+    },
+    "rating": {
+      "age": -0.166,
+      "duration_minutes": 0.182,
+      "rating": 1.0,
+      "satisfaction": 0.976
+    },
+    "satisfaction": {
+      "age": -0.178,
+      "duration_minutes": 0.15,
+      "rating": 0.976,
+      "satisfaction": 1.0
+    }
+  }
+}

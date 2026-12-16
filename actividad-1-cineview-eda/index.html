@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CineView Analytics · EDA de consumo en streaming</title>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<style>
+:root{--color-fg:#1f2328;--color-fg-muted:#5b6470;--color-bg:#ffffff;--color-panel:#f7f8fa;--color-border-line:#dfe3e8;--color-ok:#1a7f37;--color-warn:#9a6700;--color-bad:#cf222e;
+--font-anthropic-sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--font-anthropic-serif:Georgia,"Times New Roman",serif;
+--cds-font-size-caption:12.5px;--cds-font-size-body:15px;--cds-font-size-heading:18px;--cds-font-size-title:30px;--cds-font-weight-medium:600;
+--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:14px;--cds-gap-lg:20px;--cds-gap-xl:30px;--cds-pad-xs:4px;--cds-pad-sm:8px;--cds-pad-md:12px;--cds-pad-lg:18px;--cds-pad-xl:28px;--cds-radius:10px;
+--cds-chart-grid:#eceff3;--cds-chart-axis:#c3c9d1;--cds-chart-reference:#8a929c;--cds-chart-status-critical:#cf222e;--cds-text-secondary:#5b6470;
+--cds-surface-popover:#ffffff;--cds-border:#d0d7de;--cds-shadow-popover:0 4px 14px rgba(0,0,0,.12);
+--c0:#2f6db5;--c1:#d9822b;--c2:#3a9e6f;--c3:#8e5bc2;--c4:#c94f7c;--c5:#5aa6c8}
+@media (prefers-color-scheme:dark){:root{--color-fg:#e6e8eb;--color-fg-muted:#9aa3ad;--color-bg:#15171a;--color-panel:#1e2126;--color-border-line:#30353c;--cds-chart-grid:#2a2e34;--cds-chart-axis:#4a5059;--cds-text-secondary:#9aa3ad;--cds-surface-popover:#23272d;--cds-border:#3a4048;--c0:#5b9be0;--c1:#f0a35a;--c2:#5cc191;--c3:#b08ae0;--c4:#e07ba3;--c5:#7cc4e0}}
+html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(--font-anthropic-sans);font-size:var(--cds-font-size-body)}
+#dash-root{max-width:1200px;margin:0 auto;padding:28px 20px 48px}
+.dash-select{font:inherit;padding:6px 28px 6px 10px;border:1px solid var(--color-border-line);border-radius:8px;background-color:var(--color-panel);color:var(--color-fg)}
+.cv-foot{margin-top:28px;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.cv-foot a{color:inherit}
+</style>
+<script>
+(function(){
+  var SRC = { views: [{"user_id": "U0001", "age": "32", "country": "Colombia", "gender": "M", "device": "Laptop", "content_title": "El Viaje Final", "genre": "Drama", "duration_minutes": "124", "view_date": "2023-01-08", "rating": "5", "satisfaction": "4.6", "mes": "2023-01", "trimestre": "2023Q1", "rango_edad": "26-35", "insatisfecho": "0"}, {"user_id": "U0002", "age": "47", "country": "Chile", "gender": "F", "device": "SmartTV", "content_title": "Sombras del Tiempo", "genre": "Acción", "duration_minutes": "112", "view_date": "2023-02-15", "rating": "4", "satisfaction": "4.2", "mes": "2023-02", "trimestre": "2023Q1", "rango_edad": "46-55", "insatisfecho": "0"}, {"user_id": "U0003", "age": "21", "country": "México", "gender": "M", "device": "Mobile", "content_title": "Planeta Azul", "genre": "Documental", "duration_minutes": "78", "view_date": "2023-03-12", "rating": "3", "satisfaction": "3.5", "mes": "2023-03", "trimestre": "2023Q1", "rango_edad": "18-25", "insatisfecho": "0"}, {"user_id": "U0004", "age": "37", "country": "Perú", "gender": "F", "device": "Tablet", "content_title": "Ciudad de Acero", "genre": "Sci-Fi", "duration_minutes": "143", "view_date": "2023-04-05", "rating": "5", "satisfaction": "4.9", "mes": "2023-04", "trimestre": "2023Q2", "rango_edad": "36-45", "insatisfecho": "0"}, {"user_id": "U0005", "age": "42", "country": "Argentina", "gender": "O", "device": "Laptop", "content_title": "Caminos Cruzados", "genre": "Romance", "duration_minutes": "128", "view_date": "2023-04-30", "rating": "4", "satisfaction": "4.1", "mes": "2023-04", "trimestre": "2023Q2", "rango_edad": "36-45", "insatisfecho": "0"}, {"user_id": "U0006", "age": "29", "country": "España", "gender": "F", "device": "SmartTV", "content_title": "Horizonte Perdido", "genre": "Drama", "duration_minutes": "92", "view_date": "2023-05-14", "rating": "5", "satisfaction": "4.8", "mes": "2023-05", "trimestre": "2023Q2", "rango_edad": "26-35", "insatisfecho": "0"}, {"user_id": "U0007", "age": "55", "country": "Colombia", "gender": "M", "device": "Mobile", "content_title": "Memoria Artificial", "genre": "Sci-Fi", "duration_minutes": "109", "view_date": "2023-05-29", "rating": "2", "satisfaction": "2.7", "mes": "2023-05", "trimestre": "2023Q2", "rango_edad": "46-55", "insatisfecho": "1"}, {"user_id": "U0008", "age": "33", "country": "México", "gender": "F", "device": "Tablet", "content_title": "El Viaje Final", "genre": "Acción", "duration_minutes": "165", "view_date": "2023-06-09", "rating": "5", "satisfaction": "4.7", "mes": "2023-06", "trimestre": "2023Q2", "rango_edad": "26-35", "insatisfecho": "0"}, {"user_id": "U0009", "age": "20", "country": "Chile", "gender": "M", "device": "Mobile", "content_title": "Planeta Azul", "genre": "Documental", "duration_minutes": "47", "view_date": "2023-06-25", "rating": "3", "satisfaction": "3.4", "mes": "2023-06", "trimestre": "2023Q2", "rango_edad": "18-25", "insatisfecho": "0"}, {"user_id": "U0010", "age": "62", "country": "Perú", "gender": "F", "device": "SmartTV", "content_title": "Ciudad de Acero", "genre": "Comedia", "duration_minutes": "75", "view_date": "2023-07-03", "rating": "4", "satisfaction": "4.1", "mes": "2023-07", "trimestre": "2023Q3", "rango_edad": "56-65", "insatisfecho": "0"}, {"user_id": "U0011", "age": "28", "country": "Argentina", "gender": "O", "device": "Laptop", "content_title": "Sombras del Tiempo", "genre": "Drama", "duration_minutes": "131", "view_date": "2023-07-19", "rating": "5", "satisfaction": "4.9", "mes": "2023-07", "trimestre": "2023Q3", "rango_edad": "26-35", "insatisfecho": "0"}, {"user_id": "U0012", "age": "38", "country": "España", "gender": "M", "device": "Tablet", "content_title": "Ruptura Digital", "genre": "Acción", "duration_minutes": "158", "view_date": "2023-08-02", "rating": "3", "satisfaction": "3.3", "mes": "2023-08", "trimestre": "2023Q3", "rango_edad": "36-45", "insatisfecho": "0"}, {"user_id": "U0013", "age": "46", "country": "Colombia", "gender": "F", "device": "SmartTV", "content_title": "Caminos Cruzados", "genre": "Romance", "duration_minutes": "126", "view_date": "2023-08-18", "rating": "4", "satisfaction": "4.4", "mes": "2023-08", "trimestre": "2023Q3", "rango_edad": "46-55", "insatisfecho": "0"}, {"user_id": "U0014", "age": "52", "country": "Chile", "gender": "M", "device": "Mobile", "content_title": "Memoria Artificial", "genre": "Sci-Fi", "duration_minutes": "95", "view_date": "2023-09-01", "rating": "2", "satisfaction": "2.5", "mes": "2023-09", "trimestre": "2023Q3", "rango_edad": "46-55", "insatisfecho": "1"}, {"user_id": "U0015", "age": "18", "country": "México", "gender": "F", "device": "Tablet", "content_title": "El Viaje Final", "genre": "Comedia", "duration_minutes": "71", "view_date": "2023-09-13", "rating": "4", "satisfaction": "4.4", "mes": "2023-09", "trimestre": "2023Q3", "rango_edad": "18-25", "insatisfecho": "0"}, {"user_id": "U0016", "age": "25", "country": "Perú", "gender": "M", "device": "Laptop", "content_title": "Planeta Azul", "genre": "Documental", "duration_minutes": "63", "view_date": "2023-09-27", "rating": "3", "satisfaction": "3.7", "mes": "2023-09", "trimestre": "2023Q3", "rango_edad": "18-25", "insatisfecho": "0"}, {"user_id": "U0017", "age": "61", "country": "Argentina", "gender": "F", "device": "SmartTV", "content_title": "Ciudad de Acero", "genre": "Sci-Fi", "duration_minutes": "154", "view_date": "2023-10-05", "rating": "5", "satisfaction": "4.8", "mes": "2023-10", "trimestre": "2023Q4", "rango_edad": "56-65", "insatisfecho": "0"}, {"user_id": "U0018", "age": "36", "country": "España", "gender": "O", "device": "Mobile", "content_title": "Ruptura Digital", "genre": "Acción", "duration_minutes": "138", "view_date": "2023-10-21", "rating": "2", "satisfaction": "2.9", "mes": "2023-10", "trimestre": "2023Q4", "rango_edad": "36-45", "insatisfecho": "1"}, {"user_id": "U0019", "age": "48", "country": "Colombia", "gender": "F", "device": "Laptop", "content_title": "Sombras del Tiempo", "genre": "Drama", "duration_minutes": "99", "view_date": "2023-11-02", "rating": "4", "satisfaction": "4.3", "mes": "2023-11", "trimestre": "2023Q4", "rango_edad": "46-55", "insatisfecho": "0"}, {"user_id": "U0020", "age": "23", "country": "Chile", "gender": "M", "device": "Mobile", "content_title": "Caminos Cruzados", "genre": "Romance", "duration_minutes": "84", "view_date": "2023-11-15", "rating": "5", "satisfaction": "4.6", "mes": "2023-11", "trimestre": "2023Q4", "rango_edad": "18-25", "insatisfecho": "0"}, {"user_id": "U0021", "age": "34", "country": "México", "gender": "F", "device": "Tablet", "content_title": "Memoria Artificial", "genre": "Sci-Fi", "duration_minutes": "144", "view_date": "2023-11-29", "rating": "3", "satisfaction": "3.3", "mes": "2023-11", "trimestre": "2023Q4", "rango_edad": "26-35", "insatisfecho": "0"}, {"user_id": "U0022", "age": "30", "country": "Perú", "gender": "M", "device": "Laptop", "content_title": "Ciudad de Acero", "genre": "Comedia", "duration_minutes": "112", "view_date": "2023-12-11", "rating": "4", "satisfaction": "4.1", "mes": "2023-12", "trimestre": "2023Q4", "rango_edad": "26-35", "insatisfecho": "0"}, {"user_id": "U0023", "age": "55", "country": "Argentina", "gender": "F", "device": "SmartTV", "content_title": "Planeta Azul", "genre": "Documental", "duration_minutes": "52", "view_date": "2023-12-25", "rating": "3", "satisfaction": "3.5", "mes": "2023-12", "trimestre": "2023Q4", "rango_edad": "46-55", "insatisfecho": "0"}, {"user_id": "U0024", "age": "43", "country": "España", "gender": "O", "device": "Mobile", "content_title": "El Viaje Final", "genre": "Acción", "duration_minutes": "121", "view_date": "2023-12-30", "rating": "5", "satisfaction": "4.9", "mes": "2023-12", "trimestre": "2023Q4", "rango_edad": "36-45", "insatisfecho": "0"}, {"user_id": "U0025", "age": "26", "country": "Colombia", "gender": "F", "device": "Tablet", "content_title": "Horizonte Perdido", "genre": "Drama", "duration_minutes": "87", "view_date": "2023-12-31", "rating": "4", "satisfaction": "4.2", "mes": "2023-12", "trimestre": "2023Q4", "rango_edad": "26-35", "insatisfecho": "0"}, {"user_id": "U0026", "age": "31", "country": "Chile", "gender": "M", "device": "Laptop", "content_title": "Destino Fragmentado", "genre": "Comedia", "duration_minutes": "120", "view_date": "2023-01-13", "rating": "4", "satisfaction": "4.0", "mes": "2023-01", "trimestre": "2023Q1", "rango_edad": "26-35", "insatisfecho": "0"}, {"user_id": "U0027", "age": "39", "country": "México", "gender": "O", "device": "SmartTV", "content_title": "El Viaje Final", "genre": "Romance", "duration_minutes": "108", "view_date": "2023-02-20", "rating": "5", "satisfaction": "4.8", "mes": "2023-02", "trimestre": "2023Q1", "rango_edad": "36-45", "insatisfecho": "0"}, {"user_id": "U0028", "age": "53", "country": "Perú", "gender": "F", "device": "Mobile", "content_title": "Memoria Artificial", "genre": "Sci-Fi", "duration_minutes": "152", "view_date": "2023-03-18", "rating": "3", "satisfaction": "3.4", "mes": "2023-03", "trimestre": "2023Q1", "rango_edad": "46-55", "insatisfecho": "0"}, {"user_id": "U0029", "age": "19", "country": "Argentina", "gender": "M", "device": "Tablet", "content_title": "Ciudad de Acero", "genre": "Acción", "duration_minutes": "95", "view_date": "2023-04-02", "rating": "5", "satisfaction": "4.6", "mes": "2023-04", "trimestre": "2023Q2", "rango_edad": "18-25", "insatisfecho": "0"}, {"user_id": "U0030", "age": "27", "country": "España", "gender": "F", "device": "Laptop", "content_title": "Planeta Azul", "genre": "Documental", "duration_minutes": "65", "view_date": "2023-05-11", "rating": "3", "satisfaction": "3.3", "mes": "2023-05", "trimestre": "2023Q2", "rango_edad": "26-35", "insatisfecho": "0"}, {"user_id": "U0031", "age": "42", "country": "Colombia", "gender": "M", "device": "Mobile", "content_title": "Sobre la Luz", "genre": "Drama", "duration_minutes": "130", "view_date": "2023-06-07", "rating": "4", "satisfaction": "4.5", "mes": "2023-06", "trimestre": "2023Q2", "rango_edad": "36-45", "insatisfecho": "0"}, {"user_id": "U0032", "age": "49", "country": "Chile", "gender": "F", "device": "SmartTV", "content_title": "Caminos Cruzados", "genre": "Romance", "duration_minutes": "120", "view_date": "2023-07-02", "rating": "5", "satisfaction": "4.7", "mes": "2023-07", "trimestre": "2023Q3", "rango_edad": "46-55", "insatisfecho": "0"}, {"user_id": "U0033", "age": "24", "country": "México", "gender": "M", "device": "Tablet", "content_title": "El Viaje Final", "genre": "Acción", "duration_minutes": "110", "view_date": "2023-08-09", "rating": "4", "satisfaction": "4.2", "mes": "2023-08", "trimestre": "2023Q3", "rango_edad": "18-25", "insatisfecho": "0"}, {"user_id": "U0034", "age": "61", "country": "Perú", "gender": "F", "device": "Laptop", "content_title": "Horizonte Perdido", "genre": "Comedia", "duration_minutes": "140", "view_date": "2023-09-05", "rating": "5", "satisfaction": "4.9", "mes": "2023-09", "trimestre": "2023Q3", "rango_edad": "56-65", "insatisfecho": "0"}, {"user_id": "U0035", "age": "37", "country": "Argentina", "gender": "O", "device": "SmartTV", "content_title": "Ruptura Digital", "genre": "Sci-Fi", "duration_minutes": "100", "view_date": "2023-09-18", "rating": "2", "satisfaction": "2.8", "mes": "2023-09", "trimestre": "2023Q3", "rango_edad": "36-45", "insatisfecho": "1"}, {"user_id": "U0036", "age": "45", "country": "España", "gender": "M", "device": "Mobile", "content_title": "Planeta Azul", "genre": "Documental", "duration_minutes": "77", "view_date": "2023-10-11", "rating": "3", "satisfaction": "3.6", "mes": "2023-10", "trimestre": "2023Q4", "rango_edad": "36-45", "insatisfecho": "0"}, {"user_id": "U0037", "age": "22", "country": "Colombia", "gender": "F", "device": "Tablet", "content_title": "Ciudad de Acero", "genre": "Acción", "duration_minutes": "128", "view_date": "2023-11-07", "rating": "5", "satisfaction": "4.9", "mes": "2023-11", "trimestre": "2023Q4", "rango_edad": "18-25", "insatisfecho": "0"}, {"user_id": "U0038", "age": "28", "country": "Chile", "gender": "O", "device": "Laptop", "content_title": "Memoria Artificial", "genre": "Drama", "duration_minutes": "146", "view_date": "2023-11-25", "rating": "4", "satisfaction": "4.3", "mes": "2023-11", "trimestre": "2023Q4", "rango_edad": "26-35", "insatisfecho": "0"}, {"user_id": "U0039", "age": "50", "country": "México", "gender": "M", "device": "SmartTV", "content_title": "El Viaje Final", "genre": "Comedia", "duration_minutes": "112", "view_date": "2023-12-09", "rating": "5", "satisfaction": "4.8", "mes": "2023-12", "trimestre": "2023Q4", "rango_edad": "46-55", "insatisfecho": "0"}, {"user_id": "U0040", "age": "35", "country": "Perú", "gender": "F", "device": "Mobile", "content_title": "Sombras del Tiempo", "genre": "Romance", "duration_minutes": "98", "view_date": "2023-12-19", "rating": "3", "satisfaction": "3.7", "mes": "2023-12", "trimestre": "2023Q4", "rango_edad": "26-35", "insatisfecho": "0"}, {"user_id": "U0041", "age": "41", "country": "Argentina", "gender": "M", "device": "Laptop", "content_title": "Caminos Cruzados", "genre": "Sci-Fi", "duration_minutes": "102", "view_date": "2023-01-03", "rating": "4", "satisfaction": "4.2", "mes": "2023-01", "trimestre": "2023Q1", "rango_edad": "36-45", "insatisfecho": "0"}, {"user_id": "U0042", "age": "33", "country": "España", "gender": "F", "device": "Tablet", "content_title": "Horizonte Perdido", "genre": "Documental", "duration_minutes": "119", "view_date": "2023-02-18", "rating": "5", "satisfaction": "4.8", "mes": "2023-02", "trimestre": "2023Q1", "rango_edad": "26-35", "insatisfecho": "0"}, {"user_id": "U0043", "age": "60", "country": "Colombia", "gender": "O", "device": "SmartTV", "content_title": "Planeta Azul", "genre": "Drama", "duration_minutes": "142", "view_date": "2023-03-14", "rating": "2", "satisfaction": "2.5", "mes": "2023-03", "trimestre": "2023Q1", "rango_edad": "56-65", "insatisfecho": "1"}, {"user_id": "U0044", "age": "38", "country": "Chile", "gender": "M", "device": "Mobile", "content_title": "El Viaje Final", "genre": "Acción", "duration_minutes": "150", "view_date": "2023-04-21", "rating": "5", "satisfaction": "4.9", "mes": "2023-04", "trimestre": "2023Q2", "rango_edad": "36-45", "insatisfecho": "0"}, {"user_id": "U0045", "age": "27", "country": "México", "gender": "F", "device": "Laptop", "content_title": "Ruptura Digital", "genre": "Comedia", "duration_minutes": "106", "view_date": "2023-05-26", "rating": "4", "satisfaction": "4.1", "mes": "2023-05", "trimestre": "2023Q2", "rango_edad": "26-35", "insatisfecho": "0"}, {"user_id": "U0046", "age": "56", "country": "Perú", "gender": "O", "device": "SmartTV", "content_title": "Memoria Artificial", "genre": "Drama", "duration_minutes": "134", "view_date": "2023-06-20", "rating": "5", "satisfaction": "4.8", "mes": "2023-06", "trimestre": "2023Q2", "rango_edad": "56-65", "insatisfecho": "0"}, {"user_id": "U0047", "age": "48", "country": "Argentina", "gender": "F", "device": "Tablet", "content_title": "Ciudad de Acero", "genre": "Sci-Fi", "duration_minutes": "160", "view_date": "2023-07-15", "rating": "3", "satisfaction": "3.3", "mes": "2023-07", "trimestre": "2023Q3", "rango_edad": "46-55", "insatisfecho": "0"}, {"user_id": "U0048", "age": "30", "country": "España", "gender": "M", "device": "Laptop", "content_title": "Planeta Azul", "genre": "Documental", "duration_minutes": "90", "view_date": "2023-08-10", "rating": "4", "satisfaction": "4.5", "mes": "2023-08", "trimestre": "2023Q3", "rango_edad": "26-35", "insatisfecho": "0"}, {"user_id": "U0049", "age": "25", "country": "Colombia", "gender": "F", "device": "Mobile", "content_title": "Horizonte Perdido", "genre": "Romance", "duration_minutes": "99", "view_date": "2023-09-12", "rating": "5", "satisfaction": "4.7", "mes": "2023-09", "trimestre": "2023Q3", "rango_edad": "18-25", "insatisfecho": "0"}, {"user_id": "U0050", "age": "53", "country": "Chile", "gender": "O", "device": "Tablet", "content_title": "El Viaje Final", "genre": "Acción", "duration_minutes": "145", "view_date": "2023-10-29", "rating": "3", "satisfaction": "3.6", "mes": "2023-10", "trimestre": "2023Q4", "rango_edad": "46-55", "insatisfecho": "0"}] };
+  var calcs = {}, draws = {}, onDataFns = [], params = {}, memo = {};
+  function data(id){
+    if (id in memo) return memo[id];
+    var res;
+    if (SRC[id]) res = {status:'ok', data:SRC[id]};
+    else if (calcs[id]) { var c = calcs[id]; var args = c.inputs.map(function(i){ return data(i).data; }); res = {status:'ok', data:c.fn.apply(null,args)}; }
+    else res = {status:'missing', data:[]};
+    memo[id] = res; return res;
+  }
+  function render(){
+    memo = {};
+    onDataFns.forEach(function(f){ try{ f(); }catch(e){ console.error(e); } });
+    Object.keys(draws).forEach(function(n){
+      document.querySelectorAll('[data-draw="'+n+'"]').forEach(function(el){ try{ draws[n](el); }catch(e){ console.error(n,e); } });
+    });
+  }
+  window.dash = {
+    colors: ['var(--c0)','var(--c1)','var(--c2)','var(--c3)','var(--c4)','var(--c5)'],
+    calc: function(id,o){ calcs[id] = o; },
+    data: data,
+    draw: function(n,f){ if (f) draws[n] = f; else render(); },
+    onData: function(f){ onDataFns.push(f); },
+    params: function(){ return Object.assign({}, params); },
+    setParams: function(p){ Object.keys(p).forEach(function(k){ if (p[k] === null || p[k] === '') delete params[k]; else params[k] = p[k]; }); render(); },
+    resetParams: function(){ params = {}; render(); },
+    _render: render
+  };
+  var t; window.addEventListener('resize', function(){ clearTimeout(t); t = setTimeout(render, 150); });
+})();
+</script>
+</head><body><div id="dash-root">
+<style>
+.cv { display:flex; flex-direction:column; gap:var(--cds-gap-xl); font-family:var(--font-anthropic-sans); }
+.cv h1 { font-family:var(--font-anthropic-serif); font-weight:400; font-size:var(--cds-font-size-title); margin:0; }
+.cv h2 { font-size:var(--cds-font-size-heading); font-weight:var(--cds-font-weight-medium); margin:0 0 var(--cds-gap-xs); }
+.cv h3 { font-size:var(--cds-font-size-body); font-weight:var(--cds-font-weight-medium); margin:0 0 var(--cds-gap-xs); }
+.cv-lead { font-size:var(--cds-font-size-heading); margin:var(--cds-gap-sm) 0 0; max-width:60rem; }
+.cv-sub, .cv-note { color:var(--color-fg-muted); font-size:var(--cds-font-size-caption); margin:0; }
+.cv-filters { display:flex; flex-wrap:wrap; gap:var(--cds-gap-md); align-items:end; }
+.cv-filters label { display:flex; flex-direction:column; gap:var(--cds-gap-xs); font-size:var(--cds-font-size-caption); color:var(--color-fg-muted); }
+.cv-btn { font:inherit; font-size:var(--cds-font-size-caption); padding:var(--cds-pad-xs) var(--cds-pad-sm); border:1px solid var(--color-border-line); border-radius:var(--cds-radius); background-color:var(--color-panel); color:var(--color-fg); cursor:pointer; }
+.cv-kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:var(--cds-gap-md); }
+.cv-card { background:var(--color-panel); border:1px solid var(--color-border-line); border-radius:var(--cds-radius); padding:var(--cds-pad-lg); min-width:0; }
+.cv-kpi-v { font-family:var(--font-anthropic-serif); font-weight:400; font-size:var(--cds-font-size-title); font-variant-numeric:tabular-nums; display:block; margin:var(--cds-gap-xs) 0; }
+.cv-grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr)); gap:var(--cds-gap-md); }
+.cv-grid3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:var(--cds-gap-md); }
+.cv-chart { position:relative; width:100%; min-height:260px; }
+.cv-chart.small { min-height:190px; }
+.cv-chart svg { display:block; width:100%; }
+.cv-chart .tick text, .cv-chart .cv-lbl { fill:var(--cds-text-secondary); font-size:var(--cds-font-size-caption); }
+.cv-chart .domain, .cv-chart .tick line { stroke:var(--cds-chart-axis); }
+.cv-chart .cv-gridline line { stroke:var(--cds-chart-grid); }
+.cv-tip { position:absolute; pointer-events:none; background:var(--cds-surface-popover); border:1px solid var(--cds-border); box-shadow:var(--cds-shadow-popover); border-radius:var(--cds-radius); padding:var(--cds-pad-xs) var(--cds-pad-sm); font-size:var(--cds-font-size-caption); white-space:nowrap; z-index:5; }
+.cv-legend { display:flex; flex-wrap:wrap; gap:var(--cds-gap-sm) var(--cds-gap-md); font-size:var(--cds-font-size-caption); color:var(--color-fg-muted); margin-top:var(--cds-gap-xs); }
+.cv-legend span { display:inline-flex; align-items:center; gap:4px; }
+.cv-legend i { width:10px; height:10px; border-radius:2px; display:inline-block; }
+.cv-find ol { margin:0; padding-left:1.2rem; display:flex; flex-direction:column; gap:var(--cds-gap-sm); }
+.cv-find li { line-height:1.5; }
+.cv-num { font-variant-numeric:tabular-nums; font-weight:var(--cds-font-weight-medium); }
+.cv details { border-top:1px solid var(--color-border-line); padding-top:var(--cds-gap-md); }
+.cv summary { cursor:pointer; font-weight:var(--cds-font-weight-medium); }
+.cv details ul { line-height:1.5; }
+.cv-err { color:var(--color-bad); font-size:var(--cds-font-size-caption); }
+</style>
+
+<div class="cv">
+  <header id="titulo">
+    <p class="cv-sub">CineView Analytics · Actividad práctica Unidad 2 · Especialización en Big Data y Analítica de Datos (UdeCataluña)</p>
+    <h1>¿Qué explica la satisfacción de los usuarios de CineView?</h1>
+    <p class="cv-lead">Con una satisfacción media de <span class="cv-num" data-draw="stat" data-source="resumen" data-field="sat_global" data-row="0" data-fmt="2">—</span>/5, el punto débil es el dispositivo <span class="cv-num" data-draw="stat" data-source="resumen" data-field="peor_disp" data-row="0">—</span> (<span class="cv-num" data-draw="stat" data-source="resumen" data-field="peor_disp_sat" data-row="0" data-fmt="2">—</span>) y el género <span class="cv-num" data-draw="stat" data-source="resumen" data-field="peor_gen" data-row="0">—</span> (<span class="cv-num" data-draw="stat" data-source="resumen" data-field="peor_gen_sat" data-row="0" data-fmt="2">—</span>). La duración del contenido casi no influye en la calificación.</p>
+    <p class="cv-sub">Autores: Gloria Mariana Borja · Julián Camilo Beltrán · Dataset: streaming_data (50 visualizaciones, 2023)</p>
+  </header>
+
+  <section id="filtros" class="cv-filters" aria-label="Filtros">
+    <label>País
+      <select class="dash-select cv-f" data-param="pais" aria-label="País">
+        <option value="">Todos</option><option>Argentina</option><option>Chile</option><option>Colombia</option><option>España</option><option>México</option><option>Perú</option>
+      </select>
+    </label>
+    <label>Dispositivo
+      <select class="dash-select cv-f" data-param="disp" aria-label="Dispositivo">
+        <option value="">Todos</option><option>Laptop</option><option>Mobile</option><option>SmartTV</option><option>Tablet</option>
+      </select>
+    </label>
+    <label>Rango de edad
+      <select class="dash-select cv-f" data-param="edad" aria-label="Rango de edad">
+        <option value="">Todos</option><option>18-25</option><option>26-35</option><option>36-45</option><option>46-55</option><option>56-65</option>
+      </select>
+    </label>
+    <button type="button" class="cv-btn" id="cv-reset">Quitar filtros</button>
+    <p class="cv-note">Los filtros cambian los indicadores y las gráficas. Las conclusiones del final usan siempre los 50 registros.</p>
+  </section>
+
+  <section id="kpis" class="cv-kpis" aria-label="Indicadores">
+    <div class="cv-card" id="kpi-n" data-embeddable><span class="cv-sub">Visualizaciones</span><span class="cv-kpi-v dash-skeleton" data-draw="stat" data-source="kpis" data-field="n" data-row="0" data-fmt="0">—</span><span class="cv-note">Registros en la selección</span></div>
+    <div class="cv-card" id="kpi-sat" data-embeddable><span class="cv-sub">Satisfacción media</span><span class="cv-kpi-v dash-skeleton" data-draw="stat" data-source="kpis" data-field="sat" data-row="0" data-fmt="2">—</span><span class="cv-note">Escala 1 a 5</span></div>
+    <div class="cv-card" id="kpi-rat" data-embeddable><span class="cv-sub">Calificación media</span><span class="cv-kpi-v dash-skeleton" data-draw="stat" data-source="kpis" data-field="rating" data-row="0" data-fmt="2">—</span><span class="cv-note">Estrellas, 1 a 5</span></div>
+    <div class="cv-card" id="kpi-ins" data-embeddable><span class="cv-sub">Usuarios insatisfechos</span><span class="cv-kpi-v dash-skeleton" data-draw="stat" data-source="kpis" data-field="pct_insat" data-row="0" data-fmt="pct">—</span><span class="cv-note">Calificación de 2 o menos</span></div>
+    <div class="cv-card" id="kpi-dur" data-embeddable><span class="cv-sub">Duración media reproducida</span><span class="cv-kpi-v dash-skeleton" data-draw="stat" data-source="kpis" data-field="dur" data-row="0" data-fmt="0">—</span><span class="cv-note">Minutos por visualización</span></div>
+  </section>
+
+  <section id="eda">
+    <h2>1. Distribuciones y valores atípicos</h2>
+    <p class="cv-note">Histogramas de las variables numéricas. Las líneas punteadas marcan los cuartiles Q1 y Q3. Regla IQR (Q1 − 1,5·IQR; Q3 + 1,5·IQR): <span class="cv-num" data-draw="stat" data-source="calidad" data-field="outliers" data-row="0" data-fmt="0">—</span> valores atípicos en edad, duración, calificación y satisfacción.</p>
+    <div class="cv-grid3">
+      <div class="cv-card" id="hist-edad" data-embeddable><h3>Edad (años)</h3><div class="cv-chart small dash-skeleton" data-draw="hist" data-var="age" data-source="vista"></div></div>
+      <div class="cv-card" id="hist-dur" data-embeddable><h3>Duración reproducida (min)</h3><div class="cv-chart small dash-skeleton" data-draw="hist" data-var="duration_minutes" data-source="vista"></div></div>
+      <div class="cv-card" id="hist-sat" data-embeddable><h3>Satisfacción (1–5)</h3><div class="cv-chart small dash-skeleton" data-draw="hist" data-var="satisfaction" data-source="vista"></div></div>
+    </div>
+  </section>
+
+  <section id="correlaciones" class="cv-grid2">
+    <div class="cv-card" id="card-corr" data-embeddable>
+      <h2>2. Mapa de calor de correlaciones</h2>
+      <p class="cv-note">Coeficiente de Pearson entre las variables numéricas. Calificación y satisfacción miden prácticamente lo mismo.</p>
+      <div class="cv-chart dash-skeleton" data-draw="corr" data-source="corr"></div>
+    </div>
+    <div class="cv-card" id="card-heat" data-embeddable>
+      <h2>3. Mapa de calor: satisfacción por género y dispositivo</h2>
+      <p class="cv-note">Satisfacción media de cada combinación. El número pequeño es la cantidad de visualizaciones; celda vacía = sin datos.</p>
+      <div class="cv-chart dash-skeleton" data-draw="heat" data-source="gen_disp"></div>
+    </div>
+  </section>
+
+  <section id="barras" class="cv-grid2">
+    <div class="cv-card" id="card-apiladas" data-embeddable>
+      <h2>4. Barras apiladas: calificaciones por género</h2>
+      <p class="cv-note">Porcentaje de visualizaciones con cada calificación (2 a 5 estrellas) dentro de cada género.</p>
+      <div class="cv-chart dash-skeleton" data-draw="stack" data-source="rating_genero"></div>
+      <div class="cv-legend" aria-hidden="true">
+        <span><i class="cv-sw" data-k="2"></i>2 estrellas</span><span><i class="cv-sw" data-k="3"></i>3</span><span><i class="cv-sw" data-k="4"></i>4</span><span><i class="cv-sw" data-k="5"></i>5</span>
+      </div>
+    </div>
+    <div class="cv-card" id="card-disp" data-embeddable>
+      <h2>5. Satisfacción por dispositivo, con intervalo de confianza</h2>
+      <p class="cv-note">Media e intervalo de confianza del 95 % (t de Student). Intervalos que se solapan indican que la diferencia aún no es concluyente con esta muestra.</p>
+      <div class="cv-chart dash-skeleton" data-draw="ci" data-source="disp"></div>
+    </div>
+  </section>
+
+  <section id="dispersion" class="cv-grid2">
+    <div class="cv-card" id="card-scatter" data-embeddable>
+      <h2>6. Dispersión: duración vs. calificación</h2>
+      <p class="cv-note">Cada punto es una visualización, coloreada por género. Correlación de Pearson en la selección: r = <span class="cv-num" data-draw="stat" data-source="kpis" data-field="r_dur_rating" data-row="0" data-fmt="2">—</span>.</p>
+      <div class="cv-chart dash-skeleton" data-draw="scatter" data-source="vista"></div>
+      <div class="cv-legend" data-draw="genlegend" data-source="vista"></div>
+    </div>
+    <div class="cv-card" id="card-ref" data-embeddable>
+      <h2>7. Calificación y duración promedio por género</h2>
+      <p class="cv-note">Réplica del gráfico referencial del enunciado con los datos reales. La etiqueta indica la duración media en minutos.</p>
+      <div class="cv-chart dash-skeleton" data-draw="genbar" data-source="genero"></div>
+    </div>
+  </section>
+
+  <section id="conclusiones" class="cv-card cv-find" data-embeddable>
+    <h2>Hallazgos y conclusiones</h2>
+    <ol>
+      <li><b>La experiencia en móvil es el principal punto de mejora.</b> Mobile obtiene <span class="cv-num" data-draw="stat" data-source="resumen" data-field="sat_mobile" data-row="0" data-fmt="2">—</span> de satisfacción frente a <span class="cv-num" data-draw="stat" data-source="resumen" data-field="sat_no_mobile" data-row="0" data-fmt="2">—</span> en el resto de dispositivos. Recomendación: auditar la app móvil (calidad de streaming, interfaz, descargas) antes de invertir en nuevo contenido.</li>
+      <li><b>Sci-Fi y Documental son los géneros con peor recepción.</b> Sci-Fi promedia <span class="cv-num" data-draw="stat" data-source="resumen" data-field="sat_scifi" data-row="0" data-fmt="2">—</span> y Documental <span class="cv-num" data-draw="stat" data-source="resumen" data-field="sat_doc" data-row="0" data-fmt="2">—</span>, frente a Romance (<span class="cv-num" data-draw="stat" data-source="resumen" data-field="sat_romance" data-row="0" data-fmt="2">—</span>) y Comedia (<span class="cv-num" data-draw="stat" data-source="resumen" data-field="sat_comedia" data-row="0" data-fmt="2">—</span>). Recomendación: revisar la curaduría del catálogo Sci-Fi y priorizar Romance y Comedia en la portada.</li>
+      <li><b>Más minutos no significa más satisfacción.</b> La correlación entre duración y calificación es de apenas <span class="cv-num" data-draw="stat" data-source="resumen" data-field="r_dur_rating" data-row="0" data-fmt="2">—</span>. Los documentales son los más cortos (<span class="cv-num" data-draw="stat" data-source="resumen" data-field="dur_doc" data-row="0" data-fmt="0">—</span> min de media) y aun así están entre los peor valorados: el problema es el contenido, no su longitud.</li>
+      <li><b>Calificación y satisfacción son redundantes.</b> Su correlación es <span class="cv-num" data-draw="stat" data-source="resumen" data-field="r_rating_sat" data-row="0" data-fmt="2">—</span>. Recomendación: usar una sola como KPI principal y reemplazar la otra por una métrica de comportamiento (abandono, tasa de finalización).</li>
+      <li><b>Los usuarios de 46 a 55 años son el segmento menos satisfecho</b> (<span class="cv-num" data-draw="stat" data-source="resumen" data-field="sat_46_55" data-row="0" data-fmt="2">—</span>), y la edad se asocia con sesiones más largas (r = <span class="cv-num" data-draw="stat" data-source="resumen" data-field="r_age_dur" data-row="0" data-fmt="2">—</span>). Es un público que consume mucho pero no queda conforme: un candidato claro para recomendaciones personalizadas.</li>
+      <li><b>Limitación:</b> la muestra es de <span class="cv-num" data-draw="stat" data-source="resumen" data-field="n" data-row="0" data-fmt="0">—</span> visualizaciones y varios grupos tienen menos de 10 registros, como muestran los intervalos de confianza. Los hallazgos son hipótesis que conviene validar con más datos antes de tomar decisiones de inversión.</li>
+    </ol>
+  </section>
+
+  <details id="metodo">
+    <summary>Metodología y limpieza de datos</summary>
+    <ul>
+      <li>Fuente: streaming_data (<span class="cv-num" data-draw="stat" data-source="calidad" data-field="n" data-row="0" data-fmt="0">—</span> filas, 11 columnas). Sin valores nulos ni filas duplicadas.</li>
+      <li>Corrección de un título mal escrito: “Sobras del Tiempo” se unificó como “Sombras del Tiempo”.</li>
+      <li>Inconsistencia detectada: <span class="cv-num" data-draw="stat" data-source="calidad" data-field="titulos_multigenero" data-row="0" data-fmt="0">—</span> títulos aparecen con más de un género (por ejemplo, “El Viaje Final” figura como Drama, Acción, Comedia y Romance). Se conservó el género registrado en cada visualización y se recomienda a CineView crear una tabla maestra de contenidos.</li>
+      <li>Variables derivadas: rango de edad, mes, trimestre e indicador de insatisfacción (calificación ≤ 2).</li>
+      <li>Valores atípicos: regla del rango intercuartílico (1,5·IQR) sobre las cuatro variables numéricas.</li>
+      <li>Herramientas: Python (pandas) para la limpieza y este tablero interactivo (d3) para el análisis visual. El código de limpieza se entrega en el repositorio.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+// ---------- utilidades compartidas ----------
+window.cv = {
+  num: (v) => (v === null || v === undefined || v === '' ? NaN : +v),
+  mean: (a) => (a.length ? d3.mean(a) : null),
+  pearson: (x, y) => {
+    const n = x.length; if (n < 3) return null;
+    const mx = d3.mean(x), my = d3.mean(y);
+    let sxy = 0, sx = 0, sy = 0;
+    for (let i = 0; i < n; i++) { const a = x[i] - mx, b = y[i] - my; sxy += a * b; sx += a * a; sy += b * b; }
+    return sx && sy ? sxy / Math.sqrt(sx * sy) : null;
+  },
+  t975: (df) => { const t = [12.71,4.30,3.18,2.78,2.57,2.45,2.36,2.31,2.26,2.23,2.20,2.18,2.16,2.14,2.13,2.12,2.11,2.10,2.09,2.09]; return df < 1 ? null : (df <= 20 ? t[df - 1] : 2.05); },
+  genres: ['Acción','Comedia','Documental','Drama','Romance','Sci-Fi'],
+  devices: ['Laptop','Mobile','SmartTV','Tablet'],
+  vars: [['age','Edad'],['duration_minutes','Duración'],['rating','Calificación'],['satisfaction','Satisfacción']],
+  fmt: (v, f) => {
+    if (v === null || v === undefined || (typeof v === 'number' && isNaN(v))) return '—';
+    if (typeof v === 'string') return v;
+    if (f === 'pct') return d3.format('.0%')(v);
+    if (f === '0') return d3.format(',.0f')(v).replace(/,/g, '.');
+    if (f === '2') return d3.format('.2f')(v).replace('.', ',');
+    return String(v);
+  },
+  tip: (el) => { let t = el.querySelector(':scope > .cv-tip'); if (!t) { t = document.createElement('div'); t.className = 'cv-tip'; t.hidden = true; el.appendChild(t); } return t; },
+  showTip: (el, t, ev, lines) => {
+    t.replaceChildren(...lines.map((s, i) => { const d = document.createElement('div'); d.textContent = s; if (i === 0) d.style.fontWeight = '500'; return d; }));
+    t.hidden = false;
+    const r = el.getBoundingClientRect(); let x = ev.clientX - r.left + 12, y = ev.clientY - r.top + 12;
+    const w = t.offsetWidth; if (x + w > r.width) x = Math.max(0, ev.clientX - r.left - w - 12);
+    t.style.left = x + 'px'; t.style.top = y + 'px';
+  },
+  state: (el, ids) => {
+    const st = ids.map((id) => dash.data(id).status);
+    if (st.every((s) => s === 'ok')) { el.classList.remove('dash-skeleton'); return true; }
+    if (st.some((s) => s === 'loading')) return false;
+    el.classList.remove('dash-skeleton');
+    if (st.some((s) => s === 'error' || s === 'missing')) { const p = document.createElement('p'); p.className = 'cv-err'; p.textContent = 'No se pudieron cargar los datos de esta gráfica.'; el.replaceChildren(p); }
+    return false;
+  }
+};
+
+// ---------- cálculos ----------
+dash.calc('base', {
+  title: 'Visualizaciones con tipos numéricos',
+  description: 'Convierte las columnas del CSV limpio a números.',
+  inputs: ['views'],
+  fn: (views) => views.map((r) => ({
+    user_id: r.user_id, country: r.country, gender: r.gender, device: r.device, content_title: r.content_title, genre: r.genre,
+    rango_edad: r.rango_edad, trimestre: r.trimestre,
+    age: +r.age, duration_minutes: +r.duration_minutes, rating: +r.rating, satisfaction: +r.satisfaction, insatisfecho: +r.insatisfecho
+  }))
+});
+
+dash.calc('vista', {
+  title: 'Visualizaciones filtradas',
+  description: 'Las visualizaciones que cumplen los filtros de país, dispositivo y rango de edad.',
+  inputs: ['base'],
+  fn: (base) => { const p = dash.params(); return base.filter((r) => (!p.pais || r.country === p.pais) && (!p.disp || r.device === p.disp) && (!p.edad || r.rango_edad === p.edad)); }
+});
+
+dash.calc('kpis', {
+  title: 'Indicadores de la selección',
+  description: 'Totales y medias de las visualizaciones filtradas.',
+  inputs: ['vista'],
+  fn: (vista) => [{
+    n: vista.length,
+    sat: vista.length ? d3.mean(vista, (r) => r.satisfaction) : null,
+    rating: vista.length ? d3.mean(vista, (r) => r.rating) : null,
+    pct_insat: vista.length ? d3.mean(vista, (r) => r.insatisfecho) : null,
+    dur: vista.length ? d3.mean(vista, (r) => r.duration_minutes) : null,
+    r_dur_rating: cv.pearson(vista.map((r) => r.duration_minutes), vista.map((r) => r.rating))
+  }]
+});
+
+dash.calc('corr', {
+  title: 'Matriz de correlaciones',
+  description: 'Coeficiente de Pearson entre edad, duración, calificación y satisfacción.',
+  inputs: ['vista'],
+  fn: (vista) => cv.vars.flatMap(([a, la]) => cv.vars.map(([b, lb]) => ({ par: la + ' × ' + lb, var1: la, var2: lb, r: cv.pearson(vista.map((x) => x[a]), vista.map((x) => x[b])) })))
+});
+
+dash.calc('gen_disp', {
+  title: 'Satisfacción por género y dispositivo',
+  description: 'Satisfacción media y número de visualizaciones de cada combinación.',
+  inputs: ['vista'],
+  fn: (vista) => cv.genres.flatMap((g) => cv.devices.map((d) => { const s = vista.filter((r) => r.genre === g && r.device === d); return { celda: g + ' · ' + d, genre: g, device: d, n: s.length, sat: s.length ? d3.mean(s, (r) => r.satisfaction) : null }; }))
+});
+
+dash.calc('rating_genero', {
+  title: 'Distribución de calificaciones por género',
+  description: 'Porcentaje de visualizaciones con cada calificación dentro de cada género.',
+  inputs: ['vista'],
+  fn: (vista) => cv.genres.map((g) => { const s = vista.filter((r) => r.genre === g); const row = { genre: g, n: s.length }; [1,2,3,4,5].forEach((k) => { row['r' + k] = s.length ? s.filter((r) => r.rating === k).length / s.length : 0; }); return row; })
+});
+
+dash.calc('disp', {
+  title: 'Satisfacción por dispositivo con IC 95 %',
+  description: 'Media, desviación e intervalo de confianza del 95 % (t de Student) por dispositivo.',
+  inputs: ['vista'],
+  fn: (vista) => cv.devices.map((d) => {
+    const s = vista.filter((r) => r.device === d).map((r) => r.satisfaction), n = s.length, m = n ? d3.mean(s) : null;
+    const sd = n > 1 ? d3.deviation(s) : null, t = cv.t975(n - 1), e = sd !== null && t ? t * sd / Math.sqrt(n) : null;
+    return { device: d, n, sat: m, lo: e !== null ? m - e : null, hi: e !== null ? m + e : null };
+  })
+});
+
+dash.calc('genero', {
+  title: 'Promedios por género',
+  description: 'Calificación, satisfacción y duración medias por género.',
+  inputs: ['vista'],
+  fn: (vista) => cv.genres.map((g) => { const s = vista.filter((r) => r.genre === g); return { genre: g, n: s.length, rating: s.length ? d3.mean(s, (r) => r.rating) : null, sat: s.length ? d3.mean(s, (r) => r.satisfaction) : null, dur: s.length ? d3.mean(s, (r) => r.duration_minutes) : null }; })
+});
+
+dash.calc('calidad', {
+  title: 'Calidad de los datos',
+  description: 'Filas, valores atípicos por la regla IQR y títulos con más de un género, sobre todos los registros.',
+  inputs: ['base'],
+  fn: (base) => {
+    let outliers = 0;
+    cv.vars.forEach(([k]) => { const v = base.map((r) => r[k]).sort(d3.ascending); const q1 = d3.quantile(v, .25), q3 = d3.quantile(v, .75), i = q3 - q1; outliers += v.filter((x) => x < q1 - 1.5 * i || x > q3 + 1.5 * i).length; });
+    const multi = d3.rollups(base, (s) => new Set(s.map((r) => r.genre)).size, (r) => r.content_title).filter(([, k]) => k > 1).length;
+    return [{ n: base.length, outliers, titulos_multigenero: multi }];
+  }
+});
+
+dash.calc('resumen', {
+  title: 'Cifras de las conclusiones',
+  description: 'Medias y correlaciones sobre los 50 registros, sin filtros.',
+  inputs: ['base'],
+  fn: (base) => {
+    const m = (f) => { const s = base.filter(f); return s.length ? d3.mean(s, (r) => r.satisfaction) : null; };
+    const byDev = cv.devices.map((d) => [d, m((r) => r.device === d)]).sort((a, b) => a[1] - b[1]);
+    const byGen = cv.genres.map((g) => [g, m((r) => r.genre === g)]).sort((a, b) => a[1] - b[1]);
+    const col = (k) => base.map((r) => r[k]);
+    return [{
+      n: base.length,
+      sat_global: d3.mean(base, (r) => r.satisfaction),
+      peor_disp: byDev[0][0], peor_disp_sat: byDev[0][1],
+      peor_gen: byGen[0][0], peor_gen_sat: byGen[0][1],
+      sat_mobile: m((r) => r.device === 'Mobile'), sat_no_mobile: m((r) => r.device !== 'Mobile'),
+      sat_scifi: m((r) => r.genre === 'Sci-Fi'), sat_doc: m((r) => r.genre === 'Documental'),
+      sat_romance: m((r) => r.genre === 'Romance'), sat_comedia: m((r) => r.genre === 'Comedia'),
+      sat_46_55: m((r) => r.rango_edad === '46-55'),
+      dur_doc: d3.mean(base.filter((r) => r.genre === 'Documental'), (r) => r.duration_minutes),
+      r_dur_rating: cv.pearson(col('duration_minutes'), col('rating')),
+      r_rating_sat: cv.pearson(col('rating'), col('satisfaction')),
+      r_age_dur: cv.pearson(col('age'), col('duration_minutes'))
+    }];
+  }
+});
+
+// ---------- filtros ----------
+document.querySelectorAll('select.cv-f').forEach((sel) => {
+  sel.addEventListener('change', () => dash.setParams({ [sel.dataset.param]: sel.value || null }));
+});
+document.querySelectorAll('#cv-reset').forEach((b) => b.addEventListener('click', () => {
+  dash.resetParams();
+  document.querySelectorAll('select.cv-f').forEach((s) => { s.value = ''; });
+}));
+dash.onData(() => {
+  const p = dash.params();
+  document.querySelectorAll('select.cv-f').forEach((s) => { if (document.activeElement !== s) s.value = p[s.dataset.param] ?? ''; });
+  document.querySelectorAll('.cv-sw').forEach((sw) => { sw.style.background = dash.colors[0]; sw.style.opacity = { 2: .25, 3: .5, 4: .75, 5: 1 }[sw.dataset.k]; });
+});
+</script>
+
+<script>
+// ---------- cifras en texto y tarjetas ----------
+dash.draw('stat', (el) => {
+  const d = dash.data(el.dataset.source);
+  if (d.status === 'loading') return;
+  el.classList.remove('dash-skeleton');
+  if (d.status !== 'ok' || !d.data || !d.data.length) { el.textContent = '—'; return; }
+  el.textContent = cv.fmt(d.data[+el.dataset.row || 0][el.dataset.field], el.dataset.fmt);
+});
+
+// ---------- histogramas ----------
+dash.draw('hist', (el) => {
+  el.replaceChildren();
+  if (!cv.state(el, ['vista'])) return;
+  const k = el.dataset.var, v = dash.data('vista').data.map((r) => r[k]);
+  if (!v.length) { const p = document.createElement('p'); p.className = 'cv-note'; p.textContent = 'Sin registros con estos filtros.'; el.append(p); return; }
+  const W = el.clientWidth || 300, H = 190, m = { t: 10, r: 10, b: 24, l: 28 };
+  const domain = { age: [15, 65], duration_minutes: [40, 170], satisfaction: [2.5, 5], rating: [1, 5] }[k];
+  const x = d3.scaleLinear().domain(domain).range([m.l, W - m.r]);
+  const bins = d3.bin().domain(domain).thresholds(k === 'satisfaction' ? 10 : 10)(v);
+  const y = d3.scaleLinear().domain([0, d3.max(bins, (b) => b.length) || 1]).nice().range([H - m.b, m.t]);
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Histograma de ' + k);
+  svg.append('g').attr('class', 'cv-gridline').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - m.l - m.r)).tickFormat('')).call((g) => g.select('.domain').remove());
+  const tip = cv.tip(el);
+  svg.append('g').selectAll('rect').data(bins).join('rect')
+    .attr('x', (b) => x(b.x0) + 1).attr('width', (b) => Math.max(0, x(b.x1) - x(b.x0) - 2))
+    .attr('y', (b) => y(b.length)).attr('height', (b) => y(0) - y(b.length)).style('fill', dash.colors[0])
+    .on('mousemove', (ev, b) => cv.showTip(el, tip, ev, [`${cv.fmt(b.x0, '2')} – ${cv.fmt(b.x1, '2')}`, `${b.length} visualizaciones`]))
+    .on('mouseleave', () => { tip.hidden = true; });
+  const s = v.slice().sort(d3.ascending);
+  [d3.quantile(s, .25), d3.quantile(s, .75)].forEach((q) => svg.append('line').attr('x1', x(q)).attr('x2', x(q)).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '3 3'));
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(5));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4)).call((g) => g.select('.domain').remove());
+  cv.tip(el);
+});
+
+// ---------- mapa de calor de correlaciones ----------
+dash.draw('corr', (el) => {
+  el.replaceChildren();
+  if (!cv.state(el, ['corr'])) return;
+  const rows = dash.data('corr').data, labs = cv.vars.map((v) => v[1]);
+  const W = el.clientWidth || 360, m = { t: 8, r: 8, b: 40, l: 86 }, side = Math.min(W - m.l - m.r, 360), H = side + m.t + m.b;
+  const x = d3.scaleBand().domain(labs).range([m.l, m.l + side]).padding(0.04), y = d3.scaleBand().domain(labs).range([m.t, m.t + side]).padding(0.04);
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Mapa de calor de correlaciones de Pearson');
+  const tip = cv.tip(el);
+  const g = svg.append('g').selectAll('g').data(rows).join('g');
+  g.append('rect').attr('x', (d) => x(d.var1)).attr('y', (d) => y(d.var2)).attr('width', x.bandwidth()).attr('height', y.bandwidth()).attr('rx', 3)
+    .style('fill', (d) => (d.r !== null && d.r < 0 ? dash.colors[1] : dash.colors[0])).style('opacity', (d) => (d.r === null ? 0.05 : 0.1 + 0.9 * Math.abs(d.r)))
+    .on('mousemove', (ev, d) => cv.showTip(el, tip, ev, [d.par, 'r = ' + cv.fmt(d.r, '2')])).on('mouseleave', () => { tip.hidden = true; });
+  g.append('text').attr('x', (d) => x(d.var1) + x.bandwidth() / 2).attr('y', (d) => y(d.var2) + y.bandwidth() / 2).attr('dy', '0.35em').attr('text-anchor', 'middle')
+    .style('fill', 'var(--color-fg)').style('font-size', 'var(--cds-font-size-caption)').style('pointer-events', 'none').text((d) => cv.fmt(d.r, '2'));
+  svg.append('g').attr('transform', `translate(0,${m.t + side})`).call(d3.axisBottom(x).tickSize(0)).call((a) => a.select('.domain').remove());
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickSize(0)).call((a) => a.select('.domain').remove());
+  const lg = d3.select(el).append('div').attr('class', 'cv-legend');
+  lg.append('span').call((s) => { s.append('i').style('background', dash.colors[0]); s.append('span').text('correlación positiva'); });
+  lg.append('span').call((s) => { s.append('i').style('background', dash.colors[1]); s.append('span').text('negativa (más intenso = más fuerte)'); });
+  cv.tip(el);
+});
+
+// ---------- mapa de calor género × dispositivo ----------
+dash.draw('heat', (el) => {
+  el.replaceChildren();
+  if (!cv.state(el, ['gen_disp'])) return;
+  const rows = dash.data('gen_disp').data;
+  const W = el.clientWidth || 380, m = { t: 8, r: 8, b: 28, l: 84 }, cellH = 36, H = m.t + m.b + cellH * cv.genres.length;
+  const x = d3.scaleBand().domain(cv.devices).range([m.l, W - m.r]).padding(0.04), y = d3.scaleBand().domain(cv.genres).range([m.t, H - m.b]).padding(0.06);
+  const c = d3.scaleLinear().domain([2.5, 5]).range([0.12, 1]).clamp(true);
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Mapa de calor de satisfacción media por género y dispositivo');
+  const tip = cv.tip(el);
+  const g = svg.append('g').selectAll('g').data(rows).join('g');
+  g.append('rect').attr('x', (d) => x(d.device)).attr('y', (d) => y(d.genre)).attr('width', x.bandwidth()).attr('height', y.bandwidth()).attr('rx', 3)
+    .style('fill', (d) => (d.n ? dash.colors[0] : 'var(--color-border-line)')).style('opacity', (d) => (d.n ? c(d.sat) : 0.35))
+    .on('mousemove', (ev, d) => cv.showTip(el, tip, ev, [d.celda, d.n ? `Satisfacción ${cv.fmt(d.sat, '2')}` : 'Sin datos', `${d.n} visualizaciones`])).on('mouseleave', () => { tip.hidden = true; });
+  g.filter((d) => d.n).append('text').attr('x', (d) => x(d.device) + x.bandwidth() / 2).attr('y', (d) => y(d.genre) + y.bandwidth() / 2).attr('dy', '0.35em').attr('text-anchor', 'middle')
+    .style('fill', 'var(--color-fg)').style('font-size', 'var(--cds-font-size-caption)').style('pointer-events', 'none')
+    .text((d) => cv.fmt(d.sat, '2') + (x.bandwidth() > 70 ? `  (n=${d.n})` : ''));
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickSize(0)).call((a) => a.select('.domain').remove());
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickSize(0)).call((a) => a.select('.domain').remove());
+  cv.tip(el);
+});
+
+// ---------- barras apiladas ----------
+dash.draw('stack', (el) => {
+  el.replaceChildren();
+  if (!cv.state(el, ['rating_genero'])) return;
+  const rows = dash.data('rating_genero').data.filter((r) => r.n > 0), keys = ['r2', 'r3', 'r4', 'r5'], op = { r2: .25, r3: .5, r4: .75, r5: 1 };
+  if (!rows.length) { const p = document.createElement('p'); p.className = 'cv-note'; p.textContent = 'Sin registros con estos filtros.'; el.append(p); return; }
+  const W = el.clientWidth || 380, m = { t: 6, r: 24, b: 24, l: 84 }, H = m.t + m.b + 34 * rows.length;
+  const y = d3.scaleBand().domain(rows.map((r) => r.genre)).range([m.t, H - m.b]).padding(0.25), x = d3.scaleLinear().domain([0, 1]).range([m.l, W - m.r]);
+  const series = d3.stack().keys(keys)(rows);
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Barras apiladas al 100 % de calificaciones por género');
+  const tip = cv.tip(el);
+  svg.append('g').selectAll('g').data(series).join('g').style('fill', dash.colors[0]).style('opacity', (s) => op[s.key])
+    .selectAll('rect').data((s) => s.map((p) => ({ p, key: s.key }))).join('rect')
+    .attr('x', (d) => x(d.p[0])).attr('width', (d) => Math.max(0, x(d.p[1]) - x(d.p[0]) - 1)).attr('y', (d) => y(d.p.data.genre)).attr('height', y.bandwidth())
+    .on('mousemove', (ev, d) => cv.showTip(el, tip, ev, [d.p.data.genre, `${d.key.slice(1)} estrellas: ${cv.fmt(d.p.data[d.key], 'pct')}`, `n = ${d.p.data.n}`])).on('mouseleave', () => { tip.hidden = true; });
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(4).tickFormat(d3.format('.0%')));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickSize(0)).call((a) => a.select('.domain').remove());
+  cv.tip(el);
+});
+
+// ---------- IC por dispositivo ----------
+dash.draw('ci', (el) => {
+  el.replaceChildren();
+  if (!cv.state(el, ['disp'])) return;
+  const rows = dash.data('disp').data.filter((r) => r.n > 0);
+  if (!rows.length) { const p = document.createElement('p'); p.className = 'cv-note'; p.textContent = 'Sin registros con estos filtros.'; el.append(p); return; }
+  const W = el.clientWidth || 380, m = { t: 8, r: 16, b: 28, l: 72 }, H = m.t + m.b + 52 * rows.length;
+  const y = d3.scaleBand().domain(rows.map((r) => r.device)).range([m.t, H - m.b]).padding(0.4), x = d3.scaleLinear().domain([2, 5.5]).range([m.l, W - m.r]).clamp(true);
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Satisfacción media por dispositivo con intervalo de confianza del 95 %');
+  svg.append('g').attr('class', 'cv-gridline').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(6).tickSize(-(H - m.t - m.b)).tickFormat('')).call((g) => g.select('.domain').remove());
+  const tip = cv.tip(el);
+  const g = svg.append('g').selectAll('g').data(rows).join('g').attr('transform', (d) => `translate(0,${y(d.device) + y.bandwidth() / 2})`);
+  g.filter((d) => d.lo !== null).append('line').attr('x1', (d) => x(d.lo)).attr('x2', (d) => x(d.hi)).style('stroke', (d) => (d.device === 'Mobile' ? 'var(--cds-chart-status-critical)' : dash.colors[0])).style('stroke-width', 3).style('opacity', .45);
+  g.append('circle').attr('cx', (d) => x(d.sat)).attr('r', 6).style('fill', (d) => (d.device === 'Mobile' ? 'var(--cds-chart-status-critical)' : dash.colors[0]))
+    .on('mousemove', (ev, d) => cv.showTip(el, tip, ev, [d.device, `Media ${cv.fmt(d.sat, '2')}`, d.lo !== null ? `IC 95 %: ${cv.fmt(d.lo, '2')} – ${cv.fmt(d.hi, '2')}` : 'IC no calculable', `n = ${d.n}`])).on('mouseleave', () => { tip.hidden = true; });
+  g.append('text').attr('class', 'cv-lbl').attr('x', (d) => x(d.sat)).attr('y', -10).attr('text-anchor', 'middle').text((d) => cv.fmt(d.sat, '2'));
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(6));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickSize(0)).call((a) => a.select('.domain').remove());
+  cv.tip(el);
+});
+
+// ---------- dispersión ----------
+dash.draw('scatter', (el) => {
+  el.replaceChildren();
+  if (!cv.state(el, ['vista'])) return;
+  const rows = dash.data('vista').data;
+  const W = el.clientWidth || 380, H = 280, m = { t: 12, r: 14, b: 34, l: 34 };
+  const x = d3.scaleLinear().domain([40, 170]).range([m.l, W - m.r]), y = d3.scaleLinear().domain([1.5, 5.5]).range([H - m.b, m.t]);
+  const col = (g) => dash.colors[cv.genres.indexOf(g) % dash.colors.length];
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Dispersión de duración reproducida frente a calificación, por género');
+  svg.append('g').attr('class', 'cv-gridline').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - m.l - m.r)).tickFormat('')).call((g) => g.select('.domain').remove());
+  const tip = cv.tip(el);
+  const jit = (r) => ((parseInt(r.user_id.slice(1), 10) * 37) % 11 - 5) * 0.03;
+  svg.append('g').selectAll('circle').data(rows).join('circle').attr('cx', (d) => x(d.duration_minutes)).attr('cy', (d) => y(d.rating + jit(d))).attr('r', 5)
+    .style('fill', (d) => col(d.genre)).style('opacity', .8)
+    .on('mousemove', (ev, d) => cv.showTip(el, tip, ev, [`${d.content_title} (${d.genre})`, `${d.duration_minutes} min · ${d.rating} estrellas`, `${d.device} · ${d.country}`])).on('mouseleave', () => { tip.hidden = true; });
+  if (rows.length > 2) {
+    const xs = rows.map((r) => r.duration_minutes), ys = rows.map((r) => r.rating), mx = d3.mean(xs), my = d3.mean(ys);
+    const b = d3.sum(xs, (v, i) => (v - mx) * (ys[i] - my)) / d3.sum(xs, (v) => (v - mx) ** 2), a = my - b * mx;
+    if (isFinite(b)) svg.append('line').attr('x1', x(40)).attr('x2', x(170)).attr('y1', y(a + b * 40)).attr('y2', y(a + b * 170)).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 3');
+  }
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(6));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4)).call((g) => g.select('.domain').remove());
+  svg.append('text').attr('class', 'cv-lbl').attr('x', W - m.r).attr('y', H - 4).attr('text-anchor', 'end').text('Duración (min)');
+  svg.append('text').attr('class', 'cv-lbl').attr('x', m.l + 4).attr('y', m.t + 4).text('Calificación');
+  cv.tip(el);
+});
+
+dash.draw('genlegend', (el) => {
+  el.replaceChildren(...cv.genres.map((g, i) => { const s = document.createElement('span'), sw = document.createElement('i'); sw.style.background = dash.colors[i % dash.colors.length]; s.append(sw, document.createTextNode(g)); return s; }));
+});
+
+// ---------- gráfico referencial por género ----------
+dash.draw('genbar', (el) => {
+  el.replaceChildren();
+  if (!cv.state(el, ['genero'])) return;
+  const rows = dash.data('genero').data.filter((r) => r.n > 0).sort((a, b) => b.rating - a.rating);
+  if (!rows.length) { const p = document.createElement('p'); p.className = 'cv-note'; p.textContent = 'Sin registros con estos filtros.'; el.append(p); return; }
+  const W = el.clientWidth || 380, m = { t: 6, r: 90, b: 24, l: 84 }, H = m.t + m.b + 34 * rows.length;
+  const y = d3.scaleBand().domain(rows.map((r) => r.genre)).range([m.t, H - m.b]).padding(0.25), x = d3.scaleLinear().domain([0, 5]).range([m.l, W - m.r]);
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Calificación media por género con duración media');
+  const tip = cv.tip(el);
+  svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', x(0)).attr('y', (d) => y(d.genre)).attr('height', y.bandwidth()).attr('width', (d) => x(d.rating) - x(0)).attr('rx', 2)
+    .style('fill', dash.colors[0])
+    .on('mousemove', (ev, d) => cv.showTip(el, tip, ev, [d.genre, `Calificación ${cv.fmt(d.rating, '2')}`, `Satisfacción ${cv.fmt(d.sat, '2')}`, `Duración ${cv.fmt(d.dur, '0')} min · n = ${d.n}`])).on('mouseleave', () => { tip.hidden = true; });
+  svg.append('g').selectAll('text').data(rows).join('text').attr('class', 'cv-lbl').attr('x', (d) => x(d.rating) + 6).attr('y', (d) => y(d.genre) + y.bandwidth() / 2).attr('dy', '0.35em')
+    .text((d) => `${cv.fmt(d.rating, '2')} · ${cv.fmt(d.dur, '0')} min`);
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(5));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickSize(0)).call((a) => a.select('.domain').remove());
+  cv.tip(el);
+});
+</script>
+
+<p class="cv-foot">Código y datos: <a href="https://github.com/julianbeltran-hsj/Despliegues-visualizaci-n-data">repositorio del proyecto</a> · Elaborado con Python (pandas) y D3.js.</p>
+</div>
+<script>dash._render();</script>
+</body></html>

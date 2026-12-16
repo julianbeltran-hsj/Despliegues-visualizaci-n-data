@@ -1,0 +1,51 @@
+user_id,age,country,gender,device,content_title,genre,duration_minutes,view_date,rating,satisfaction,mes,trimestre,rango_edad,insatisfecho
+U0001,32,Colombia,M,Laptop,El Viaje Final,Drama,124,2023-01-08,5,4.6,2023-01,2023Q1,26-35,0
+U0002,47,Chile,F,SmartTV,Sombras del Tiempo,Acción,112,2023-02-15,4,4.2,2023-02,2023Q1,46-55,0
+U0003,21,México,M,Mobile,Planeta Azul,Documental,78,2023-03-12,3,3.5,2023-03,2023Q1,18-25,0
+U0004,37,Perú,F,Tablet,Ciudad de Acero,Sci-Fi,143,2023-04-05,5,4.9,2023-04,2023Q2,36-45,0
+U0005,42,Argentina,O,Laptop,Caminos Cruzados,Romance,128,2023-04-30,4,4.1,2023-04,2023Q2,36-45,0
+U0006,29,España,F,SmartTV,Horizonte Perdido,Drama,92,2023-05-14,5,4.8,2023-05,2023Q2,26-35,0
+U0007,55,Colombia,M,Mobile,Memoria Artificial,Sci-Fi,109,2023-05-29,2,2.7,2023-05,2023Q2,46-55,1
+U0008,33,México,F,Tablet,El Viaje Final,Acción,165,2023-06-09,5,4.7,2023-06,2023Q2,26-35,0
+U0009,20,Chile,M,Mobile,Planeta Azul,Documental,47,2023-06-25,3,3.4,2023-06,2023Q2,18-25,0
+U0010,62,Perú,F,SmartTV,Ciudad de Acero,Comedia,75,2023-07-03,4,4.1,2023-07,2023Q3,56-65,0
+U0011,28,Argentina,O,Laptop,Sombras del Tiempo,Drama,131,2023-07-19,5,4.9,2023-07,2023Q3,26-35,0
+U0012,38,España,M,Tablet,Ruptura Digital,Acción,158,2023-08-02,3,3.3,2023-08,2023Q3,36-45,0
+U0013,46,Colombia,F,SmartTV,Caminos Cruzados,Romance,126,2023-08-18,4,4.4,2023-08,2023Q3,46-55,0
+U0014,52,Chile,M,Mobile,Memoria Artificial,Sci-Fi,95,2023-09-01,2,2.5,2023-09,2023Q3,46-55,1
+U0015,18,México,F,Tablet,El Viaje Final,Comedia,71,2023-09-13,4,4.4,2023-09,2023Q3,18-25,0
+U0016,25,Perú,M,Laptop,Planeta Azul,Documental,63,2023-09-27,3,3.7,2023-09,2023Q3,18-25,0
+U0017,61,Argentina,F,SmartTV,Ciudad de Acero,Sci-Fi,154,2023-10-05,5,4.8,2023-10,2023Q4,56-65,0
+U0018,36,España,O,Mobile,Ruptura Digital,Acción,138,2023-10-21,2,2.9,2023-10,2023Q4,36-45,1
+U0019,48,Colombia,F,Laptop,Sombras del Tiempo,Drama,99,2023-11-02,4,4.3,2023-11,2023Q4,46-55,0
+U0020,23,Chile,M,Mobile,Caminos Cruzados,Romance,84,2023-11-15,5,4.6,2023-11,2023Q4,18-25,0
+U0021,34,México,F,Tablet,Memoria Artificial,Sci-Fi,144,2023-11-29,3,3.3,2023-11,2023Q4,26-35,0
+U0022,30,Perú,M,Laptop,Ciudad de Acero,Comedia,112,2023-12-11,4,4.1,2023-12,2023Q4,26-35,0
+U0023,55,Argentina,F,SmartTV,Planeta Azul,Documental,52,2023-12-25,3,3.5,2023-12,2023Q4,46-55,0
+U0024,43,España,O,Mobile,El Viaje Final,Acción,121,2023-12-30,5,4.9,2023-12,2023Q4,36-45,0
+U0025,26,Colombia,F,Tablet,Horizonte Perdido,Drama,87,2023-12-31,4,4.2,2023-12,2023Q4,26-35,0
+U0026,31,Chile,M,Laptop,Destino Fragmentado,Comedia,120,2023-01-13,4,4.0,2023-01,2023Q1,26-35,0
+U0027,39,México,O,SmartTV,El Viaje Final,Romance,108,2023-02-20,5,4.8,2023-02,2023Q1,36-45,0
+U0028,53,Perú,F,Mobile,Memoria Artificial,Sci-Fi,152,2023-03-18,3,3.4,2023-03,2023Q1,46-55,0
+U0029,19,Argentina,M,Tablet,Ciudad de Acero,Acción,95,2023-04-02,5,4.6,2023-04,2023Q2,18-25,0
+U0030,27,España,F,Laptop,Planeta Azul,Documental,65,2023-05-11,3,3.3,2023-05,2023Q2,26-35,0
+U0031,42,Colombia,M,Mobile,Sobre la Luz,Drama,130,2023-06-07,4,4.5,2023-06,2023Q2,36-45,0
+U0032,49,Chile,F,SmartTV,Caminos Cruzados,Romance,120,2023-07-02,5,4.7,2023-07,2023Q3,46-55,0
+U0033,24,México,M,Tablet,El Viaje Final,Acción,110,2023-08-09,4,4.2,2023-08,2023Q3,18-25,0
+U0034,61,Perú,F,Laptop,Horizonte Perdido,Comedia,140,2023-09-05,5,4.9,2023-09,2023Q3,56-65,0
+U0035,37,Argentina,O,SmartTV,Ruptura Digital,Sci-Fi,100,2023-09-18,2,2.8,2023-09,2023Q3,36-45,1
+U0036,45,España,M,Mobile,Planeta Azul,Documental,77,2023-10-11,3,3.6,2023-10,2023Q4,36-45,0
+U0037,22,Colombia,F,Tablet,Ciudad de Acero,Acción,128,2023-11-07,5,4.9,2023-11,2023Q4,18-25,0
+U0038,28,Chile,O,Laptop,Memoria Artificial,Drama,146,2023-11-25,4,4.3,2023-11,2023Q4,26-35,0
+U0039,50,México,M,SmartTV,El Viaje Final,Comedia,112,2023-12-09,5,4.8,2023-12,2023Q4,46-55,0
+U0040,35,Perú,F,Mobile,Sombras del Tiempo,Romance,98,2023-12-19,3,3.7,2023-12,2023Q4,26-35,0
+U0041,41,Argentina,M,Laptop,Caminos Cruzados,Sci-Fi,102,2023-01-03,4,4.2,2023-01,2023Q1,36-45,0
+U0042,33,España,F,Tablet,Horizonte Perdido,Documental,119,2023-02-18,5,4.8,2023-02,2023Q1,26-35,0
+U0043,60,Colombia,O,SmartTV,Planeta Azul,Drama,142,2023-03-14,2,2.5,2023-03,2023Q1,56-65,1
+U0044,38,Chile,M,Mobile,El Viaje Final,Acción,150,2023-04-21,5,4.9,2023-04,2023Q2,36-45,0
+U0045,27,México,F,Laptop,Ruptura Digital,Comedia,106,2023-05-26,4,4.1,2023-05,2023Q2,26-35,0
+U0046,56,Perú,O,SmartTV,Memoria Artificial,Drama,134,2023-06-20,5,4.8,2023-06,2023Q2,56-65,0
+U0047,48,Argentina,F,Tablet,Ciudad de Acero,Sci-Fi,160,2023-07-15,3,3.3,2023-07,2023Q3,46-55,0
+U0048,30,España,M,Laptop,Planeta Azul,Documental,90,2023-08-10,4,4.5,2023-08,2023Q3,26-35,0
+U0049,25,Colombia,F,Mobile,Horizonte Perdido,Romance,99,2023-09-12,5,4.7,2023-09,2023Q3,18-25,0
+U0050,53,Chile,O,Tablet,El Viaje Final,Acción,145,2023-10-29,3,3.6,2023-10,2023Q4,46-55,0
