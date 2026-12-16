@@ -1,0 +1,900 @@
+{"ts": "2024-12-20T07:07:56", "tienda": "Bogotá Sur", "categoria": "Juguetes", "canal": "Online", "monto": 255600.0}
+{"ts": "2024-12-20T07:25:26", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 3397600.0}
+{"ts": "2024-12-20T07:27:35", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1072300.0}
+{"ts": "2024-12-20T07:28:05", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 70400.0}
+{"ts": "2024-12-20T07:28:34", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 97500.0}
+{"ts": "2024-12-20T07:39:25", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 32500.0}
+{"ts": "2024-12-20T07:45:43", "tienda": "Barranquilla", "categoria": "Ropa", "canal": "Tienda", "monto": 177100.0}
+{"ts": "2024-12-20T07:53:12", "tienda": "Barranquilla", "categoria": "Electrodomésticos", "canal": "Online", "monto": 786000.0}
+{"ts": "2024-12-20T07:55:39", "tienda": "Bogotá Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 97700.0}
+{"ts": "2024-12-20T07:56:02", "tienda": "Barranquilla", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 69400.0}
+{"ts": "2024-12-20T08:00:32", "tienda": "Barranquilla", "categoria": "Tecnología", "canal": "Tienda", "monto": 3101900.0}
+{"ts": "2024-12-20T08:02:35", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 18100.0}
+{"ts": "2024-12-20T08:05:08", "tienda": "Bucaramanga", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 17800.0}
+{"ts": "2024-12-20T08:07:31", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 31000.0}
+{"ts": "2024-12-20T08:07:57", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 12200.0}
+{"ts": "2024-12-20T08:07:57", "tienda": "Bucaramanga", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 87800.0}
+{"ts": "2024-12-20T08:09:50", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 28700.0}
+{"ts": "2024-12-20T08:11:04", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 28600.0}
+{"ts": "2024-12-20T08:11:37", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1189400.0}
+{"ts": "2024-12-20T08:12:37", "tienda": "Cali Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 32900.0}
+{"ts": "2024-12-20T08:13:33", "tienda": "Bogotá Norte", "categoria": "Juguetes", "canal": "Tienda", "monto": 169900.0}
+{"ts": "2024-12-20T08:15:29", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 30900.0}
+{"ts": "2024-12-20T08:18:02", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 26700.0}
+{"ts": "2024-12-20T08:19:58", "tienda": "Villavicencio", "categoria": "Juguetes", "canal": "Tienda", "monto": 114000.0}
+{"ts": "2024-12-20T08:20:08", "tienda": "Villavicencio", "categoria": "Juguetes", "canal": "Tienda", "monto": 63200.0}
+{"ts": "2024-12-20T08:25:11", "tienda": "Barranquilla", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1427500.0}
+{"ts": "2024-12-20T08:26:03", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 24200.0}
+{"ts": "2024-12-20T08:26:06", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1366900.0}
+{"ts": "2024-12-20T08:31:00", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 52000.0}
+{"ts": "2024-12-20T08:32:16", "tienda": "Barranquilla", "categoria": "Ropa", "canal": "Online", "monto": 92200.0}
+{"ts": "2024-12-20T08:32:43", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 28800.0}
+{"ts": "2024-12-20T08:33:57", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 35600.0}
+{"ts": "2024-12-20T08:35:21", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Tienda", "monto": 41000.0}
+{"ts": "2024-12-20T08:38:26", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Tienda", "monto": 47700.0}
+{"ts": "2024-12-20T08:39:54", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 3218500.0}
+{"ts": "2024-12-20T08:40:21", "tienda": "Medellín Centro", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 919700.0}
+{"ts": "2024-12-20T08:43:58", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 40500.0}
+{"ts": "2024-12-20T08:44:07", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 524700.0}
+{"ts": "2024-12-20T08:44:20", "tienda": "Medellín Centro", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 550200.0}
+{"ts": "2024-12-20T08:46:20", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 65900.0}
+{"ts": "2024-12-20T08:48:08", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 40300.0}
+{"ts": "2024-12-20T08:48:44", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 46500.0}
+{"ts": "2024-12-20T08:49:46", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 2742300.0}
+{"ts": "2024-12-20T08:50:20", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 3064900.0}
+{"ts": "2024-12-20T08:50:29", "tienda": "Medellín Centro", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 432100.0}
+{"ts": "2024-12-20T08:54:28", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 591500.0}
+{"ts": "2024-12-20T08:57:36", "tienda": "Bogotá Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 276800.0}
+{"ts": "2024-12-20T08:58:51", "tienda": "Medellín Centro", "categoria": "Ropa", "canal": "Tienda", "monto": 128100.0}
+{"ts": "2024-12-20T09:00:50", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 40500.0}
+{"ts": "2024-12-20T09:02:24", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 22200.0}
+{"ts": "2024-12-20T09:07:08", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 47600.0}
+{"ts": "2024-12-20T09:08:25", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 1167900.0}
+{"ts": "2024-12-20T09:09:37", "tienda": "Medellín Centro", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 42500.0}
+{"ts": "2024-12-20T09:09:58", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Online", "monto": 22900.0}
+{"ts": "2024-12-20T09:10:24", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Online", "monto": 4628000.0}
+{"ts": "2024-12-20T09:11:33", "tienda": "Bucaramanga", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 20200.0}
+{"ts": "2024-12-20T09:13:50", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Online", "monto": 41700.0}
+{"ts": "2024-12-20T09:15:35", "tienda": "Bucaramanga", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1278300.0}
+{"ts": "2024-12-20T09:15:58", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1091500.0}
+{"ts": "2024-12-20T09:16:07", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 22100.0}
+{"ts": "2024-12-20T09:16:20", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 33400.0}
+{"ts": "2024-12-20T09:18:49", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Online", "monto": 19500.0}
+{"ts": "2024-12-20T09:22:49", "tienda": "Bogotá Sur", "categoria": "Juguetes", "canal": "Tienda", "monto": 98000.0}
+{"ts": "2024-12-20T09:23:14", "tienda": "Bogotá Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 195700.0}
+{"ts": "2024-12-20T09:23:21", "tienda": "Bogotá Norte", "categoria": "Ropa", "canal": "Tienda", "monto": 384100.0}
+{"ts": "2024-12-20T09:26:30", "tienda": "Medellín Centro", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 50400.0}
+{"ts": "2024-12-20T09:31:50", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 8300.0}
+{"ts": "2024-12-20T09:32:35", "tienda": "Barranquilla", "categoria": "Juguetes", "canal": "Tienda", "monto": 146900.0}
+{"ts": "2024-12-20T09:33:43", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 41000.0}
+{"ts": "2024-12-20T09:33:58", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 27800.0}
+{"ts": "2024-12-20T09:39:15", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 790600.0}
+{"ts": "2024-12-20T09:39:55", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 1706000.0}
+{"ts": "2024-12-20T09:41:12", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1306000.0}
+{"ts": "2024-12-20T09:45:36", "tienda": "Cali Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 30800.0}
+{"ts": "2024-12-20T09:46:04", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 55700.0}
+{"ts": "2024-12-20T09:46:37", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 5183800.0}
+{"ts": "2024-12-20T09:47:20", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 5056600.0}
+{"ts": "2024-12-20T09:48:56", "tienda": "Villavicencio", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 307000.0}
+{"ts": "2024-12-20T09:50:16", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 25700.0}
+{"ts": "2024-12-20T09:51:56", "tienda": "Bogotá Norte", "categoria": "Juguetes", "canal": "Tienda", "monto": 103400.0}
+{"ts": "2024-12-20T09:52:00", "tienda": "Villavicencio", "categoria": "Ropa", "canal": "Tienda", "monto": 122900.0}
+{"ts": "2024-12-20T09:55:44", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 63400.0}
+{"ts": "2024-12-20T09:59:05", "tienda": "Barranquilla", "categoria": "Ropa", "canal": "Tienda", "monto": 142000.0}
+{"ts": "2024-12-20T10:00:17", "tienda": "Medellín Centro", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 565200.0}
+{"ts": "2024-12-20T10:00:50", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Online", "monto": 65900.0}
+{"ts": "2024-12-20T10:01:29", "tienda": "Barranquilla", "categoria": "Juguetes", "canal": "Tienda", "monto": 102900.0}
+{"ts": "2024-12-20T10:02:30", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 26800.0}
+{"ts": "2024-12-20T10:03:12", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 6200.0}
+{"ts": "2024-12-20T10:03:17", "tienda": "Barranquilla", "categoria": "Juguetes", "canal": "Tienda", "monto": 117800.0}
+{"ts": "2024-12-20T10:04:20", "tienda": "Villavicencio", "categoria": "Ropa", "canal": "Tienda", "monto": 63100.0}
+{"ts": "2024-12-20T10:05:05", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 5320800.0}
+{"ts": "2024-12-20T10:06:43", "tienda": "Bucaramanga", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 49400.0}
+{"ts": "2024-12-20T10:07:33", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Tienda", "monto": 8800.0}
+{"ts": "2024-12-20T10:08:22", "tienda": "Medellín Centro", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 600400.0}
+{"ts": "2024-12-20T10:08:37", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 1531700.0}
+{"ts": "2024-12-20T10:09:49", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 21600.0}
+{"ts": "2024-12-20T10:11:00", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Tienda", "monto": 42000.0}
+{"ts": "2024-12-20T10:11:17", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 30100.0}
+{"ts": "2024-12-20T10:13:32", "tienda": "Barranquilla", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 24600.0}
+{"ts": "2024-12-20T10:14:22", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 84100.0}
+{"ts": "2024-12-20T10:14:40", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 9400.0}
+{"ts": "2024-12-20T10:15:36", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Tienda", "monto": 54100.0}
+{"ts": "2024-12-20T10:17:02", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 3140800.0}
+{"ts": "2024-12-20T10:17:31", "tienda": "Medellín Centro", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 16200.0}
+{"ts": "2024-12-20T10:17:44", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 20600.0}
+{"ts": "2024-12-20T10:18:31", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 1738400.0}
+{"ts": "2024-12-20T10:21:29", "tienda": "Bucaramanga", "categoria": "Ropa", "canal": "Tienda", "monto": 155000.0}
+{"ts": "2024-12-20T10:23:01", "tienda": "Bucaramanga", "categoria": "Tecnología", "canal": "Online", "monto": 2536700.0}
+{"ts": "2024-12-20T10:23:15", "tienda": "Barranquilla", "categoria": "Ropa", "canal": "Tienda", "monto": 126700.0}
+{"ts": "2024-12-20T10:25:58", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Online", "monto": 766300.0}
+{"ts": "2024-12-20T10:26:54", "tienda": "Cali Sur", "categoria": "Juguetes", "canal": "Online", "monto": 148900.0}
+{"ts": "2024-12-20T10:27:58", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 20000.0}
+{"ts": "2024-12-20T10:28:45", "tienda": "Bogotá Norte", "categoria": "Ropa", "canal": "Online", "monto": 176000.0}
+{"ts": "2024-12-20T10:29:51", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 21500.0}
+{"ts": "2024-12-20T10:31:30", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Online", "monto": 305100.0}
+{"ts": "2024-12-20T10:32:51", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 54400.0}
+{"ts": "2024-12-20T10:33:17", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 971100.0}
+{"ts": "2024-12-20T10:33:23", "tienda": "Medellín Centro", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 467300.0}
+{"ts": "2024-12-20T10:33:30", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 33700.0}
+{"ts": "2024-12-20T10:38:01", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 64300.0}
+{"ts": "2024-12-20T10:40:07", "tienda": "Barranquilla", "categoria": "Juguetes", "canal": "Online", "monto": 144500.0}
+{"ts": "2024-12-20T10:40:12", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 5180800.0}
+{"ts": "2024-12-20T10:40:50", "tienda": "Bogotá Norte", "categoria": "Juguetes", "canal": "Tienda", "monto": 90200.0}
+{"ts": "2024-12-20T10:42:04", "tienda": "Medellín Centro", "categoria": "Aseo y hogar", "canal": "Online", "monto": 17400.0}
+{"ts": "2024-12-20T10:42:48", "tienda": "Barranquilla", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 953800.0}
+{"ts": "2024-12-20T10:42:52", "tienda": "Medellín Centro", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 915100.0}
+{"ts": "2024-12-20T10:43:19", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Online", "monto": 3730600.0}
+{"ts": "2024-12-20T10:44:09", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 529100.0}
+{"ts": "2024-12-20T10:46:27", "tienda": "Bogotá Sur", "categoria": "Electrodomésticos", "canal": "Online", "monto": 565000.0}
+{"ts": "2024-12-20T10:46:56", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Online", "monto": 10600.0}
+{"ts": "2024-12-20T10:47:00", "tienda": "Bucaramanga", "categoria": "Ropa", "canal": "Tienda", "monto": 136200.0}
+{"ts": "2024-12-20T10:47:20", "tienda": "Bucaramanga", "categoria": "Tecnología", "canal": "Tienda", "monto": 5564400.0}
+{"ts": "2024-12-20T10:51:17", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Tienda", "monto": 104400.0}
+{"ts": "2024-12-20T10:52:39", "tienda": "Barranquilla", "categoria": "Juguetes", "canal": "Tienda", "monto": 97000.0}
+{"ts": "2024-12-20T10:53:17", "tienda": "Bucaramanga", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 465100.0}
+{"ts": "2024-12-20T10:53:49", "tienda": "Barranquilla", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 527700.0}
+{"ts": "2024-12-20T10:54:48", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 5965300.0}
+{"ts": "2024-12-20T10:55:02", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 81500.0}
+{"ts": "2024-12-20T10:55:06", "tienda": "Bogotá Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1404200.0}
+{"ts": "2024-12-20T10:55:27", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 13900.0}
+{"ts": "2024-12-20T10:57:17", "tienda": "Villavicencio", "categoria": "Ropa", "canal": "Tienda", "monto": 131600.0}
+{"ts": "2024-12-20T10:58:38", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 10800.0}
+{"ts": "2024-12-20T10:58:45", "tienda": "Bucaramanga", "categoria": "Tecnología", "canal": "Tienda", "monto": 4007100.0}
+{"ts": "2024-12-20T10:59:29", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 11500.0}
+{"ts": "2024-12-20T10:59:38", "tienda": "Bucaramanga", "categoria": "Juguetes", "canal": "Tienda", "monto": 154200.0}
+{"ts": "2024-12-20T11:00:00", "tienda": "Barranquilla", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 46100.0}
+{"ts": "2024-12-20T11:00:11", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 15600.0}
+{"ts": "2024-12-20T11:00:58", "tienda": "Cali Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 90500.0}
+{"ts": "2024-12-20T11:01:01", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 17900.0}
+{"ts": "2024-12-20T11:05:55", "tienda": "Medellín Centro", "categoria": "Juguetes", "canal": "Online", "monto": 56500.0}
+{"ts": "2024-12-20T11:06:26", "tienda": "Barranquilla", "categoria": "Tecnología", "canal": "Tienda", "monto": 4242400.0}
+{"ts": "2024-12-20T11:06:31", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 14500.0}
+{"ts": "2024-12-20T11:08:50", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 12600.0}
+{"ts": "2024-12-20T11:10:49", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 82600.0}
+{"ts": "2024-12-20T11:10:53", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 2263200.0}
+{"ts": "2024-12-20T11:11:55", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Tienda", "monto": 125900.0}
+{"ts": "2024-12-20T11:13:08", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 39500.0}
+{"ts": "2024-12-20T11:15:03", "tienda": "Bogotá Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 209800.0}
+{"ts": "2024-12-20T11:15:57", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 16600.0}
+{"ts": "2024-12-20T11:17:23", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 2314100.0}
+{"ts": "2024-12-20T11:17:59", "tienda": "Medellín Centro", "categoria": "Juguetes", "canal": "Tienda", "monto": 105600.0}
+{"ts": "2024-12-20T11:19:02", "tienda": "Villavicencio", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 86600.0}
+{"ts": "2024-12-20T11:19:14", "tienda": "Medellín Centro", "categoria": "Aseo y hogar", "canal": "Online", "monto": 87000.0}
+{"ts": "2024-12-20T11:19:42", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Online", "monto": 375500.0}
+{"ts": "2024-12-20T11:19:53", "tienda": "Medellín Poblado", "categoria": "Juguetes", "canal": "Tienda", "monto": 81700.0}
+{"ts": "2024-12-20T11:21:04", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 27200.0}
+{"ts": "2024-12-20T11:21:04", "tienda": "Villavicencio", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 37100.0}
+{"ts": "2024-12-20T11:22:41", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 4609400.0}
+{"ts": "2024-12-20T11:22:45", "tienda": "Cali Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 278400.0}
+{"ts": "2024-12-20T11:22:48", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 16500.0}
+{"ts": "2024-12-20T11:24:43", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 45900.0}
+{"ts": "2024-12-20T11:24:52", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 22600.0}
+{"ts": "2024-12-20T11:25:41", "tienda": "Villavicencio", "categoria": "Ropa", "canal": "Tienda", "monto": 512200.0}
+{"ts": "2024-12-20T11:26:02", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 772500.0}
+{"ts": "2024-12-20T11:26:11", "tienda": "Bucaramanga", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1088100.0}
+{"ts": "2024-12-20T11:27:06", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1037200.0}
+{"ts": "2024-12-20T11:27:17", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 30800.0}
+{"ts": "2024-12-20T11:27:55", "tienda": "Barranquilla", "categoria": "Tecnología", "canal": "Tienda", "monto": 2453800.0}
+{"ts": "2024-12-20T11:29:14", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 1506700.0}
+{"ts": "2024-12-20T11:29:24", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 2865400.0}
+{"ts": "2024-12-20T11:32:49", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Online", "monto": 16800.0}
+{"ts": "2024-12-20T11:33:09", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Online", "monto": 24200.0}
+{"ts": "2024-12-20T11:33:21", "tienda": "Bogotá Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 627000.0}
+{"ts": "2024-12-20T11:35:48", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Online", "monto": 26300.0}
+{"ts": "2024-12-20T11:35:52", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 585400.0}
+{"ts": "2024-12-20T11:38:46", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Online", "monto": 24100.0}
+{"ts": "2024-12-20T11:40:42", "tienda": "Bucaramanga", "categoria": "Tecnología", "canal": "Tienda", "monto": 1199500.0}
+{"ts": "2024-12-20T11:41:56", "tienda": "Cali Sur", "categoria": "Aseo y hogar", "canal": "Online", "monto": 15300.0}
+{"ts": "2024-12-20T11:42:43", "tienda": "Villavicencio", "categoria": "Ropa", "canal": "Tienda", "monto": 101000.0}
+{"ts": "2024-12-20T11:42:53", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 76000.0}
+{"ts": "2024-12-20T11:43:58", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 2000200.0}
+{"ts": "2024-12-20T11:45:05", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 27000.0}
+{"ts": "2024-12-20T11:48:40", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 3069600.0}
+{"ts": "2024-12-20T11:49:19", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Online", "monto": 1922200.0}
+{"ts": "2024-12-20T11:49:36", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Tienda", "monto": 28000.0}
+{"ts": "2024-12-20T11:50:28", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 1750000.0}
+{"ts": "2024-12-20T11:50:33", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 24700.0}
+{"ts": "2024-12-20T11:50:52", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 2747800.0}
+{"ts": "2024-12-20T11:51:05", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 77800.0}
+{"ts": "2024-12-20T11:51:52", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Online", "monto": 35100.0}
+{"ts": "2024-12-20T11:52:13", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 22400.0}
+{"ts": "2024-12-20T11:52:28", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Online", "monto": 65900.0}
+{"ts": "2024-12-20T11:54:06", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 4902200.0}
+{"ts": "2024-12-20T11:55:23", "tienda": "Bucaramanga", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 21100.0}
+{"ts": "2024-12-20T11:55:58", "tienda": "Medellín Poblado", "categoria": "Juguetes", "canal": "Online", "monto": 81800.0}
+{"ts": "2024-12-20T11:56:35", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 78400.0}
+{"ts": "2024-12-20T11:58:15", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 86200.0}
+{"ts": "2024-12-20T11:58:54", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 16800.0}
+{"ts": "2024-12-20T11:58:56", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Online", "monto": 425700.0}
+{"ts": "2024-12-20T12:01:00", "tienda": "Villavicencio", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 30000.0}
+{"ts": "2024-12-20T12:01:05", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Online", "monto": 40800.0}
+{"ts": "2024-12-20T12:02:37", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 22000.0}
+{"ts": "2024-12-20T12:05:36", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 35700.0}
+{"ts": "2024-12-20T12:06:43", "tienda": "Bucaramanga", "categoria": "Tecnología", "canal": "Tienda", "monto": 2316000.0}
+{"ts": "2024-12-20T12:07:15", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 23100.0}
+{"ts": "2024-12-20T12:10:36", "tienda": "Bogotá Norte", "categoria": "Ropa", "canal": "Tienda", "monto": 85300.0}
+{"ts": "2024-12-20T12:11:16", "tienda": "Medellín Centro", "categoria": "Juguetes", "canal": "Tienda", "monto": 58700.0}
+{"ts": "2024-12-20T12:11:53", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Online", "monto": 3587800.0}
+{"ts": "2024-12-20T12:12:02", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 36500.0}
+{"ts": "2024-12-20T12:13:02", "tienda": "Medellín Centro", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 822000.0}
+{"ts": "2024-12-20T12:13:17", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 48400.0}
+{"ts": "2024-12-20T12:13:27", "tienda": "Barranquilla", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 49000.0}
+{"ts": "2024-12-20T12:14:33", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 16200.0}
+{"ts": "2024-12-20T12:15:36", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 40200.0}
+{"ts": "2024-12-20T12:16:44", "tienda": "Bogotá Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 598300.0}
+{"ts": "2024-12-20T12:16:58", "tienda": "Bogotá Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 53500.0}
+{"ts": "2024-12-20T12:17:33", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 2087900.0}
+{"ts": "2024-12-20T12:18:20", "tienda": "Barranquilla", "categoria": "Aseo y hogar", "canal": "Online", "monto": 17100.0}
+{"ts": "2024-12-20T12:20:22", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 38500.0}
+{"ts": "2024-12-20T12:21:08", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 758900.0}
+{"ts": "2024-12-20T12:22:05", "tienda": "Barranquilla", "categoria": "Tecnología", "canal": "Tienda", "monto": 1037500.0}
+{"ts": "2024-12-20T12:22:22", "tienda": "Bogotá Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 64300.0}
+{"ts": "2024-12-20T12:22:40", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Online", "monto": 55700.0}
+{"ts": "2024-12-20T12:25:57", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Tienda", "monto": 90100.0}
+{"ts": "2024-12-20T12:26:38", "tienda": "Barranquilla", "categoria": "Ropa", "canal": "Tienda", "monto": 131900.0}
+{"ts": "2024-12-20T12:27:01", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 20200.0}
+{"ts": "2024-12-20T12:29:29", "tienda": "Villavicencio", "categoria": "Tecnología", "canal": "Tienda", "monto": 2419300.0}
+{"ts": "2024-12-20T12:30:05", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 3139000.0}
+{"ts": "2024-12-20T12:30:28", "tienda": "Cali Sur", "categoria": "Juguetes", "canal": "Tienda", "monto": 82800.0}
+{"ts": "2024-12-20T12:30:56", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 34900.0}
+{"ts": "2024-12-20T12:31:55", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Online", "monto": 56900.0}
+{"ts": "2024-12-20T12:32:24", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 33300.0}
+{"ts": "2024-12-20T12:33:12", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 21300.0}
+{"ts": "2024-12-20T12:34:45", "tienda": "Bucaramanga", "categoria": "Ropa", "canal": "Tienda", "monto": 224800.0}
+{"ts": "2024-12-20T12:35:22", "tienda": "Barranquilla", "categoria": "Ropa", "canal": "Tienda", "monto": 166500.0}
+{"ts": "2024-12-20T12:37:43", "tienda": "Barranquilla", "categoria": "Juguetes", "canal": "Tienda", "monto": 115500.0}
+{"ts": "2024-12-20T12:37:58", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 13200.0}
+{"ts": "2024-12-20T12:40:47", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 2530300.0}
+{"ts": "2024-12-20T12:41:04", "tienda": "Bucaramanga", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 73400.0}
+{"ts": "2024-12-20T12:41:25", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 3737800.0}
+{"ts": "2024-12-20T12:42:46", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 51200.0}
+{"ts": "2024-12-20T12:43:20", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Online", "monto": 488500.0}
+{"ts": "2024-12-20T12:43:35", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 23700.0}
+{"ts": "2024-12-20T12:44:08", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 3689700.0}
+{"ts": "2024-12-20T12:48:01", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 841100.0}
+{"ts": "2024-12-20T12:48:27", "tienda": "Bucaramanga", "categoria": "Juguetes", "canal": "Tienda", "monto": 178900.0}
+{"ts": "2024-12-20T12:48:34", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Online", "monto": 113100.0}
+{"ts": "2024-12-20T12:48:57", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 890300.0}
+{"ts": "2024-12-20T12:52:46", "tienda": "Bucaramanga", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 20300.0}
+{"ts": "2024-12-20T12:55:30", "tienda": "Bogotá Norte", "categoria": "Juguetes", "canal": "Tienda", "monto": 146200.0}
+{"ts": "2024-12-20T12:55:52", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 4446500.0}
+{"ts": "2024-12-20T12:56:16", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 29800.0}
+{"ts": "2024-12-20T12:56:32", "tienda": "Villavicencio", "categoria": "Tecnología", "canal": "Tienda", "monto": 1911100.0}
+{"ts": "2024-12-20T12:57:07", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 22800.0}
+{"ts": "2024-12-20T12:57:14", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 25900.0}
+{"ts": "2024-12-20T12:58:12", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 518500.0}
+{"ts": "2024-12-20T12:58:36", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 598600.0}
+{"ts": "2024-12-20T13:00:45", "tienda": "Bucaramanga", "categoria": "Juguetes", "canal": "Tienda", "monto": 61700.0}
+{"ts": "2024-12-20T13:00:49", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 19800.0}
+{"ts": "2024-12-20T13:00:49", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 16400.0}
+{"ts": "2024-12-20T13:01:19", "tienda": "Bucaramanga", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 583300.0}
+{"ts": "2024-12-20T13:01:24", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 38400.0}
+{"ts": "2024-12-20T13:02:07", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 29700.0}
+{"ts": "2024-12-20T13:03:44", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Online", "monto": 79500.0}
+{"ts": "2024-12-20T13:05:01", "tienda": "Medellín Centro", "categoria": "Juguetes", "canal": "Tienda", "monto": 115900.0}
+{"ts": "2024-12-20T13:05:08", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 16600.0}
+{"ts": "2024-12-20T13:05:21", "tienda": "Bucaramanga", "categoria": "Juguetes", "canal": "Tienda", "monto": 99000.0}
+{"ts": "2024-12-20T13:05:30", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 32500.0}
+{"ts": "2024-12-20T13:05:44", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Online", "monto": 94700.0}
+{"ts": "2024-12-20T13:07:04", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 3055700.0}
+{"ts": "2024-12-20T13:07:44", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 2455600.0}
+{"ts": "2024-12-20T13:10:11", "tienda": "Bucaramanga", "categoria": "Tecnología", "canal": "Tienda", "monto": 4454600.0}
+{"ts": "2024-12-20T13:10:23", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 61200.0}
+{"ts": "2024-12-20T13:11:16", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 15600.0}
+{"ts": "2024-12-20T13:12:39", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1166600.0}
+{"ts": "2024-12-20T13:13:23", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 26600.0}
+{"ts": "2024-12-20T13:14:33", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 860100.0}
+{"ts": "2024-12-20T13:15:23", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 115200.0}
+{"ts": "2024-12-20T13:15:40", "tienda": "Barranquilla", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 407600.0}
+{"ts": "2024-12-20T13:16:10", "tienda": "Barranquilla", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 424100.0}
+{"ts": "2024-12-20T13:17:20", "tienda": "Bucaramanga", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 15500.0}
+{"ts": "2024-12-20T13:17:47", "tienda": "Bucaramanga", "categoria": "Tecnología", "canal": "Tienda", "monto": 2994600.0}
+{"ts": "2024-12-20T13:18:19", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 15800.0}
+{"ts": "2024-12-20T13:18:29", "tienda": "Bucaramanga", "categoria": "Electrodomésticos", "canal": "Online", "monto": 1287300.0}
+{"ts": "2024-12-20T13:19:00", "tienda": "Villavicencio", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1409000.0}
+{"ts": "2024-12-20T13:20:54", "tienda": "Bucaramanga", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 572600.0}
+{"ts": "2024-12-20T13:22:20", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 1984700.0}
+{"ts": "2024-12-20T13:22:54", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 381300.0}
+{"ts": "2024-12-20T13:23:28", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 2648400.0}
+{"ts": "2024-12-20T13:23:44", "tienda": "Medellín Centro", "categoria": "Juguetes", "canal": "Online", "monto": 114700.0}
+{"ts": "2024-12-20T13:25:14", "tienda": "Medellín Centro", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1113300.0}
+{"ts": "2024-12-20T13:25:54", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 51200.0}
+{"ts": "2024-12-20T13:26:28", "tienda": "Bucaramanga", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1296400.0}
+{"ts": "2024-12-20T13:26:57", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Online", "monto": 929500.0}
+{"ts": "2024-12-20T13:27:48", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 39200.0}
+{"ts": "2024-12-20T13:28:00", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1206400.0}
+{"ts": "2024-12-20T13:28:29", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 67500.0}
+{"ts": "2024-12-20T13:32:15", "tienda": "Barranquilla", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 490900.0}
+{"ts": "2024-12-20T13:32:23", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Online", "monto": 2751300.0}
+{"ts": "2024-12-20T13:32:44", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 18400.0}
+{"ts": "2024-12-20T13:33:08", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 26600.0}
+{"ts": "2024-12-20T13:35:07", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 41300.0}
+{"ts": "2024-12-20T13:36:14", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 13400.0}
+{"ts": "2024-12-20T13:37:58", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 1642500.0}
+{"ts": "2024-12-20T13:40:43", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 506000.0}
+{"ts": "2024-12-20T13:40:49", "tienda": "Barranquilla", "categoria": "Ropa", "canal": "Tienda", "monto": 326700.0}
+{"ts": "2024-12-20T13:41:34", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 43400.0}
+{"ts": "2024-12-20T13:42:16", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Online", "monto": 48000.0}
+{"ts": "2024-12-20T13:42:48", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 14800.0}
+{"ts": "2024-12-20T13:43:11", "tienda": "Villavicencio", "categoria": "Tecnología", "canal": "Tienda", "monto": 3685000.0}
+{"ts": "2024-12-20T13:44:22", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 16000.0}
+{"ts": "2024-12-20T13:46:08", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1814500.0}
+{"ts": "2024-12-20T13:48:06", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 31200.0}
+{"ts": "2024-12-20T13:48:12", "tienda": "Barranquilla", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 817000.0}
+{"ts": "2024-12-20T13:48:29", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 80300.0}
+{"ts": "2024-12-20T13:50:58", "tienda": "Cali Sur", "categoria": "Aseo y hogar", "canal": "Online", "monto": 16600.0}
+{"ts": "2024-12-20T13:51:11", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 21900.0}
+{"ts": "2024-12-20T13:54:52", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 22800.0}
+{"ts": "2024-12-20T13:55:04", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1681300.0}
+{"ts": "2024-12-20T13:55:30", "tienda": "Villavicencio", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 9800.0}
+{"ts": "2024-12-20T13:55:32", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Online", "monto": 1345800.0}
+{"ts": "2024-12-20T13:57:14", "tienda": "Barranquilla", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1241100.0}
+{"ts": "2024-12-20T13:57:24", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Online", "monto": 11500.0}
+{"ts": "2024-12-20T13:57:35", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 73300.0}
+{"ts": "2024-12-20T14:00:03", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Online", "monto": 517200.0}
+{"ts": "2024-12-20T14:00:46", "tienda": "Medellín Centro", "categoria": "Juguetes", "canal": "Tienda", "monto": 98000.0}
+{"ts": "2024-12-20T14:01:00", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Online", "monto": 661900.0}
+{"ts": "2024-12-20T14:01:02", "tienda": "Bucaramanga", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 69300.0}
+{"ts": "2024-12-20T14:01:24", "tienda": "Villavicencio", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 18500.0}
+{"ts": "2024-12-20T14:03:34", "tienda": "Bucaramanga", "categoria": "Juguetes", "canal": "Online", "monto": 220700.0}
+{"ts": "2024-12-20T14:04:50", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 61700.0}
+{"ts": "2024-12-20T14:05:41", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 5406500.0}
+{"ts": "2024-12-20T14:06:54", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Tienda", "monto": 52200.0}
+{"ts": "2024-12-20T14:08:20", "tienda": "Cali Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 115000.0}
+{"ts": "2024-12-20T14:08:38", "tienda": "Barranquilla", "categoria": "Ropa", "canal": "Tienda", "monto": 72500.0}
+{"ts": "2024-12-20T14:09:34", "tienda": "Bucaramanga", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 633400.0}
+{"ts": "2024-12-20T14:10:29", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 18900.0}
+{"ts": "2024-12-20T14:11:42", "tienda": "Bucaramanga", "categoria": "Ropa", "canal": "Tienda", "monto": 324700.0}
+{"ts": "2024-12-20T14:12:09", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 33200.0}
+{"ts": "2024-12-20T14:12:18", "tienda": "Villavicencio", "categoria": "Tecnología", "canal": "Tienda", "monto": 5983800.0}
+{"ts": "2024-12-20T14:12:20", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 2700000.0}
+{"ts": "2024-12-20T14:12:25", "tienda": "Barranquilla", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 18000.0}
+{"ts": "2024-12-20T14:16:35", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Online", "monto": 29500.0}
+{"ts": "2024-12-20T14:16:45", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 42300.0}
+{"ts": "2024-12-20T14:18:50", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 373600.0}
+{"ts": "2024-12-20T14:19:08", "tienda": "Bogotá Norte", "categoria": "Ropa", "canal": "Online", "monto": 162700.0}
+{"ts": "2024-12-20T14:21:55", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 20200.0}
+{"ts": "2024-12-20T14:22:02", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Online", "monto": 1833200.0}
+{"ts": "2024-12-20T14:22:19", "tienda": "Bogotá Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1494100.0}
+{"ts": "2024-12-20T14:23:53", "tienda": "Villavicencio", "categoria": "Tecnología", "canal": "Tienda", "monto": 1819200.0}
+{"ts": "2024-12-20T14:24:00", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 20500.0}
+{"ts": "2024-12-20T14:25:04", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 21000.0}
+{"ts": "2024-12-20T14:26:32", "tienda": "Barranquilla", "categoria": "Juguetes", "canal": "Tienda", "monto": 56600.0}
+{"ts": "2024-12-20T14:27:56", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Online", "monto": 871100.0}
+{"ts": "2024-12-20T14:28:01", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 45800.0}
+{"ts": "2024-12-20T14:28:25", "tienda": "Bogotá Norte", "categoria": "Ropa", "canal": "Online", "monto": 84400.0}
+{"ts": "2024-12-20T14:28:42", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 31300.0}
+{"ts": "2024-12-20T14:29:56", "tienda": "Villavicencio", "categoria": "Ropa", "canal": "Tienda", "monto": 149800.0}
+{"ts": "2024-12-20T14:30:20", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 3338400.0}
+{"ts": "2024-12-20T14:30:49", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 20100.0}
+{"ts": "2024-12-20T14:36:32", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 70900.0}
+{"ts": "2024-12-20T14:36:35", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Online", "monto": 28000.0}
+{"ts": "2024-12-20T14:38:35", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 28700.0}
+{"ts": "2024-12-20T14:40:15", "tienda": "Villavicencio", "categoria": "Juguetes", "canal": "Online", "monto": 114400.0}
+{"ts": "2024-12-20T14:41:33", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 21700.0}
+{"ts": "2024-12-20T14:43:13", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 315500.0}
+{"ts": "2024-12-20T14:46:11", "tienda": "Medellín Centro", "categoria": "Ropa", "canal": "Tienda", "monto": 105500.0}
+{"ts": "2024-12-20T14:46:31", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Tienda", "monto": 144100.0}
+{"ts": "2024-12-20T14:47:51", "tienda": "Barranquilla", "categoria": "Tecnología", "canal": "Tienda", "monto": 2411100.0}
+{"ts": "2024-12-20T14:50:37", "tienda": "Bucaramanga", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 20900.0}
+{"ts": "2024-12-20T14:51:12", "tienda": "Villavicencio", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 26900.0}
+{"ts": "2024-12-20T14:52:50", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 37800.0}
+{"ts": "2024-12-20T14:54:51", "tienda": "Cali Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 16500.0}
+{"ts": "2024-12-20T14:56:32", "tienda": "Barranquilla", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 711300.0}
+{"ts": "2024-12-20T14:56:34", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 41900.0}
+{"ts": "2024-12-20T14:57:47", "tienda": "Bucaramanga", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 876800.0}
+{"ts": "2024-12-20T14:58:49", "tienda": "Bogotá Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 275500.0}
+{"ts": "2024-12-20T15:00:15", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 19500.0}
+{"ts": "2024-12-20T15:00:29", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 37100.0}
+{"ts": "2024-12-20T15:00:54", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 21400.0}
+{"ts": "2024-12-20T15:02:31", "tienda": "Barranquilla", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 614700.0}
+{"ts": "2024-12-20T15:05:06", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 22700.0}
+{"ts": "2024-12-20T15:05:55", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Online", "monto": 35300.0}
+{"ts": "2024-12-20T15:06:15", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 55100.0}
+{"ts": "2024-12-20T15:07:22", "tienda": "Bogotá Norte", "categoria": "Ropa", "canal": "Tienda", "monto": 250500.0}
+{"ts": "2024-12-20T15:09:30", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 27300.0}
+{"ts": "2024-12-20T15:09:30", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 57800.0}
+{"ts": "2024-12-20T15:10:29", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 179200.0}
+{"ts": "2024-12-20T15:12:02", "tienda": "Villavicencio", "categoria": "Tecnología", "canal": "Tienda", "monto": 1923600.0}
+{"ts": "2024-12-20T15:13:05", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Online", "monto": 2454400.0}
+{"ts": "2024-12-20T15:13:29", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 1751000.0}
+{"ts": "2024-12-20T15:13:44", "tienda": "Cali Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 9400.0}
+{"ts": "2024-12-20T15:15:08", "tienda": "Barranquilla", "categoria": "Ropa", "canal": "Tienda", "monto": 32700.0}
+{"ts": "2024-12-20T15:16:05", "tienda": "Bogotá Norte", "categoria": "Ropa", "canal": "Online", "monto": 112100.0}
+{"ts": "2024-12-20T15:17:41", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Online", "monto": 49300.0}
+{"ts": "2024-12-20T15:18:13", "tienda": "Bogotá Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 139100.0}
+{"ts": "2024-12-20T15:18:47", "tienda": "Bogotá Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 162100.0}
+{"ts": "2024-12-20T15:20:52", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 13900.0}
+{"ts": "2024-12-20T15:23:25", "tienda": "Barranquilla", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 46100.0}
+{"ts": "2024-12-20T15:24:09", "tienda": "Bucaramanga", "categoria": "Ropa", "canal": "Tienda", "monto": 518900.0}
+{"ts": "2024-12-20T15:24:34", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 49700.0}
+{"ts": "2024-12-20T15:25:03", "tienda": "Bucaramanga", "categoria": "Tecnología", "canal": "Tienda", "monto": 2020600.0}
+{"ts": "2024-12-20T15:27:48", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 33200.0}
+{"ts": "2024-12-20T15:28:03", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 621900.0}
+{"ts": "2024-12-20T15:28:08", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 5759400.0}
+{"ts": "2024-12-20T15:28:28", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1335400.0}
+{"ts": "2024-12-20T15:29:38", "tienda": "Cali Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 127800.0}
+{"ts": "2024-12-20T15:30:00", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Online", "monto": 31800.0}
+{"ts": "2024-12-20T15:31:14", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 32200.0}
+{"ts": "2024-12-20T15:32:04", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 8400.0}
+{"ts": "2024-12-20T15:35:01", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 37600.0}
+{"ts": "2024-12-20T15:35:45", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 56700.0}
+{"ts": "2024-12-20T15:38:32", "tienda": "Villavicencio", "categoria": "Tecnología", "canal": "Tienda", "monto": 2274700.0}
+{"ts": "2024-12-20T15:39:00", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 37600.0}
+{"ts": "2024-12-20T15:39:26", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 1875900.0}
+{"ts": "2024-12-20T15:41:53", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Tienda", "monto": 162200.0}
+{"ts": "2024-12-20T15:43:22", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 2536200.0}
+{"ts": "2024-12-20T15:44:15", "tienda": "Barranquilla", "categoria": "Tecnología", "canal": "Tienda", "monto": 3035400.0}
+{"ts": "2024-12-20T15:45:30", "tienda": "Cali Sur", "categoria": "Juguetes", "canal": "Tienda", "monto": 125500.0}
+{"ts": "2024-12-20T15:45:36", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 29400.0}
+{"ts": "2024-12-20T15:47:03", "tienda": "Barranquilla", "categoria": "Juguetes", "canal": "Tienda", "monto": 125900.0}
+{"ts": "2024-12-20T15:47:19", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 55600.0}
+{"ts": "2024-12-20T15:47:35", "tienda": "Medellín Centro", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 32300.0}
+{"ts": "2024-12-20T15:47:46", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 22000.0}
+{"ts": "2024-12-20T15:47:57", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 10280200.0}
+{"ts": "2024-12-20T15:49:24", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Online", "monto": 35700.0}
+{"ts": "2024-12-20T15:51:53", "tienda": "Barranquilla", "categoria": "Ropa", "canal": "Tienda", "monto": 268000.0}
+{"ts": "2024-12-20T15:53:53", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 28900.0}
+{"ts": "2024-12-20T15:55:44", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1011200.0}
+{"ts": "2024-12-20T15:58:28", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 2210700.0}
+{"ts": "2024-12-20T16:00:03", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Online", "monto": 38300.0}
+{"ts": "2024-12-20T16:00:35", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Online", "monto": 34800.0}
+{"ts": "2024-12-20T16:00:43", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Tienda", "monto": 13600.0}
+{"ts": "2024-12-20T16:01:19", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 1459300.0}
+{"ts": "2024-12-20T16:01:58", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 2577800.0}
+{"ts": "2024-12-20T16:02:02", "tienda": "Medellín Centro", "categoria": "Juguetes", "canal": "Tienda", "monto": 72700.0}
+{"ts": "2024-12-20T16:02:14", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 39200.0}
+{"ts": "2024-12-20T16:04:05", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 130900.0}
+{"ts": "2024-12-20T16:04:27", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 24600.0}
+{"ts": "2024-12-20T16:05:47", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 21900.0}
+{"ts": "2024-12-20T16:06:57", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 1997200.0}
+{"ts": "2024-12-20T16:07:07", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 2872200.0}
+{"ts": "2024-12-20T16:07:08", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Online", "monto": 27300.0}
+{"ts": "2024-12-20T16:07:48", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 507400.0}
+{"ts": "2024-12-20T16:07:53", "tienda": "Bogotá Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 202900.0}
+{"ts": "2024-12-20T16:08:11", "tienda": "Bogotá Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 84300.0}
+{"ts": "2024-12-20T16:08:15", "tienda": "Barranquilla", "categoria": "Juguetes", "canal": "Tienda", "monto": 84500.0}
+{"ts": "2024-12-20T16:08:27", "tienda": "Villavicencio", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 440900.0}
+{"ts": "2024-12-20T16:09:10", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 32700.0}
+{"ts": "2024-12-20T16:09:33", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 58900.0}
+{"ts": "2024-12-20T16:09:58", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 9800.0}
+{"ts": "2024-12-20T16:11:46", "tienda": "Cali Sur", "categoria": "Juguetes", "canal": "Online", "monto": 112500.0}
+{"ts": "2024-12-20T16:11:58", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 83300.0}
+{"ts": "2024-12-20T16:12:27", "tienda": "Villavicencio", "categoria": "Electrodomésticos", "canal": "Online", "monto": 384300.0}
+{"ts": "2024-12-20T16:12:58", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 74700.0}
+{"ts": "2024-12-20T16:15:13", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Tienda", "monto": 221400.0}
+{"ts": "2024-12-20T16:16:26", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 17900.0}
+{"ts": "2024-12-20T16:16:42", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Tienda", "monto": 256300.0}
+{"ts": "2024-12-20T16:17:19", "tienda": "Bogotá Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1378700.0}
+{"ts": "2024-12-20T16:19:00", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 517400.0}
+{"ts": "2024-12-20T16:20:01", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1007000.0}
+{"ts": "2024-12-20T16:20:15", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 48200.0}
+{"ts": "2024-12-20T16:21:09", "tienda": "Medellín Poblado", "categoria": "Juguetes", "canal": "Tienda", "monto": 56500.0}
+{"ts": "2024-12-20T16:22:26", "tienda": "Bogotá Sur", "categoria": "Electrodomésticos", "canal": "Online", "monto": 913200.0}
+{"ts": "2024-12-20T16:22:26", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Online", "monto": 32400.0}
+{"ts": "2024-12-20T16:22:37", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 1202600.0}
+{"ts": "2024-12-20T16:23:12", "tienda": "Medellín Centro", "categoria": "Aseo y hogar", "canal": "Online", "monto": 15700.0}
+{"ts": "2024-12-20T16:23:16", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 2092500.0}
+{"ts": "2024-12-20T16:23:29", "tienda": "Bucaramanga", "categoria": "Tecnología", "canal": "Tienda", "monto": 2255700.0}
+{"ts": "2024-12-20T16:24:06", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 27300.0}
+{"ts": "2024-12-20T16:24:08", "tienda": "Villavicencio", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 449500.0}
+{"ts": "2024-12-20T16:27:08", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 23800.0}
+{"ts": "2024-12-20T16:27:14", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 3496200.0}
+{"ts": "2024-12-20T16:28:08", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 84200.0}
+{"ts": "2024-12-20T16:28:08", "tienda": "Medellín Centro", "categoria": "Ropa", "canal": "Online", "monto": 131800.0}
+{"ts": "2024-12-20T16:28:42", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 22400.0}
+{"ts": "2024-12-20T16:29:51", "tienda": "Bucaramanga", "categoria": "Aseo y hogar", "canal": "Online", "monto": 21100.0}
+{"ts": "2024-12-20T16:29:56", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 67400.0}
+{"ts": "2024-12-20T16:31:41", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 9900.0}
+{"ts": "2024-12-20T16:31:44", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 56500.0}
+{"ts": "2024-12-20T16:32:19", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Online", "monto": 23000.0}
+{"ts": "2024-12-20T16:33:27", "tienda": "Bogotá Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 648900.0}
+{"ts": "2024-12-20T16:33:50", "tienda": "Medellín Centro", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 530600.0}
+{"ts": "2024-12-20T16:34:27", "tienda": "Barranquilla", "categoria": "Tecnología", "canal": "Tienda", "monto": 2299500.0}
+{"ts": "2024-12-20T16:34:38", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 1489400.0}
+{"ts": "2024-12-20T16:35:38", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Online", "monto": 18700.0}
+{"ts": "2024-12-20T16:36:03", "tienda": "Villavicencio", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 359000.0}
+{"ts": "2024-12-20T16:37:00", "tienda": "Bogotá Norte", "categoria": "Juguetes", "canal": "Tienda", "monto": 62100.0}
+{"ts": "2024-12-20T16:38:16", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 44000.0}
+{"ts": "2024-12-20T16:38:52", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 15700.0}
+{"ts": "2024-12-20T16:40:15", "tienda": "Bogotá Sur", "categoria": "Juguetes", "canal": "Online", "monto": 127900.0}
+{"ts": "2024-12-20T16:40:29", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 3201800.0}
+{"ts": "2024-12-20T16:40:31", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 63500.0}
+{"ts": "2024-12-20T16:40:31", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 39500.0}
+{"ts": "2024-12-20T16:40:57", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Online", "monto": 1018700.0}
+{"ts": "2024-12-20T16:40:59", "tienda": "Bogotá Norte", "categoria": "Ropa", "canal": "Tienda", "monto": 212700.0}
+{"ts": "2024-12-20T16:41:00", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 57200.0}
+{"ts": "2024-12-20T16:41:05", "tienda": "Bucaramanga", "categoria": "Juguetes", "canal": "Online", "monto": 66000.0}
+{"ts": "2024-12-20T16:41:24", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Online", "monto": 26600.0}
+{"ts": "2024-12-20T16:43:20", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 31300.0}
+{"ts": "2024-12-20T16:44:44", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 60700.0}
+{"ts": "2024-12-20T16:46:32", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 71000.0}
+{"ts": "2024-12-20T16:48:28", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 8228400.0}
+{"ts": "2024-12-20T16:49:22", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 18300.0}
+{"ts": "2024-12-20T16:51:22", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 332700.0}
+{"ts": "2024-12-20T16:52:48", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Tienda", "monto": 119200.0}
+{"ts": "2024-12-20T16:52:59", "tienda": "Bucaramanga", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 48400.0}
+{"ts": "2024-12-20T16:53:20", "tienda": "Bucaramanga", "categoria": "Ropa", "canal": "Online", "monto": 128600.0}
+{"ts": "2024-12-20T16:53:28", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 67000.0}
+{"ts": "2024-12-20T16:53:52", "tienda": "Villavicencio", "categoria": "Electrodomésticos", "canal": "Online", "monto": 589400.0}
+{"ts": "2024-12-20T16:55:14", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Online", "monto": 137400.0}
+{"ts": "2024-12-20T16:56:14", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 20000.0}
+{"ts": "2024-12-20T16:57:07", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Tienda", "monto": 38600.0}
+{"ts": "2024-12-20T16:57:10", "tienda": "Cali Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 60800.0}
+{"ts": "2024-12-20T16:57:31", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 21600.0}
+{"ts": "2024-12-20T16:58:01", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 23300.0}
+{"ts": "2024-12-20T16:59:07", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 31000.0}
+{"ts": "2024-12-20T17:00:23", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 13800.0}
+{"ts": "2024-12-20T17:01:03", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Tienda", "monto": 249900.0}
+{"ts": "2024-12-20T17:01:09", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 27600.0}
+{"ts": "2024-12-20T17:01:34", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 1447800.0}
+{"ts": "2024-12-20T17:01:51", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Tienda", "monto": 16100.0}
+{"ts": "2024-12-20T17:02:03", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 18500.0}
+{"ts": "2024-12-20T17:02:29", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Online", "monto": 15800.0}
+{"ts": "2024-12-20T17:03:35", "tienda": "Villavicencio", "categoria": "Tecnología", "canal": "Tienda", "monto": 5414400.0}
+{"ts": "2024-12-20T17:03:43", "tienda": "Bogotá Norte", "categoria": "Ropa", "canal": "Tienda", "monto": 66000.0}
+{"ts": "2024-12-20T17:07:28", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 4300600.0}
+{"ts": "2024-12-20T17:07:43", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 1017900.0}
+{"ts": "2024-12-20T17:07:55", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 2339900.0}
+{"ts": "2024-12-20T17:08:53", "tienda": "Medellín Centro", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 438000.0}
+{"ts": "2024-12-20T17:10:14", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 2115900.0}
+{"ts": "2024-12-20T17:11:14", "tienda": "Medellín Centro", "categoria": "Ropa", "canal": "Tienda", "monto": 163300.0}
+{"ts": "2024-12-20T17:11:44", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 11600.0}
+{"ts": "2024-12-20T17:13:06", "tienda": "Barranquilla", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 621500.0}
+{"ts": "2024-12-20T17:14:14", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 103900.0}
+{"ts": "2024-12-20T17:14:52", "tienda": "Barranquilla", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 25600.0}
+{"ts": "2024-12-20T17:17:53", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Online", "monto": 26500.0}
+{"ts": "2024-12-20T17:17:57", "tienda": "Bucaramanga", "categoria": "Tecnología", "canal": "Tienda", "monto": 1975600.0}
+{"ts": "2024-12-20T17:17:59", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 28600.0}
+{"ts": "2024-12-20T17:18:24", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Tienda", "monto": 51900.0}
+{"ts": "2024-12-20T17:18:56", "tienda": "Bogotá Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 755200.0}
+{"ts": "2024-12-20T17:19:12", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 10600.0}
+{"ts": "2024-12-20T17:19:23", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 11500.0}
+{"ts": "2024-12-20T17:19:29", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Online", "monto": 693900.0}
+{"ts": "2024-12-20T17:20:04", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Online", "monto": 792600.0}
+{"ts": "2024-12-20T17:20:14", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 39600.0}
+{"ts": "2024-12-20T17:20:20", "tienda": "Villavicencio", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1431500.0}
+{"ts": "2024-12-20T17:20:31", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 18500.0}
+{"ts": "2024-12-20T17:21:10", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 42200.0}
+{"ts": "2024-12-20T17:21:34", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Tienda", "monto": 50700.0}
+{"ts": "2024-12-20T17:21:49", "tienda": "Bucaramanga", "categoria": "Ropa", "canal": "Tienda", "monto": 174000.0}
+{"ts": "2024-12-20T17:21:53", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 19600.0}
+{"ts": "2024-12-20T17:22:07", "tienda": "Bogotá Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 200100.0}
+{"ts": "2024-12-20T17:23:04", "tienda": "Villavicencio", "categoria": "Ropa", "canal": "Tienda", "monto": 156600.0}
+{"ts": "2024-12-20T17:23:32", "tienda": "Cali Sur", "categoria": "Juguetes", "canal": "Online", "monto": 236600.0}
+{"ts": "2024-12-20T17:23:48", "tienda": "Barranquilla", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 52600.0}
+{"ts": "2024-12-20T17:24:11", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 20600.0}
+{"ts": "2024-12-20T17:24:17", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 13300.0}
+{"ts": "2024-12-20T17:25:42", "tienda": "Barranquilla", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 408200.0}
+{"ts": "2024-12-20T17:26:40", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 13400.0}
+{"ts": "2024-12-20T17:27:14", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Tienda", "monto": 133700.0}
+{"ts": "2024-12-20T17:27:40", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Online", "monto": 323200.0}
+{"ts": "2024-12-20T17:27:45", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 49400.0}
+{"ts": "2024-12-20T17:28:23", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Tienda", "monto": 35500.0}
+{"ts": "2024-12-20T17:28:29", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Online", "monto": 40100.0}
+{"ts": "2024-12-20T17:28:30", "tienda": "Cali Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 42700.0}
+{"ts": "2024-12-20T17:29:32", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 568000.0}
+{"ts": "2024-12-20T17:30:02", "tienda": "Bogotá Sur", "categoria": "Electrodomésticos", "canal": "Online", "monto": 711900.0}
+{"ts": "2024-12-20T17:30:06", "tienda": "Cali Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 264600.0}
+{"ts": "2024-12-20T17:30:09", "tienda": "Cali Sur", "categoria": "Juguetes", "canal": "Online", "monto": 81200.0}
+{"ts": "2024-12-20T17:30:47", "tienda": "Bogotá Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 200800.0}
+{"ts": "2024-12-20T17:31:09", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 3082900.0}
+{"ts": "2024-12-20T17:31:19", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 974800.0}
+{"ts": "2024-12-20T17:31:42", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 739300.0}
+{"ts": "2024-12-20T17:32:08", "tienda": "Bogotá Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 504700.0}
+{"ts": "2024-12-20T17:32:54", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 54900.0}
+{"ts": "2024-12-20T17:32:57", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 42700.0}
+{"ts": "2024-12-20T17:33:08", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 307900.0}
+{"ts": "2024-12-20T17:33:10", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1030900.0}
+{"ts": "2024-12-20T17:35:24", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 28100.0}
+{"ts": "2024-12-20T17:35:27", "tienda": "Barranquilla", "categoria": "Tecnología", "canal": "Tienda", "monto": 3896400.0}
+{"ts": "2024-12-20T17:35:39", "tienda": "Medellín Centro", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 32600.0}
+{"ts": "2024-12-20T17:37:04", "tienda": "Bucaramanga", "categoria": "Tecnología", "canal": "Tienda", "monto": 3549900.0}
+{"ts": "2024-12-20T17:39:31", "tienda": "Villavicencio", "categoria": "Aseo y hogar", "canal": "Online", "monto": 33500.0}
+{"ts": "2024-12-20T17:39:33", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 1477500.0}
+{"ts": "2024-12-20T17:40:01", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 18100.0}
+{"ts": "2024-12-20T17:40:57", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 22200.0}
+{"ts": "2024-12-20T17:42:50", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 3891200.0}
+{"ts": "2024-12-20T17:43:12", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 41700.0}
+{"ts": "2024-12-20T17:43:19", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 37800.0}
+{"ts": "2024-12-20T17:43:55", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 18500.0}
+{"ts": "2024-12-20T17:44:52", "tienda": "Villavicencio", "categoria": "Electrodomésticos", "canal": "Online", "monto": 1762500.0}
+{"ts": "2024-12-20T17:44:53", "tienda": "Bogotá Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 803100.0}
+{"ts": "2024-12-20T17:46:52", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Online", "monto": 11500.0}
+{"ts": "2024-12-20T17:47:32", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Online", "monto": 2916000.0}
+{"ts": "2024-12-20T17:48:28", "tienda": "Barranquilla", "categoria": "Juguetes", "canal": "Tienda", "monto": 85300.0}
+{"ts": "2024-12-20T17:50:32", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 16300.0}
+{"ts": "2024-12-20T17:51:01", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Online", "monto": 19800.0}
+{"ts": "2024-12-20T17:51:24", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 27500.0}
+{"ts": "2024-12-20T17:51:34", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 38200.0}
+{"ts": "2024-12-20T17:51:35", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Online", "monto": 47300.0}
+{"ts": "2024-12-20T17:52:23", "tienda": "Bucaramanga", "categoria": "Tecnología", "canal": "Tienda", "monto": 4469500.0}
+{"ts": "2024-12-20T17:53:07", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 36200.0}
+{"ts": "2024-12-20T17:53:23", "tienda": "Cali Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 107900.0}
+{"ts": "2024-12-20T17:53:40", "tienda": "Bucaramanga", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 435300.0}
+{"ts": "2024-12-20T17:53:42", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 16600.0}
+{"ts": "2024-12-20T17:54:42", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 13000.0}
+{"ts": "2024-12-20T17:54:45", "tienda": "Medellín Centro", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 23600.0}
+{"ts": "2024-12-20T17:55:29", "tienda": "Bogotá Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 89700.0}
+{"ts": "2024-12-20T17:55:33", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 62600.0}
+{"ts": "2024-12-20T17:56:13", "tienda": "Villavicencio", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 42900.0}
+{"ts": "2024-12-20T17:56:39", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 36700.0}
+{"ts": "2024-12-20T17:56:53", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 25900.0}
+{"ts": "2024-12-20T17:57:52", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 33400.0}
+{"ts": "2024-12-20T17:58:22", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 16400.0}
+{"ts": "2024-12-20T17:58:22", "tienda": "Cali Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 73900.0}
+{"ts": "2024-12-20T17:59:35", "tienda": "Bogotá Norte", "categoria": "Ropa", "canal": "Online", "monto": 104700.0}
+{"ts": "2024-12-20T18:00:01", "tienda": "Barranquilla", "categoria": "Tecnología", "canal": "Tienda", "monto": 1439900.0}
+{"ts": "2024-12-20T18:01:37", "tienda": "Barranquilla", "categoria": "Tecnología", "canal": "Tienda", "monto": 5003100.0}
+{"ts": "2024-12-20T18:01:47", "tienda": "Medellín Centro", "categoria": "Juguetes", "canal": "Tienda", "monto": 140500.0}
+{"ts": "2024-12-20T18:02:25", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Online", "monto": 351300.0}
+{"ts": "2024-12-20T18:02:40", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Online", "monto": 56500.0}
+{"ts": "2024-12-20T18:02:48", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 2851000.0}
+{"ts": "2024-12-20T18:03:30", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 68200.0}
+{"ts": "2024-12-20T18:03:44", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 81700.0}
+{"ts": "2024-12-20T18:03:48", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Online", "monto": 841400.0}
+{"ts": "2024-12-20T18:03:53", "tienda": "Villavicencio", "categoria": "Tecnología", "canal": "Tienda", "monto": 8198100.0}
+{"ts": "2024-12-20T18:03:55", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 1987600.0}
+{"ts": "2024-12-20T18:06:01", "tienda": "Medellín Centro", "categoria": "Ropa", "canal": "Tienda", "monto": 279300.0}
+{"ts": "2024-12-20T18:06:25", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 1251800.0}
+{"ts": "2024-12-20T18:07:45", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 3396700.0}
+{"ts": "2024-12-20T18:07:57", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 48900.0}
+{"ts": "2024-12-20T18:08:25", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Tienda", "monto": 33800.0}
+{"ts": "2024-12-20T18:08:46", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1115700.0}
+{"ts": "2024-12-20T18:09:46", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 282900.0}
+{"ts": "2024-12-20T18:09:50", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 2667900.0}
+{"ts": "2024-12-20T18:10:18", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Online", "monto": 307500.0}
+{"ts": "2024-12-20T18:10:25", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1241900.0}
+{"ts": "2024-12-20T18:11:08", "tienda": "Bucaramanga", "categoria": "Tecnología", "canal": "Tienda", "monto": 1012900.0}
+{"ts": "2024-12-20T18:11:08", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Tienda", "monto": 92000.0}
+{"ts": "2024-12-20T18:12:04", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 40500.0}
+{"ts": "2024-12-20T18:12:33", "tienda": "Barranquilla", "categoria": "Ropa", "canal": "Tienda", "monto": 169200.0}
+{"ts": "2024-12-20T18:13:50", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 3535400.0}
+{"ts": "2024-12-20T18:14:04", "tienda": "Bucaramanga", "categoria": "Ropa", "canal": "Tienda", "monto": 142100.0}
+{"ts": "2024-12-20T18:14:39", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 54200.0}
+{"ts": "2024-12-20T18:14:51", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 20600.0}
+{"ts": "2024-12-20T18:14:57", "tienda": "Villavicencio", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 429900.0}
+{"ts": "2024-12-20T18:16:12", "tienda": "Bogotá Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 2057600.0}
+{"ts": "2024-12-20T18:16:24", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 39500.0}
+{"ts": "2024-12-20T18:17:01", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 20700.0}
+{"ts": "2024-12-20T18:17:28", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 5461300.0}
+{"ts": "2024-12-20T18:17:31", "tienda": "Bogotá Norte", "categoria": "Ropa", "canal": "Tienda", "monto": 113900.0}
+{"ts": "2024-12-20T18:17:56", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 69700.0}
+{"ts": "2024-12-20T18:19:33", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1462000.0}
+{"ts": "2024-12-20T18:19:50", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 25300.0}
+{"ts": "2024-12-20T18:20:11", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 31800.0}
+{"ts": "2024-12-20T18:20:34", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Online", "monto": 21600.0}
+{"ts": "2024-12-20T18:21:00", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 825600.0}
+{"ts": "2024-12-20T18:22:04", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 38200.0}
+{"ts": "2024-12-20T18:24:05", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 29100.0}
+{"ts": "2024-12-20T18:24:05", "tienda": "Barranquilla", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 27400.0}
+{"ts": "2024-12-20T18:25:32", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 3955400.0}
+{"ts": "2024-12-20T18:28:01", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 40600.0}
+{"ts": "2024-12-20T18:28:31", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Tienda", "monto": 51800.0}
+{"ts": "2024-12-20T18:29:37", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 38000.0}
+{"ts": "2024-12-20T18:29:37", "tienda": "Bogotá Norte", "categoria": "Ropa", "canal": "Tienda", "monto": 87500.0}
+{"ts": "2024-12-20T18:30:14", "tienda": "Cali Sur", "categoria": "Aseo y hogar", "canal": "Online", "monto": 23100.0}
+{"ts": "2024-12-20T18:31:32", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 36700.0}
+{"ts": "2024-12-20T18:32:07", "tienda": "Medellín Centro", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 786300.0}
+{"ts": "2024-12-20T18:32:26", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 2297900.0}
+{"ts": "2024-12-20T18:32:27", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 24900.0}
+{"ts": "2024-12-20T18:34:29", "tienda": "Villavicencio", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 359500.0}
+{"ts": "2024-12-20T18:34:32", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 623400.0}
+{"ts": "2024-12-20T18:35:38", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 22400.0}
+{"ts": "2024-12-20T18:35:46", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 22600.0}
+{"ts": "2024-12-20T18:35:58", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 1986100.0}
+{"ts": "2024-12-20T18:36:04", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Online", "monto": 14600.0}
+{"ts": "2024-12-20T18:36:10", "tienda": "Bogotá Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 317600.0}
+{"ts": "2024-12-20T18:36:23", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Online", "monto": 10700.0}
+{"ts": "2024-12-20T18:36:32", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 5444900.0}
+{"ts": "2024-12-20T18:38:04", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 75200.0}
+{"ts": "2024-12-20T18:38:12", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 32700.0}
+{"ts": "2024-12-20T18:39:19", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 21100.0}
+{"ts": "2024-12-20T18:39:23", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Online", "monto": 18200.0}
+{"ts": "2024-12-20T18:40:41", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 256500.0}
+{"ts": "2024-12-20T18:41:02", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 2330500.0}
+{"ts": "2024-12-20T18:41:42", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 484100.0}
+{"ts": "2024-12-20T18:41:54", "tienda": "Medellín Centro", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 85300.0}
+{"ts": "2024-12-20T18:43:34", "tienda": "Barranquilla", "categoria": "Tecnología", "canal": "Tienda", "monto": 5531400.0}
+{"ts": "2024-12-20T18:43:54", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 50200.0}
+{"ts": "2024-12-20T18:44:16", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Online", "monto": 35900.0}
+{"ts": "2024-12-20T18:44:53", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 51200.0}
+{"ts": "2024-12-20T18:45:08", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 631800.0}
+{"ts": "2024-12-20T18:45:56", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 27800.0}
+{"ts": "2024-12-20T18:45:57", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 755000.0}
+{"ts": "2024-12-20T18:46:04", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 14600.0}
+{"ts": "2024-12-20T18:46:20", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 453900.0}
+{"ts": "2024-12-20T18:47:14", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 23500.0}
+{"ts": "2024-12-20T18:50:07", "tienda": "Barranquilla", "categoria": "Juguetes", "canal": "Tienda", "monto": 106800.0}
+{"ts": "2024-12-20T18:50:40", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 45700.0}
+{"ts": "2024-12-20T18:50:50", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 67200.0}
+{"ts": "2024-12-20T18:51:18", "tienda": "Bogotá Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 197000.0}
+{"ts": "2024-12-20T18:51:23", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Tienda", "monto": 157000.0}
+{"ts": "2024-12-20T18:52:20", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 5993300.0}
+{"ts": "2024-12-20T18:52:32", "tienda": "Bogotá Norte", "categoria": "Juguetes", "canal": "Tienda", "monto": 48400.0}
+{"ts": "2024-12-20T18:52:37", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 588400.0}
+{"ts": "2024-12-20T18:52:38", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Online", "monto": 354600.0}
+{"ts": "2024-12-20T18:52:47", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 21200.0}
+{"ts": "2024-12-20T18:52:52", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 34700.0}
+{"ts": "2024-12-20T18:54:03", "tienda": "Barranquilla", "categoria": "Ropa", "canal": "Tienda", "monto": 201800.0}
+{"ts": "2024-12-20T18:54:22", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 8718700.0}
+{"ts": "2024-12-20T18:54:57", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 63600.0}
+{"ts": "2024-12-20T18:55:17", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 2125900.0}
+{"ts": "2024-12-20T18:55:41", "tienda": "Cali Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 39000.0}
+{"ts": "2024-12-20T18:55:58", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 2800100.0}
+{"ts": "2024-12-20T18:56:49", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 5009700.0}
+{"ts": "2024-12-20T18:56:53", "tienda": "Bogotá Sur", "categoria": "Juguetes", "canal": "Tienda", "monto": 38000.0}
+{"ts": "2024-12-20T18:57:15", "tienda": "Medellín Centro", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 30800.0}
+{"ts": "2024-12-20T18:57:45", "tienda": "Medellín Centro", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 34600.0}
+{"ts": "2024-12-20T18:57:47", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 20000.0}
+{"ts": "2024-12-20T18:58:13", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 38700.0}
+{"ts": "2024-12-20T18:58:48", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 2246100.0}
+{"ts": "2024-12-20T18:58:53", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 20200.0}
+{"ts": "2024-12-20T18:59:41", "tienda": "Bucaramanga", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 808800.0}
+{"ts": "2024-12-20T19:00:43", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 17100.0}
+{"ts": "2024-12-20T19:02:09", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 46200.0}
+{"ts": "2024-12-20T19:02:22", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 48700.0}
+{"ts": "2024-12-20T19:02:38", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 2706100.0}
+{"ts": "2024-12-20T19:04:46", "tienda": "Bucaramanga", "categoria": "Ropa", "canal": "Tienda", "monto": 88000.0}
+{"ts": "2024-12-20T19:05:00", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 4496000.0}
+{"ts": "2024-12-20T19:05:10", "tienda": "Cali Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 10200.0}
+{"ts": "2024-12-20T19:05:23", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 37500.0}
+{"ts": "2024-12-20T19:05:48", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Online", "monto": 2189300.0}
+{"ts": "2024-12-20T19:07:21", "tienda": "Villavicencio", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 36400.0}
+{"ts": "2024-12-20T19:07:24", "tienda": "Medellín Centro", "categoria": "Ropa", "canal": "Tienda", "monto": 87700.0}
+{"ts": "2024-12-20T19:07:54", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 18500.0}
+{"ts": "2024-12-20T19:08:38", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Tienda", "monto": 23600.0}
+{"ts": "2024-12-20T19:08:39", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Online", "monto": 14200.0}
+{"ts": "2024-12-20T19:09:57", "tienda": "Bucaramanga", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1214500.0}
+{"ts": "2024-12-20T19:10:35", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 104000.0}
+{"ts": "2024-12-20T19:10:57", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Online", "monto": 514700.0}
+{"ts": "2024-12-20T19:11:19", "tienda": "Villavicencio", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 683700.0}
+{"ts": "2024-12-20T19:12:09", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1156600.0}
+{"ts": "2024-12-20T19:13:14", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 14600.0}
+{"ts": "2024-12-20T19:13:25", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 963200.0}
+{"ts": "2024-12-20T19:14:49", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Tienda", "monto": 110800.0}
+{"ts": "2024-12-20T19:14:55", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 683800.0}
+{"ts": "2024-12-20T19:14:58", "tienda": "Bucaramanga", "categoria": "Tecnología", "canal": "Online", "monto": 1862400.0}
+{"ts": "2024-12-20T19:15:14", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 1179200.0}
+{"ts": "2024-12-20T19:16:07", "tienda": "Barranquilla", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 460200.0}
+{"ts": "2024-12-20T19:16:13", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 73400.0}
+{"ts": "2024-12-20T19:17:17", "tienda": "Medellín Centro", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 776600.0}
+{"ts": "2024-12-20T19:17:22", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 2398100.0}
+{"ts": "2024-12-20T19:17:26", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 4336200.0}
+{"ts": "2024-12-20T19:18:01", "tienda": "Bucaramanga", "categoria": "Ropa", "canal": "Online", "monto": 107400.0}
+{"ts": "2024-12-20T19:18:46", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 2391100.0}
+{"ts": "2024-12-20T19:18:58", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 18900.0}
+{"ts": "2024-12-20T19:19:36", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 3050800.0}
+{"ts": "2024-12-20T19:19:42", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Tienda", "monto": 56100.0}
+{"ts": "2024-12-20T19:20:38", "tienda": "Bogotá Sur", "categoria": "Juguetes", "canal": "Tienda", "monto": 58900.0}
+{"ts": "2024-12-20T19:20:59", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 859500.0}
+{"ts": "2024-12-20T19:21:05", "tienda": "Medellín Centro", "categoria": "Juguetes", "canal": "Tienda", "monto": 171500.0}
+{"ts": "2024-12-20T19:22:09", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 38600.0}
+{"ts": "2024-12-20T19:23:52", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Online", "monto": 2000300.0}
+{"ts": "2024-12-20T19:24:09", "tienda": "Medellín Poblado", "categoria": "Juguetes", "canal": "Tienda", "monto": 106500.0}
+{"ts": "2024-12-20T19:24:37", "tienda": "Bucaramanga", "categoria": "Tecnología", "canal": "Tienda", "monto": 1272900.0}
+{"ts": "2024-12-20T19:27:57", "tienda": "Bogotá Norte", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 24800.0}
+{"ts": "2024-12-20T19:28:31", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 25700.0}
+{"ts": "2024-12-20T19:29:03", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 27400.0}
+{"ts": "2024-12-20T19:29:37", "tienda": "Bogotá Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1137400.0}
+{"ts": "2024-12-20T19:30:28", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Online", "monto": 41500.0}
+{"ts": "2024-12-20T19:31:13", "tienda": "Bucaramanga", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 32100.0}
+{"ts": "2024-12-20T19:33:11", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 20700.0}
+{"ts": "2024-12-20T19:33:35", "tienda": "Barranquilla", "categoria": "Electrodomésticos", "canal": "Online", "monto": 571300.0}
+{"ts": "2024-12-20T19:33:39", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Online", "monto": 3036500.0}
+{"ts": "2024-12-20T19:34:59", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 935800.0}
+{"ts": "2024-12-20T19:35:09", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 1793900.0}
+{"ts": "2024-12-20T19:35:13", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 31400.0}
+{"ts": "2024-12-20T19:35:42", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 21600.0}
+{"ts": "2024-12-20T19:36:03", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1317200.0}
+{"ts": "2024-12-20T19:36:18", "tienda": "Medellín Centro", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 846600.0}
+{"ts": "2024-12-20T19:36:45", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 36700.0}
+{"ts": "2024-12-20T19:39:04", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 24600.0}
+{"ts": "2024-12-20T19:41:06", "tienda": "Barranquilla", "categoria": "Aseo y hogar", "canal": "Online", "monto": 16800.0}
+{"ts": "2024-12-20T19:41:13", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 58100.0}
+{"ts": "2024-12-20T19:42:03", "tienda": "Bogotá Norte", "categoria": "Ropa", "canal": "Tienda", "monto": 145200.0}
+{"ts": "2024-12-20T19:42:39", "tienda": "Villavicencio", "categoria": "Juguetes", "canal": "Tienda", "monto": 152400.0}
+{"ts": "2024-12-20T19:43:02", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Tienda", "monto": 100500.0}
+{"ts": "2024-12-20T19:43:07", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 4872000.0}
+{"ts": "2024-12-20T19:46:01", "tienda": "Cali Sur", "categoria": "Juguetes", "canal": "Tienda", "monto": 232800.0}
+{"ts": "2024-12-20T19:46:12", "tienda": "Bogotá Sur", "categoria": "Juguetes", "canal": "Tienda", "monto": 93600.0}
+{"ts": "2024-12-20T19:48:08", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Online", "monto": 864500.0}
+{"ts": "2024-12-20T19:49:08", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 2608100.0}
+{"ts": "2024-12-20T19:49:12", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 78200.0}
+{"ts": "2024-12-20T19:49:24", "tienda": "Villavicencio", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 29300.0}
+{"ts": "2024-12-20T19:49:58", "tienda": "Villavicencio", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1251100.0}
+{"ts": "2024-12-20T19:50:36", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 603300.0}
+{"ts": "2024-12-20T19:50:58", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 504300.0}
+{"ts": "2024-12-20T19:51:02", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 2661800.0}
+{"ts": "2024-12-20T19:53:14", "tienda": "Bogotá Norte", "categoria": "Ropa", "canal": "Tienda", "monto": 80500.0}
+{"ts": "2024-12-20T19:55:00", "tienda": "Medellín Poblado", "categoria": "Juguetes", "canal": "Tienda", "monto": 106800.0}
+{"ts": "2024-12-20T19:55:02", "tienda": "Villavicencio", "categoria": "Ropa", "canal": "Tienda", "monto": 80000.0}
+{"ts": "2024-12-20T19:56:47", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Online", "monto": 42400.0}
+{"ts": "2024-12-20T19:56:54", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 40800.0}
+{"ts": "2024-12-20T19:57:12", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 773700.0}
+{"ts": "2024-12-20T19:57:43", "tienda": "Villavicencio", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 66500.0}
+{"ts": "2024-12-20T19:58:37", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 22400.0}
+{"ts": "2024-12-20T20:01:12", "tienda": "Bogotá Norte", "categoria": "Juguetes", "canal": "Tienda", "monto": 156700.0}
+{"ts": "2024-12-20T20:05:04", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 34500.0}
+{"ts": "2024-12-20T20:07:11", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 22000.0}
+{"ts": "2024-12-20T20:07:53", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 1727400.0}
+{"ts": "2024-12-20T20:08:12", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 1908100.0}
+{"ts": "2024-12-20T20:08:52", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Online", "monto": 59900.0}
+{"ts": "2024-12-20T20:10:23", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 65100.0}
+{"ts": "2024-12-20T20:10:43", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 3474300.0}
+{"ts": "2024-12-20T20:11:32", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 564700.0}
+{"ts": "2024-12-20T20:11:53", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 59400.0}
+{"ts": "2024-12-20T20:13:13", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Tienda", "monto": 50600.0}
+{"ts": "2024-12-20T20:14:03", "tienda": "Bucaramanga", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 25800.0}
+{"ts": "2024-12-20T20:15:28", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 293300.0}
+{"ts": "2024-12-20T20:16:57", "tienda": "Barranquilla", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 56300.0}
+{"ts": "2024-12-20T20:17:10", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Online", "monto": 13400.0}
+{"ts": "2024-12-20T20:17:16", "tienda": "Bucaramanga", "categoria": "Tecnología", "canal": "Online", "monto": 1163900.0}
+{"ts": "2024-12-20T20:17:19", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Tienda", "monto": 26300.0}
+{"ts": "2024-12-20T20:19:00", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 4133300.0}
+{"ts": "2024-12-20T20:22:50", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Online", "monto": 4996800.0}
+{"ts": "2024-12-20T20:24:34", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 3574600.0}
+{"ts": "2024-12-20T20:25:11", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 642800.0}
+{"ts": "2024-12-20T20:25:45", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 49600.0}
+{"ts": "2024-12-20T20:27:46", "tienda": "Bogotá Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1333200.0}
+{"ts": "2024-12-20T20:29:41", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Online", "monto": 120700.0}
+{"ts": "2024-12-20T20:30:43", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Tienda", "monto": 55900.0}
+{"ts": "2024-12-20T20:31:34", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 56700.0}
+{"ts": "2024-12-20T20:32:14", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 15700.0}
+{"ts": "2024-12-20T20:34:23", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Online", "monto": 444400.0}
+{"ts": "2024-12-20T20:35:05", "tienda": "Bogotá Norte", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1263100.0}
+{"ts": "2024-12-20T20:35:53", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 2337300.0}
+{"ts": "2024-12-20T20:36:40", "tienda": "Bogotá Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 29300.0}
+{"ts": "2024-12-20T20:39:34", "tienda": "Medellín Poblado", "categoria": "Ropa", "canal": "Tienda", "monto": 396400.0}
+{"ts": "2024-12-20T20:40:10", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Online", "monto": 439100.0}
+{"ts": "2024-12-20T20:43:08", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Online", "monto": 501600.0}
+{"ts": "2024-12-20T20:44:08", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 2442600.0}
+{"ts": "2024-12-20T20:44:44", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 33600.0}
+{"ts": "2024-12-20T20:44:53", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Online", "monto": 22400.0}
+{"ts": "2024-12-20T20:45:14", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Online", "monto": 58600.0}
+{"ts": "2024-12-20T20:45:24", "tienda": "Barranquilla", "categoria": "Aseo y hogar", "canal": "Online", "monto": 25200.0}
+{"ts": "2024-12-20T20:47:23", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 35400.0}
+{"ts": "2024-12-20T20:47:29", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 24300.0}
+{"ts": "2024-12-20T20:48:21", "tienda": "Bogotá Sur", "categoria": "Ropa", "canal": "Tienda", "monto": 118100.0}
+{"ts": "2024-12-20T20:48:24", "tienda": "Cali Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 3776700.0}
+{"ts": "2024-12-20T20:49:45", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 2104500.0}
+{"ts": "2024-12-20T20:51:06", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 24500.0}
+{"ts": "2024-12-20T20:51:29", "tienda": "Bogotá Norte", "categoria": "Alimentos", "canal": "Tienda", "monto": 36200.0}
+{"ts": "2024-12-20T20:53:19", "tienda": "Bucaramanga", "categoria": "Electrodomésticos", "canal": "Online", "monto": 313000.0}
+{"ts": "2024-12-20T20:54:26", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Online", "monto": 588800.0}
+{"ts": "2024-12-20T20:54:29", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 29400.0}
+{"ts": "2024-12-20T20:56:06", "tienda": "Bogotá Sur", "categoria": "Juguetes", "canal": "Tienda", "monto": 86800.0}
+{"ts": "2024-12-20T20:56:49", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Online", "monto": 1707500.0}
+{"ts": "2024-12-20T20:56:49", "tienda": "Bucaramanga", "categoria": "Tecnología", "canal": "Tienda", "monto": 988300.0}
+{"ts": "2024-12-20T20:57:21", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 621500.0}
+{"ts": "2024-12-20T20:59:47", "tienda": "Bogotá Norte", "categoria": "Ropa", "canal": "Tienda", "monto": 79100.0}
+{"ts": "2024-12-20T20:59:54", "tienda": "Barranquilla", "categoria": "Alimentos", "canal": "Tienda", "monto": 38100.0}
+{"ts": "2024-12-20T21:02:27", "tienda": "Bogotá Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 22900.0}
+{"ts": "2024-12-20T21:03:50", "tienda": "Bogotá Sur", "categoria": "Tecnología", "canal": "Tienda", "monto": 10706200.0}
+{"ts": "2024-12-20T21:07:42", "tienda": "Villavicencio", "categoria": "Tecnología", "canal": "Tienda", "monto": 3580500.0}
+{"ts": "2024-12-20T21:08:32", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Online", "monto": 18900.0}
+{"ts": "2024-12-20T21:12:44", "tienda": "Barranquilla", "categoria": "Juguetes", "canal": "Tienda", "monto": 235300.0}
+{"ts": "2024-12-20T21:15:24", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Tienda", "monto": 16600.0}
+{"ts": "2024-12-20T21:20:46", "tienda": "Medellín Centro", "categoria": "Ropa", "canal": "Tienda", "monto": 119400.0}
+{"ts": "2024-12-20T21:23:25", "tienda": "Villavicencio", "categoria": "Alimentos", "canal": "Online", "monto": 19000.0}
+{"ts": "2024-12-20T21:25:16", "tienda": "Bogotá Norte", "categoria": "Tecnología", "canal": "Tienda", "monto": 3375900.0}
+{"ts": "2024-12-20T21:29:50", "tienda": "Medellín Poblado", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 14800.0}
+{"ts": "2024-12-20T21:29:54", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 26300.0}
+{"ts": "2024-12-20T21:30:47", "tienda": "Medellín Centro", "categoria": "Tecnología", "canal": "Tienda", "monto": 2078600.0}
+{"ts": "2024-12-20T21:32:59", "tienda": "Medellín Poblado", "categoria": "Tecnología", "canal": "Tienda", "monto": 2299900.0}
+{"ts": "2024-12-20T21:35:07", "tienda": "Medellín Centro", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 649300.0}
+{"ts": "2024-12-20T21:41:28", "tienda": "Medellín Centro", "categoria": "Alimentos", "canal": "Tienda", "monto": 26800.0}
+{"ts": "2024-12-20T21:42:49", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 678900.0}
+{"ts": "2024-12-20T21:42:52", "tienda": "Bucaramanga", "categoria": "Juguetes", "canal": "Tienda", "monto": 72800.0}
+{"ts": "2024-12-20T21:43:07", "tienda": "Barranquilla", "categoria": "Tecnología", "canal": "Tienda", "monto": 4276600.0}
+{"ts": "2024-12-20T21:43:48", "tienda": "Cali Sur", "categoria": "Aseo y hogar", "canal": "Tienda", "monto": 44400.0}
+{"ts": "2024-12-20T21:47:42", "tienda": "Cali Sur", "categoria": "Alimentos", "canal": "Tienda", "monto": 27900.0}
+{"ts": "2024-12-20T21:48:47", "tienda": "Cali Sur", "categoria": "Juguetes", "canal": "Online", "monto": 47900.0}
+{"ts": "2024-12-20T21:53:24", "tienda": "Bucaramanga", "categoria": "Alimentos", "canal": "Tienda", "monto": 20600.0}
+{"ts": "2024-12-20T21:53:32", "tienda": "Villavicencio", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1045200.0}
+{"ts": "2024-12-20T21:54:32", "tienda": "Barranquilla", "categoria": "Tecnología", "canal": "Tienda", "monto": 3117400.0}
+{"ts": "2024-12-20T21:55:43", "tienda": "Cali Sur", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1833700.0}
+{"ts": "2024-12-20T21:55:53", "tienda": "Medellín Poblado", "categoria": "Electrodomésticos", "canal": "Tienda", "monto": 1366500.0}
+{"ts": "2024-12-20T21:56:13", "tienda": "Medellín Poblado", "categoria": "Alimentos", "canal": "Online", "monto": 32800.0}
+{"ts": "2024-12-20T21:58:15", "tienda": "Bogotá Norte", "categoria": "Ropa", "canal": "Tienda", "monto": 60500.0}

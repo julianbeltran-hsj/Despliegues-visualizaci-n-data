@@ -8,6 +8,7 @@ Análisis exploratorio y visualización analítica de los hábitos de consumo de
 
 | Carpeta / archivo | Descripción |
 |---|---|
+| `Entrega_Actividad_Unidad2_CineView.pdf` | Documento de entrega con el resumen explicativo |
 | `index.html` | Tablero interactivo (D3.js): KPIs, filtros, histogramas, mapas de calor, barras apiladas, dispersión, IC 95 % y conclusiones |
 | `datos/streaming_data.xlsx` | Dataset original (50 visualizaciones, 2023) |
 | `datos/streaming_limpio.csv` | Dataset limpio con variables derivadas |

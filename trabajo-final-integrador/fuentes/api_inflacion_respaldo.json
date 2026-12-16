@@ -1,0 +1,8 @@
+{
+  "descripcion": "Respaldo de la fuente API. Variación anual del IPC de Colombia, diciembre a diciembre.",
+  "fuente": "DANE, boletín técnico IPC diciembre de 2024 (publicado el 9 de enero de 2025)",
+  "datos": [
+    {"anio": 2023, "inflacion_pct": 9.28, "fuente": "DANE (IPC dic-dic)"},
+    {"anio": 2024, "inflacion_pct": 5.20, "fuente": "DANE (IPC dic-dic)"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "sql_filas_leidas": 70387,
+  "sql_duplicados_eliminados": 209,
+  "sql_canal_nulo_eliminado": 70,
+  "sql_unidades_negativas_corregidas": 35,
+  "tiendas_nombre_normalizado": "BARRANQUILLA -> Barranquilla",
+  "api_fuente": "DANE (IPC dic-dic)",
+  "resenas_acuerdo_texto_vs_estrellas": 1.0,
+  "filas_modelo": {
+    "fact_ventas": 70108,
+    "fact_resenas": 1022,
+    "fact_stream": 900,
+    "fact_inventario": 1152,
+    "fact_metas": 96
+  }
+}

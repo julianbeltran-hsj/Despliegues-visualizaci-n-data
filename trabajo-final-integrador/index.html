@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MercaHogar · Tablero de decisión 2024 · Global Insights Analytics</title>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<style>
+:root{--fg:#1f2328;--muted:#5b6470;--bg:#fff;--panel:#f7f8fa;--line:#dfe3e8;--ok:#1a7f37;--warn:#b26b00;--bad:#cf222e;
+--grid:#eceff3;--axis:#c3c9d1;--ref:#8a929c;--pop:#fff;--c0:#2f6db5;--c1:#d9822b;--c2:#3a9e6f;--c3:#8e5bc2;--c4:#c94f7c;--c5:#5aa6c8;--r:10px}
+@media (prefers-color-scheme:dark){:root{--fg:#e6e8eb;--muted:#9aa3ad;--bg:#15171a;--panel:#1e2126;--line:#30353c;--grid:#2a2e34;--axis:#4a5059;--pop:#23272d;--c0:#5b9be0;--c1:#f0a35a;--c2:#5cc191;--c3:#b08ae0;--c4:#e07ba3;--c5:#7cc4e0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:15px}
+.wrap{max-width:1240px;margin:0 auto;padding:26px 20px 50px;display:flex;flex-direction:column;gap:26px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:30px;margin:4px 0}
+h2{font-size:18px;font-weight:600;margin:0 0 4px}
+.sub,.note{color:var(--muted);font-size:12.5px;margin:0}
+.lead{font-size:17.5px;max-width:64rem;margin:8px 0 6px;line-height:1.45}
+.q{display:inline-block;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:8px 12px;font-size:14px;margin-top:6px}
+@media print{.filters{position:static}}
+.filters{display:flex;flex-wrap:wrap;gap:14px;align-items:end;position:sticky;top:0;z-index:20;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line)}
+.filters label{display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:var(--muted)}
+select,button{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--fg)}
+button{cursor:pointer}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;min-width:0}
+.kv{font-family:Georgia,serif;font-size:28px;display:block;margin:4px 0;font-variant-numeric:tabular-nums}
+.delta{font-size:12.5px;font-weight:600}
+.good{color:var(--ok)}.badc{color:var(--bad)}.warnc{color:var(--warn)}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,500px),1fr));gap:14px}
+.chart{position:relative;width:100%;min-height:240px}
+.chart svg{display:block;width:100%}
+.chart .tick text,.lbl{fill:var(--muted);font-size:12px}
+.chart .domain,.chart .tick line{stroke:var(--axis)}
+.gridl line{stroke:var(--grid)}.gridl .domain{display:none}
+.tip{position:absolute;pointer-events:none;background:var(--pop);border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.14);border-radius:8px;padding:6px 9px;font-size:12.5px;white-space:nowrap;z-index:5}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--muted);margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.legend i.ln{height:3px;width:14px;vertical-align:3px}
+.find ol{margin:6px 0 0;padding-left:1.2rem;display:flex;flex-direction:column;gap:10px;line-height:1.5}
+.num{font-variant-numeric:tabular-nums;font-weight:600}
+table.rec{border-collapse:collapse;width:100%;font-size:14px}
+table.rec th{text-align:left;font-weight:600;border-bottom:2px solid var(--line);padding:6px 8px}
+table.rec td{border-bottom:1px solid var(--line);padding:7px 8px;vertical-align:top}
+.live{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:14px}
+@media (max-width:760px){.live{grid-template-columns:1fr}}
+.ticker{font-size:13px;display:flex;flex-direction:column;gap:6px;max-height:250px;overflow:hidden}
+.ticker div{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed var(--line);padding-bottom:4px}
+.pill{display:inline-block;font-size:11px;padding:1px 7px;border-radius:20px;background:var(--line);color:var(--fg)}
+.quotes{font-size:13px;color:var(--fg);display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.quotes div{border-left:3px solid var(--bad);padding-left:8px}
+details{border-top:1px solid var(--line);padding-top:12px}summary{cursor:pointer;font-weight:600}
+details li{line-height:1.5}
+.foot{color:var(--muted);font-size:12.5px}.foot a{color:inherit}
+.na{color:var(--muted);font-size:13px}
+</style></head>
+<body><div class="wrap">
+
+<header>
+  <p class="sub">Global Insights Analytics · Trabajo Final Integrador · Visualización Avanzada de Datos (UdeCataluña) · Gloria Mariana Borja y Julián Camilo Beltrán</p>
+  <h1>MercaHogar 2024: crecimos en ventas, pero perdimos margen y clientes en dos tiendas</h1>
+  <p class="lead" id="lead">Cargando datos…</p>
+  <div class="q"><b>Pregunta de negocio:</b> ¿qué tiendas, categorías y canales debe priorizar MercaHogar en 2025 para proteger el margen y reducir los quiebres de stock?</div>
+</header>
+
+<section class="filters" aria-label="Filtros">
+  <label>Tienda<select id="f-tienda"><option value="">Todas</option></select></label>
+  <label>Categoría<select id="f-cat"><option value="">Todas</option></select></label>
+  <label>Canal<select id="f-canal"><option value="">Ambos</option><option>Tienda</option><option>Online</option></select></label>
+  <button id="f-reset" type="button">Quitar filtros</button>
+  <p class="note" style="flex-basis:100%">Haz clic en una barra, celda o punto para filtrar por esa tienda o categoría. Cifras en millones de pesos (COP). Datos simulados.</p>
+</section>
+
+<section class="kpis" aria-label="Indicadores 2024">
+  <div class="card"><span class="sub">Ventas netas 2024</span><span class="kv" id="k-venta">—</span><span class="delta" id="k-venta-d"></span></div>
+  <div class="card"><span class="sub">Crecimiento real (descontando inflación)</span><span class="kv" id="k-real">—</span><span class="delta" id="k-real-d"></span></div>
+  <div class="card"><span class="sub">Margen bruto 2024</span><span class="kv" id="k-mg">—</span><span class="delta" id="k-mg-d"></span></div>
+  <div class="card"><span class="sub">Cumplimiento de meta 2024</span><span class="kv" id="k-meta">—</span><span class="delta" id="k-meta-d"></span></div>
+  <div class="card"><span class="sub">Días de quiebre por mes</span><span class="kv" id="k-qb">—</span><span class="delta" id="k-qb-d"></span></div>
+  <div class="card"><span class="sub">Sentimiento neto de reseñas</span><span class="kv" id="k-sent">—</span><span class="delta" id="k-sent-d"></span></div>
+</section>
+
+<section class="g2">
+  <div class="card" id="v1"><h2>1. Ventas mensuales: 2024 frente a 2023 y frente a la meta</h2>
+    <p class="note">Ventas netas por mes. La meta 2024 se fijó en 8 % sobre las ventas de 2023 y existe solo por tienda.</p>
+    <div class="chart" id="c-trend"></div>
+    <div class="legend"><span><i class="ln" style="background:var(--c0)"></i>2024</span><span><i class="ln" style="background:var(--ref)"></i>2023</span><span><i class="ln" style="background:var(--c1)"></i>Meta 2024</span></div>
+  </div>
+  <div class="card" id="v2"><h2>2. Margen bruto por tienda y categoría (2024)</h2>
+    <p class="note">Margen bruto = (venta neta − costo) / venta neta. Color más claro = menos margen. El número pequeño es el cambio en puntos frente a 2023.</p>
+    <div class="chart" id="c-heat"></div>
+  </div>
+</section>
+
+<section class="g2">
+  <div class="card" id="v3"><h2>3. Más días sin producto, menos cumplimiento de meta</h2>
+    <p class="note">Segundo semestre de 2024. Eje X: días de quiebre promedio por mes en Alimentos y Aseo. Eje Y: ventas / meta. Tamaño = ventas.</p>
+    <div class="chart" id="c-scatter"></div>
+  </div>
+  <div class="card" id="v4"><h2>4. Online crece, pero a costa del margen</h2>
+    <p class="note">Ventas netas, descuento y margen bruto por canal. Los descuentos online pasaron de 8 % a 13 % de la venta bruta.</p>
+    <div class="chart" id="c-canal"></div>
+    <div class="legend"><span><i style="background:var(--ref)"></i>2023</span><span><i style="background:var(--c0)"></i>2024</span></div>
+  </div>
+</section>
+
+<section class="g2">
+  <div class="card" id="v5"><h2>5. Qué dicen los clientes: sentimiento de reseñas por tienda (2024)</h2>
+    <p class="note">Análisis de sentimiento sobre el texto de 1.022 reseñas (léxico en español). Ordenado de peor a mejor.</p>
+    <div class="chart" id="c-sent"></div>
+    <div class="legend"><span><i style="background:var(--bad)"></i>Negativa</span><span><i style="background:var(--axis)"></i>Neutra</span><span><i style="background:var(--ok)"></i>Positiva</span></div>
+  </div>
+  <div class="card" id="v6"><h2>6. Motivos de las reseñas negativas</h2>
+    <p class="note">Tema detectado por palabras clave en reseñas negativas, según la selección actual.</p>
+    <div class="chart" id="c-temas" style="min-height:200px"></div>
+    <div class="quotes" id="quotes"></div>
+  </div>
+</section>
+
+<section class="card" id="v7">
+  <h2>7. Monitor en tiempo real (simulación de un día de ventas)</h2>
+  <p class="note">Reproduce el flujo de 900 transacciones del 20 de diciembre de 2024 como llegarían desde los puntos de venta. En producción, este panel leería el flujo en vivo (por ejemplo, Kafka → Spark Streaming → ventanas de 1 minuto).</p>
+  <div style="display:flex;gap:10px;align-items:center;margin:10px 0;flex-wrap:wrap">
+    <button id="play" type="button">▶ Reproducir día</button>
+    <span class="pill" id="clock">00:00:00</span>
+    <span class="sub">Transacciones: <b id="lv-n">0</b> · Ventas acumuladas: <b id="lv-m">$0 M</b> · Online: <b id="lv-o">0 %</b></span>
+  </div>
+  <div class="live"><div class="chart" id="c-live" style="min-height:230px"></div><div><p class="sub">Últimas transacciones</p><div class="ticker" id="ticker"></div></div></div>
+</section>
+
+<section class="card find" id="hallazgos">
+  <h2>Hallazgos</h2>
+  <ol id="hallazgos-list"><li>Cargando…</li></ol>
+</section>
+
+<section class="card" id="recomendaciones">
+  <h2>Recomendaciones para 2025</h2>
+  <table class="rec"><thead><tr><th>Acción</th><th>Evidencia</th><th>Impacto esperado</th><th>Indicador</th></tr></thead><tbody id="rec-body"></tbody></table>
+</section>
+
+<details id="metodo"><summary>Fuentes, modelo de datos y metodología</summary>
+<ul>
+<li><b>Fuente 1 · Base SQL (SQLite):</b> 70.387 registros de ventas diarias por tienda, categoría y canal (2023-2024), con duplicados, canales nulos y unidades negativas sembrados para limpiar.</li>
+<li><b>Fuente 2 · Hoja de cálculo (Excel):</b> metas mensuales 2024 por tienda e inventario mensual con días de quiebre por tienda y categoría.</li>
+<li><b>Fuente 3 · API pública:</b> inflación anual de Colombia. El ETL consulta la API del Banco Mundial y, sin conexión, usa las cifras oficiales del DANE (9,28 % en 2023 y 5,20 % en 2024).</li>
+<li><b>Fuente 4 · Texto no estructurado (JSON):</b> 1.022 reseñas de clientes, clasificadas por sentimiento y tema con un léxico en español.</li>
+<li><b>Fuente 5 · Tiempo real (JSONL):</b> flujo de 900 eventos de venta de un día, reproducido en el monitor.</li>
+<li><b>Modelo estrella:</b> dimensiones de fecha, tienda, categoría y macro; hechos de ventas, metas, inventario, reseñas y flujo. Se exporta en CSV para Power BI.</li>
+<li><b>Herramientas:</b> Python (pandas, sqlite3) para extracción, limpieza y modelado; D3.js para este tablero; Power BI como segunda herramienta de visualización sobre el mismo modelo; GitHub Pages para la publicación.</li>
+<li><b>Limitación:</b> los datos de MercaHogar son simulados con patrones definidos para el caso. Las cifras ilustran el método, no el mercado real.</li>
+</ul></details>
+
+<p class="foot">Código, datos y modelo: <a href="https://github.com/julianbeltran-hsj/Despliegues-visualizaci-n-data/tree/main/trabajo-final-integrador">repositorio del proyecto</a></p>
+</div>
+
+<script>
+const es = d3.formatLocale({decimal: ',', thousands: '.', grouping: [3], currency: ['$', '']});
+const fM = (v) => (v == null || isNaN(v)) ? '—' : (v < 0 ? '−' : '') + '$' + es.format(',.0f')(Math.abs(v)) + ' M';
+const fP = (v, d = 1) => (v == null || isNaN(v)) ? '—' : es.format('.' + d + 'f')(v * 100) + ' %';
+const fN = (v, d = 1) => (v == null || isNaN(v)) ? '—' : es.format(',.' + d + 'f')(v);
+const fPP = (v) => (v == null || isNaN(v)) ? '—' : (v >= 0 ? '+' : '−') + es.format('.1f')(Math.abs(v * 100)) + ' pp';
+const fS = (v, d = 1) => (v == null || isNaN(v)) ? '—' : (v >= 0 ? '+' : '−') + es.format('.' + d + 'f')(Math.abs(v * 100)) + ' %';
+const MES = ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+const CAT = ['Alimentos','Aseo y hogar','Electrodomésticos','Tecnología','Ropa','Juguetes'];
+let D, F = {tienda: '', categoria: '', canal: ''};
+
+function tipFor(el) { let t = el.querySelector(':scope > .tip'); if (!t) { t = document.createElement('div'); t.className = 'tip'; t.hidden = true; el.appendChild(t); } return t; }
+function showTip(el, t, ev, lines) { t.replaceChildren(...lines.map((s, i) => { const d = document.createElement('div'); d.textContent = s; if (!i) d.style.fontWeight = 600; return d; })); t.hidden = false;
+  const r = el.getBoundingClientRect(); let x = ev.clientX - r.left + 12; const w = t.offsetWidth; if (x + w > r.width) x = Math.max(0, ev.clientX - r.left - w - 12); t.style.left = x + 'px'; t.style.top = (ev.clientY - r.top + 12) + 'px'; }
+const hide = (t) => () => { t.hidden = true; };
+const W = (el) => el.clientWidth || 500;
+function svgIn(el, w, h, label) { el.querySelectorAll('svg').forEach((s) => s.remove()); return d3.select(el).insert('svg', ':first-child').attr('viewBox', `0 0 ${w} ${h}`).attr('role', 'img').attr('aria-label', label); }
+function setF(k, v) { F[k] = (F[k] === v) ? '' : v; syncSelects(); render(); }
+function syncSelects() { d3.select('#f-tienda').property('value', F.tienda); d3.select('#f-cat').property('value', F.categoria); d3.select('#f-canal').property('value', F.canal); }
+
+const fv = (r, skip = []) => (!F.tienda || skip.includes('tienda') || r.tienda === F.tienda) && (!F.categoria || skip.includes('categoria') || r.categoria === F.categoria) && (!F.canal || skip.includes('canal') || r.canal === F.canal);
+const sum = (a, k) => d3.sum(a, (d) => d[k]);
+const mg = (a) => { const n = sum(a, 'venta_neta'); return n ? (n - sum(a, 'costo')) / n : null; };
+const infl = (y) => (D.macro.find((m) => m.anio === y) || {}).inflacion_pct / 100;
+
+function kpis() {
+  const v = D.ventas.filter((r) => fv(r)), a = v.filter((r) => r.anio === 2024), b = v.filter((r) => r.anio === 2023);
+  const n24 = sum(a, 'venta_neta'), n23 = sum(b, 'venta_neta'), g = n24 / n23 - 1, real = (1 + g) / (1 + infl(2024)) - 1;
+  d3.select('#k-venta').text(fM(n24));
+  d3.select('#k-venta-d').attr('class', 'delta ' + (g >= 0 ? 'good' : 'badc')).text(fS(g) + ' nominal vs 2023');
+  d3.select('#k-real').text(fS(real));
+  d3.select('#k-real-d').attr('class', 'delta muted').text('Inflación 2024: ' + fP(infl(2024), 2) + ' · ' + (D.macro[0].fuente || ''));
+  const m24 = mg(a), m23 = mg(b);
+  d3.select('#k-mg').text(fP(m24)); d3.select('#k-mg-d').attr('class', 'delta ' + (m24 >= m23 ? 'good' : 'badc')).text(fPP(m24 - m23) + ' vs 2023');
+  if (F.categoria || F.canal) { d3.select('#k-meta').text('n/a'); d3.select('#k-meta-d').attr('class', 'delta').text('La meta existe solo por tienda'); }
+  else { const mt = d3.sum(D.metas.filter((m) => !F.tienda || m.tienda === F.tienda), (m) => m.meta), c = n24 / mt;
+    d3.select('#k-meta').text(fP(c)); d3.select('#k-meta-d').attr('class', 'delta ' + (c >= 1 ? 'good' : c >= .97 ? 'warnc' : 'badc')).text('Brecha: ' + fM(n24 - mt)); }
+  const q = D.quiebres.filter((r) => r.anio === 2024 && fv(r, ['canal'])), q23 = D.quiebres.filter((r) => r.anio === 2023 && fv(r, ['canal']));
+  const qa = d3.mean(q, (r) => r.dias_quiebre), qb = d3.mean(q23, (r) => r.dias_quiebre);
+  d3.select('#k-qb').text(fN(qa)); d3.select('#k-qb-d').attr('class', 'delta ' + (qa <= qb ? 'good' : 'badc')).text((qa >= qb ? '+' : '−') + fN(Math.abs(qa - qb)) + ' días vs 2023');
+  const rs = D.resenas.filter((r) => fv(r, ['categoria'])), pos = rs.filter((r) => r.polaridad === 'Positiva').length / rs.length, neg = rs.filter((r) => r.polaridad === 'Negativa').length / rs.length;
+  d3.select('#k-sent').text(rs.length ? (pos - neg >= 0 ? '+' : '−') + es.format('.0f')(Math.abs(pos - neg) * 100) : '—');
+  d3.select('#k-sent-d').attr('class', 'delta ' + (pos - neg >= .3 ? 'good' : pos - neg >= .1 ? 'warnc' : 'badc')).text(rs.length + ' reseñas · % positivas − % negativas');
+}
+
+function trend() {
+  const el = document.getElementById('c-trend'), w = W(el), h = 260, m = {t: 12, r: 14, b: 28, l: 56};
+  const v = D.ventas.filter((r) => fv(r));
+  const by = (y) => d3.range(1, 13).map((mm) => ({mes: mm, v: sum(v.filter((r) => r.anio === y && r.mes === mm), 'venta_neta')}));
+  const s24 = by(2024), s23 = by(2023), meta = (F.categoria || F.canal) ? null : d3.range(1, 13).map((mm) => ({mes: mm, v: d3.sum(D.metas.filter((x) => x.mes === mm && (!F.tienda || x.tienda === F.tienda)), (x) => x.meta)}));
+  const x = d3.scalePoint().domain(d3.range(1, 13)).range([m.l, w - m.r]).padding(.3);
+  const y = d3.scaleLinear().domain([0, d3.max([...s24, ...s23, ...(meta || [])], (d) => d.v) * 1.08]).nice().range([h - m.b, m.t]);
+  const svg = svgIn(el, w, h, 'Ventas netas mensuales 2024 frente a 2023 y meta'), tip = tipFor(el);
+  svg.append('g').attr('class', 'gridl').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(w - m.l - m.r)).tickFormat(''));
+  const line = d3.line().x((d) => x(d.mes)).y((d) => y(d.v));
+  svg.append('path').datum(s23).attr('fill', 'none').style('stroke', 'var(--ref)').attr('stroke-width', 2).attr('d', line);
+  if (meta) svg.append('path').datum(meta).attr('fill', 'none').style('stroke', 'var(--c1)').attr('stroke-width', 2).attr('stroke-dasharray', '5 4').attr('d', line);
+  svg.append('path').datum(s24).attr('fill', 'none').style('stroke', 'var(--c0)').attr('stroke-width', 3).attr('d', line);
+  svg.append('g').selectAll('circle').data(s24).join('circle').attr('cx', (d) => x(d.mes)).attr('cy', (d) => y(d.v)).attr('r', 4).style('fill', 'var(--c0)');
+  svg.append('g').selectAll('rect').data(d3.range(1, 13)).join('rect').attr('x', (d) => x(d) - x.step() / 2).attr('width', x.step()).attr('y', m.t).attr('height', h - m.t - m.b).attr('fill', 'transparent')
+    .on('mousemove', (ev, mm) => { const a = s24[mm - 1].v, b = s23[mm - 1].v; showTip(el, tip, ev, [MES[mm - 1] + ' 2024', '2024: ' + fM(a), '2023: ' + fM(b) + ' (' + fS(a / b - 1) + ')', meta ? 'Meta: ' + fM(meta[mm - 1].v) + ' · cumplimiento ' + fP(a / meta[mm - 1].v) : 'Meta: n/a con este filtro']); }).on('mouseleave', hide(tip));
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickFormat((d) => MES[d - 1]));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((d) => es.format(',.0f')(d))).call((g) => g.select('.domain').remove());
+}
+
+function heat() {
+  const el = document.getElementById('c-heat'), w = W(el), tiendas = [...new Set(D.metas.map((m) => m.tienda))];
+  const v = D.ventas.filter((r) => fv(r, ['tienda', 'categoria']));
+  const cells = tiendas.flatMap((t) => CAT.map((c) => { const a = v.filter((r) => r.tienda === t && r.categoria === c); return {t, c, m24: mg(a.filter((r) => r.anio === 2024)), m23: mg(a.filter((r) => r.anio === 2023)), n: sum(a.filter((r) => r.anio === 2024), 'venta_neta')}; }));
+  const m = {t: 8, r: 6, b: 50, l: 118}, ch = 30, h = m.t + m.b + ch * tiendas.length;
+  const x = d3.scaleBand().domain(CAT).range([m.l, w - m.r]).padding(.05), y = d3.scaleBand().domain(tiendas).range([m.t, h - m.b]).padding(.07);
+  const op = d3.scaleLinear().domain([0, .45]).range([.12, 1]).clamp(true);
+  const svg = svgIn(el, w, h, 'Mapa de calor del margen bruto 2024 por tienda y categoría'), tip = tipFor(el);
+  const g = svg.append('g').selectAll('g').data(cells).join('g').style('cursor', 'pointer');
+  g.append('rect').attr('x', (d) => x(d.c)).attr('y', (d) => y(d.t)).attr('width', x.bandwidth()).attr('height', y.bandwidth()).attr('rx', 3)
+    .style('fill', (d) => d.m24 - d.m23 < -0.03 ? 'var(--bad)' : 'var(--c0)').style('opacity', (d) => d.m24 == null ? .05 : op(d.m24))
+    .style('stroke', (d) => (F.tienda === d.t || F.categoria === d.c) ? 'var(--fg)' : 'none')
+    .on('mousemove', (ev, d) => showTip(el, tip, ev, [d.t + ' · ' + d.c, 'Margen 2024: ' + fP(d.m24), 'Margen 2023: ' + fP(d.m23) + ' (' + fPP(d.m24 - d.m23) + ')', 'Ventas 2024: ' + fM(d.n)])).on('mouseleave', hide(tip))
+    .on('click', (ev, d) => { F.tienda = F.tienda === d.t ? '' : d.t; F.categoria = F.categoria === d.c ? '' : d.c; syncSelects(); render(); });
+  const big = x.bandwidth() > 64;
+  g.append('text').attr('x', (d) => x(d.c) + x.bandwidth() / 2).attr('y', (d) => y(d.t) + y.bandwidth() / 2).attr('dy', '.35em').attr('text-anchor', 'middle').style('fill', 'var(--fg)').style('font-size', '12px').style('pointer-events', 'none')
+    .text((d) => d.m24 == null ? '' : es.format('.0f')(d.m24 * 100) + '%' + (big ? '  ' + fPP(d.m24 - d.m23).replace(' pp', '') : ''));
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickSize(0)).call((a) => a.select('.domain').remove()).selectAll('text').attr('transform', w < 560 ? 'rotate(-25)' : null).style('text-anchor', w < 560 ? 'end' : 'middle');
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickSize(0)).call((a) => a.select('.domain').remove());
+  svg.append('text').attr('class', 'lbl').attr('x', w - m.r).attr('y', h - 4).attr('text-anchor', 'end').text('Rojo: cayó más de 3 pp frente a 2023');
+}
+
+function scatter() {
+  const el = document.getElementById('c-scatter'), w = W(el), h = 300, m = {t: 18, r: 20, b: 38, l: 50}, tiendas = [...new Set(D.metas.map((x) => x.tienda))];
+  const pts = tiendas.map((t) => { const vv = D.ventas.filter((r) => r.anio === 2024 && r.mes >= 7 && r.tienda === t), mt = d3.sum(D.metas.filter((x) => x.tienda === t && x.mes >= 7), (x) => x.meta);
+    const q = d3.mean(D.quiebres.filter((r) => r.anio === 2024 && r.mes >= 7 && r.tienda === t && (r.categoria === 'Alimentos' || r.categoria === 'Aseo y hogar')), (r) => r.dias_quiebre);
+    const venta = sum(vv, 'venta_neta'); return {t, q, c: venta / mt, venta, brecha: venta - mt}; });
+  const x = d3.scaleLinear().domain([0, d3.max(pts, (d) => d.q) * 1.15]).nice().range([m.l, w - m.r]), y = d3.scaleLinear().domain([.84, 1.04]).range([h - m.b, m.t]);
+  const r = d3.scaleSqrt().domain([0, d3.max(pts, (d) => d.venta)]).range([0, 20]);
+  const svg = svgIn(el, w, h, 'Dispersión de días de quiebre frente a cumplimiento de meta por tienda'), tip = tipFor(el);
+  svg.append('g').attr('class', 'gridl').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(w - m.l - m.r)).tickFormat(''));
+  svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(1)).attr('y2', y(1)).style('stroke', 'var(--c1)').attr('stroke-dasharray', '5 4');
+  svg.append('text').attr('class', 'lbl').attr('x', w - m.r).attr('y', y(1) - 6).attr('text-anchor', 'end').text('Meta 100 %');
+  const g = svg.append('g').selectAll('g').data(pts).join('g').style('cursor', 'pointer').on('click', (ev, d) => setF('tienda', d.t));
+  g.append('circle').attr('cx', (d) => x(d.q)).attr('cy', (d) => y(d.c)).attr('r', (d) => r(d.venta)).style('fill', (d) => d.c < .95 ? 'var(--bad)' : 'var(--c0)').style('opacity', (d) => !F.tienda || F.tienda === d.t ? .75 : .2)
+    .on('mousemove', (ev, d) => showTip(el, tip, ev, [d.t + ' · jul-dic 2024', 'Días de quiebre/mes (Alimentos y Aseo): ' + fN(d.q), 'Cumplimiento de meta: ' + fP(d.c), 'Brecha vs meta: ' + fM(d.brecha)])).on('mouseleave', hide(tip));
+  g.filter((d) => d.c < .95 || F.tienda === d.t).append('text').attr('class', 'lbl').attr('x', (d) => x(d.q) + r(d.venta) + 4).attr('y', (d) => y(d.c)).attr('dy', '.35em').text((d) => d.t);
+  const ok = pts.filter((d) => d.c >= .95);
+  if (ok.length) svg.append('text').attr('class', 'lbl').attr('x', x(d3.max(ok, (d) => d.q)) + 26).attr('y', y(d3.min(ok, (d) => d.c)) + 4).text(ok.length + ' tiendas con menos de 2 días de quiebre (pasa el cursor)');
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(6));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((d) => es.format('.0f')(d * 100) + '%')).call((a) => a.select('.domain').remove());
+  svg.append('text').attr('class', 'lbl').attr('x', w - m.r).attr('y', h - 4).attr('text-anchor', 'end').text('Días de quiebre promedio por mes');
+}
+
+function canal() {
+  const el = document.getElementById('c-canal'), w = W(el), h = 270, v = D.ventas.filter((r) => fv(r, ['canal']));
+  const rows = ['Tienda', 'Online'].flatMap((c) => [2023, 2024].map((y) => { const a = v.filter((r) => r.canal === c && r.anio === y), vb = sum(a, 'venta_bruta'); return {c, y, venta: sum(a, 'venta_neta'), desc: vb ? sum(a, 'descuento') / vb : null, mg: mg(a)}; }));
+  const panels = [['venta', 'Ventas netas (miles de M)', fM], ['desc', 'Descuento / venta bruta', (d) => fP(d)], ['mg', 'Margen bruto', (d) => fP(d)]];
+  const pw = (w - 20) / 3, m = {t: 26, b: 26, l: 8, r: 8};
+  const svg = svgIn(el, w, h, 'Ventas, descuento y margen por canal, 2023 frente a 2024'), tip = tipFor(el);
+  panels.forEach(([k, title, f], i) => {
+    const gx = i * (pw + 10), x0 = d3.scaleBand().domain(['Tienda', 'Online']).range([gx + m.l, gx + pw - m.r]).padding(.25), x1 = d3.scaleBand().domain([2023, 2024]).range([0, x0.bandwidth()]).padding(.08);
+    const y = d3.scaleLinear().domain([0, d3.max(rows, (d) => d[k]) * 1.2]).range([h - m.b, m.t]);
+    svg.append('text').attr('x', gx + pw / 2).attr('y', 14).attr('text-anchor', 'middle').style('font-size', '12.5px').style('font-weight', 600).style('fill', 'var(--fg)').text(title);
+    const g = svg.append('g').selectAll('g').data(rows).join('g');
+    g.append('rect').attr('x', (d) => x0(d.c) + x1(d.y)).attr('width', x1.bandwidth()).attr('y', (d) => y(d[k])).attr('height', (d) => y(0) - y(d[k])).attr('rx', 2)
+      .style('fill', (d) => d.y === 2024 ? 'var(--c0)' : 'var(--ref)').style('opacity', (d) => !F.canal || F.canal === d.c ? 1 : .25).style('cursor', 'pointer')
+      .on('mousemove', (ev, d) => showTip(el, tip, ev, [d.c + ' ' + d.y, 'Ventas netas: ' + fM(d.venta), 'Descuento: ' + fP(d.desc), 'Margen bruto: ' + fP(d.mg)])).on('mouseleave', hide(tip)).on('click', (ev, d) => setF('canal', d.c));
+    g.append('text').attr('class', 'lbl').attr('x', (d) => x0(d.c) + x1(d.y) + x1.bandwidth() / 2).attr('y', (d) => y(d[k]) - 4).attr('text-anchor', 'middle').style('font-size', pw < 170 ? '9.5px' : '11px')
+      .text((d) => k === 'venta' ? es.format(',.1f')(d[k] / 1000) : es.format('.0f')(d[k] * 100) + '%');
+    svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x0).tickSize(0));
+  });
+}
+
+function sentimiento() {
+  const el = document.getElementById('c-sent'), w = W(el), rs = D.resenas.filter((r) => fv(r, ['tienda', 'categoria'])), tiendas = [...new Set(D.metas.map((m) => m.tienda))];
+  const rows = tiendas.map((t) => { const a = rs.filter((r) => r.tienda === t), n = a.length || 1; return {t, n: a.length, Negativa: a.filter((r) => r.polaridad === 'Negativa').length / n, Neutra: a.filter((r) => r.polaridad === 'Neutra').length / n, Positiva: a.filter((r) => r.polaridad === 'Positiva').length / n}; }).sort((a, b) => b.Negativa - a.Negativa);
+  const m = {t: 6, r: 14, b: 24, l: 118}, h = m.t + m.b + 28 * rows.length;
+  const y = d3.scaleBand().domain(rows.map((r) => r.t)).range([m.t, h - m.b]).padding(.22), x = d3.scaleLinear().domain([0, 1]).range([m.l, w - m.r]);
+  const series = d3.stack().keys(['Negativa', 'Neutra', 'Positiva'])(rows), col = {Negativa: 'var(--bad)', Neutra: 'var(--axis)', Positiva: 'var(--ok)'};
+  const svg = svgIn(el, w, h, 'Barras apiladas de sentimiento de reseñas por tienda'), tip = tipFor(el);
+  svg.append('g').selectAll('g').data(series).join('g').style('fill', (s) => col[s.key]).selectAll('rect').data((s) => s.map((p) => ({p, k: s.key}))).join('rect')
+    .attr('x', (d) => x(d.p[0])).attr('width', (d) => Math.max(0, x(d.p[1]) - x(d.p[0]) - 1)).attr('y', (d) => y(d.p.data.t)).attr('height', y.bandwidth()).style('cursor', 'pointer')
+    .style('opacity', (d) => !F.tienda || F.tienda === d.p.data.t ? .9 : .25)
+    .on('mousemove', (ev, d) => showTip(el, tip, ev, [d.p.data.t, d.k + ': ' + fP(d.p.data[d.k], 0), d.p.data.n + ' reseñas'])).on('mouseleave', hide(tip)).on('click', (ev, d) => setF('tienda', d.p.data.t));
+  svg.append('g').selectAll('text').data(rows).join('text').attr('class', 'lbl').attr('x', (d) => x(d.Negativa) + 4).attr('y', (d) => y(d.t) + y.bandwidth() / 2).attr('dy', '.35em').style('fill', '#fff').style('font-size', '11px').text((d) => d.Negativa > .08 ? es.format('.0f')(d.Negativa * 100) + '%' : '');
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(5).tickFormat((d) => d * 100 + '%'));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickSize(0)).call((a) => a.select('.domain').remove());
+}
+
+function temas() {
+  const el = document.getElementById('c-temas'), w = W(el), neg = D.resenas.filter((r) => r.polaridad === 'Negativa' && fv(r, ['categoria']));
+  const rows = d3.rollups(neg, (a) => a.length, (r) => r.tema).map(([k, n]) => ({k, n})).sort((a, b) => b.n - a.n);
+  const m = {t: 6, r: 40, b: 10, l: 118}, h = Math.max(120, m.t + m.b + 32 * rows.length);
+  const svg = svgIn(el, w, h, 'Temas de las reseñas negativas'), tip = tipFor(el);
+  if (!rows.length) { svg.append('text').attr('class', 'lbl').attr('x', 10).attr('y', 30).text('Sin reseñas negativas con estos filtros.'); d3.select('#quotes').selectAll('*').remove(); return; }
+  const y = d3.scaleBand().domain(rows.map((r) => r.k)).range([m.t, h - m.b]).padding(.25), x = d3.scaleLinear().domain([0, d3.max(rows, (r) => r.n)]).range([m.l, w - m.r]);
+  svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', m.l).attr('y', (d) => y(d.k)).attr('height', y.bandwidth()).attr('width', (d) => x(d.n) - m.l).attr('rx', 2).style('fill', 'var(--bad)').style('opacity', .8)
+    .on('mousemove', (ev, d) => showTip(el, tip, ev, [d.k, d.n + ' reseñas negativas (' + fP(d.n / neg.length, 0) + ')'])).on('mouseleave', hide(tip));
+  svg.append('g').selectAll('text').data(rows).join('text').attr('class', 'lbl').attr('x', (d) => x(d.n) + 5).attr('y', (d) => y(d.k) + y.bandwidth() / 2).attr('dy', '.35em').text((d) => d.n);
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickSize(0)).call((a) => a.select('.domain').remove());
+  const ej = rows.slice(0, 3).map((t) => neg.find((r) => r.tema === t.k)).filter(Boolean);
+  d3.select('#quotes').selectAll('div').data(ej).join('div').text((d) => d.tema + ': “' + d.texto + '” · ' + d.tienda + ', ' + d.canal);
+}
+
+// ---------- tiempo real ----------
+let liveTimer = null, liveIdx = 0;
+function liveDraw(n) {
+  const el = document.getElementById('c-live'), w = W(el), h = 230, m = {t: 10, r: 14, b: 26, l: 50};
+  const ev = D.stream.slice(0, n), hrs = d3.range(6, 23);
+  const acc = hrs.map((hh) => ({h: hh, v: d3.sum(D.stream.filter((e, i) => i < n && +e.ts.slice(0, 2) < hh + 1), (e) => e.monto)}));
+  const total = d3.sum(D.stream, (e) => e.monto);
+  const x = d3.scaleLinear().domain([6, 23]).range([m.l, w - m.r]), y = d3.scaleLinear().domain([0, total * 1.05]).range([h - m.b, m.t]);
+  const svg = svgIn(el, w, h, 'Ventas acumuladas del día en tiempo real');
+  svg.append('g').attr('class', 'gridl').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(w - m.l - m.r)).tickFormat(''));
+  const last = n ? +ev[n - 1].ts.slice(0, 2) + (+ev[n - 1].ts.slice(3, 5)) / 60 : 6;
+  const pts = acc.filter((d) => d.h + 1 <= last + 1).map((d) => ({x: Math.min(d.h + 1, last), v: d.v}));
+  svg.append('path').datum([{x: 6, v: 0}, ...pts]).attr('fill', 'none').style('stroke', 'var(--c0)').attr('stroke-width', 3).attr('d', d3.line().x((d) => x(d.x)).y((d) => y(d.v)));
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(8).tickFormat((d) => d + ':00'));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat((d) => es.format(',.0f')(d))).call((a) => a.select('.domain').remove());
+  svg.append('text').attr('class', 'lbl').attr('x', m.l + 6).attr('y', m.t + 8).text('Ventas acumuladas (millones COP)');
+  const sumM = d3.sum(ev, (e) => e.monto), on = d3.sum(ev.filter((e) => e.canal === 'Online'), (e) => e.monto);
+  d3.select('#clock').text(n ? ev[n - 1].ts : '00:00:00'); d3.select('#lv-n').text(n); d3.select('#lv-m').text('$' + es.format(',.1f')(sumM) + ' M'); d3.select('#lv-o').text(sumM ? fP(on / sumM, 0) : '0 %');
+  d3.select('#ticker').selectAll('div').data(ev.slice(-7).reverse(), (e) => e.ts + e.monto).join('div').html('').call((s) => {
+    s.append('span').text((e) => e.ts + ' · ' + e.tienda + ' · ' + e.categoria);
+    s.append('b').text((e) => '$' + es.format(',.0f')(e.monto * 1e6)); });
+}
+function play() {
+  const b = document.getElementById('play');
+  if (liveTimer) { clearInterval(liveTimer); liveTimer = null; b.textContent = '▶ Continuar'; return; }
+  if (liveIdx >= D.stream.length) liveIdx = 0;
+  b.textContent = '❚❚ Pausar';
+  liveTimer = setInterval(() => { liveIdx = Math.min(liveIdx + 12, D.stream.length); liveDraw(liveIdx); if (liveIdx >= D.stream.length) { clearInterval(liveTimer); liveTimer = null; b.textContent = '↺ Repetir'; } }, 120);
+}
+
+// ---------- texto dinámico ----------
+function narrativa() {
+  const v = D.ventas, a = v.filter((r) => r.anio === 2024), b = v.filter((r) => r.anio === 2023), g = sum(a, 'venta_neta') / sum(b, 'venta_neta') - 1, real = (1 + g) / (1 + infl(2024)) - 1;
+  const ch = (c, y) => v.filter((r) => r.canal === c && r.anio === y), on24 = ch('Online', 2024), on23 = ch('Online', 2023), ti24 = ch('Tienda', 2024), ti23 = ch('Tienda', 2023);
+  const gOn = sum(on24, 'venta_neta') / sum(on23, 'venta_neta') - 1, gTi = sum(ti24, 'venta_neta') / sum(ti23, 'venta_neta') - 1;
+  const dOn = (a) => sum(a, 'descuento') / sum(a, 'venta_bruta');
+  const tec = (y) => mg(v.filter((r) => r.categoria === 'Tecnología' && r.anio === y));
+  const h2 = (t) => { const s = sum(v.filter((r) => r.anio === 2024 && r.mes >= 7 && r.tienda === t), 'venta_neta'), mt = d3.sum(D.metas.filter((x) => x.mes >= 7 && x.tienda === t), (x) => x.meta); return {c: s / mt, br: s - mt}; };
+  const qd = (t) => d3.mean(D.quiebres.filter((r) => r.anio === 2024 && r.mes >= 7 && r.tienda === t && (r.categoria === 'Alimentos' || r.categoria === 'Aseo y hogar')), (r) => r.dias_quiebre);
+  const qOtros = d3.mean(D.quiebres.filter((r) => r.anio === 2024 && r.mes >= 7 && !['Bogotá Sur', 'Barranquilla'].includes(r.tienda) && (r.categoria === 'Alimentos' || r.categoria === 'Aseo y hogar')), (r) => r.dias_quiebre);
+  const bs = h2('Bogotá Sur'), bq = h2('Barranquilla'), negT = (t) => { const r = D.resenas.filter((x) => x.tienda === t); return r.filter((x) => x.polaridad === 'Negativa').length / r.length; };
+  const negO = (() => { const r = D.resenas.filter((x) => !['Bogotá Sur', 'Barranquilla'].includes(x.tienda)); return r.filter((x) => x.polaridad === 'Negativa').length / r.length; })();
+  const sentOn = (h) => { const r = D.resenas.filter((x) => x.canal === 'Online' && (h ? x.mes >= 7 : x.mes < 7)); return d3.mean(r, (x) => x.sentimiento); };
+  const m24 = mg(a), m23 = mg(b);
+  d3.select('#lead').text(`Las ventas netas subieron ${fS(g)} en 2024, pero con una inflación de ${fP(infl(2024), 2)} el crecimiento real fue de apenas ${fS(real)}. El margen bruto cayó de ${fP(m23)} a ${fP(m24)} por los descuentos online y por Tecnología. Bogotá Sur y Barranquilla quedaron lejos de la meta en el segundo semestre, con más del doble de días sin producto que el resto de tiendas.`);
+  const items = [
+    `<b>El crecimiento es casi todo inflación.</b> Las ventas netas pasaron de ${fM(sum(b, 'venta_neta'))} a ${fM(sum(a, 'venta_neta'))} (${fS(g)}). Descontando la inflación de 2024 (${fP(infl(2024), 2)}), el crecimiento real es de ${fS(real)}. La tienda física quedó estancada (${fS(gTi)}) y todo el crecimiento vino del canal online (${fS(gOn)}).`,
+    `<b>El canal online crece comprando ventas con descuento.</b> El descuento online subió de ${fP(dOn(on23))} a ${fP(dOn(on24))} de la venta bruta, y su margen bruto bajó de ${fP(mg(on23))} a ${fP(mg(on24))}. En tienda física el margen apenas bajó, de ${fP(mg(ti23))} a ${fP(mg(ti24))}. Además, el sentimiento de las reseñas online (escala de −1 a 1) cayó de ${fN(sentOn(false), 2)} a ${fN(sentOn(true), 2)} entre el primer y el segundo semestre, con quejas por demoras en la entrega.`,
+    `<b>Tecnología casi no deja margen.</b> Su margen bruto pasó de ${fP(tec(2023))} a ${fP(tec(2024))}. Es la segunda categoría en ventas y la que más margen perdió (ver mapa de calor).`,
+    `<b>Los quiebres de stock explican el incumplimiento de Bogotá Sur y Barranquilla.</b> Entre julio y diciembre tuvieron en promedio ${fN(qd('Bogotá Sur'))} y ${fN(qd('Barranquilla'))} días al mes sin producto en Alimentos y Aseo, frente a ${fN(qOtros)} en las demás tiendas. Cumplieron ${fP(bs.c)} y ${fP(bq.c)} de la meta del semestre: una brecha conjunta de ${fM(-(bs.br + bq.br))}.`,
+    `<b>Los clientes lo notan.</b> El ${fP(negT('Bogotá Sur'), 0)} de las reseñas de Bogotá Sur y el ${fP(negT('Barranquilla'), 0)} de las de Barranquilla son negativas, frente al ${fP(negO, 0)} en el resto. Todas las quejas por productos agotados se concentran en tiendas físicas.`,
+  ];
+  d3.select('#hallazgos-list').selectAll('li').data(items).join('li').html((d) => d);
+  const recs = [
+    ['Reabastecer Alimentos y Aseo en Bogotá Sur y Barranquilla con stock de seguridad y alerta automática a los 3 días de quiebre', `${fN(qd('Bogotá Sur'))} y ${fN(qd('Barranquilla'))} días de quiebre/mes vs ${fN(qOtros)}`, `Recuperar parte de la brecha de ${fM(-(bs.br + bq.br))} por semestre`, 'Días de quiebre y cumplimiento de meta por tienda'],
+    ['Poner un tope de 8 % al descuento online y moverlo a fidelización (envío gratis por recompra)', `Descuento ${fP(dOn(on23))} → ${fP(dOn(on24))}; margen ${fP(mg(on23))} → ${fP(mg(on24))}`, `Cada punto de descuento menos sobre ${fM(sum(on24, 'venta_bruta'))} de venta bruta online vale cerca de ${fM(sum(on24, 'venta_bruta') * .01)}`, 'Descuento y margen online mensual'],
+    ['Renegociar costos de Tecnología o reducir su espacio a favor de categorías de mayor margen', `Margen ${fP(tec(2023))} → ${fP(tec(2024))}`, 'Volver al margen de 2023 en la categoría', 'Margen bruto de Tecnología'],
+    ['Revisar el operador logístico del e-commerce', `Sentimiento online ${fN(sentOn(false), 2)} → ${fN(sentOn(true), 2)}`, 'Proteger el canal que hoy explica todo el crecimiento', 'Sentimiento y tiempo de entrega online'],
+  ];
+  d3.select('#rec-body').selectAll('tr').data(recs).join('tr').selectAll('td').data((d) => d).join('td').text((d) => d);
+}
+
+function render() { kpis(); trend(); heat(); scatter(); canal(); sentimiento(); temas(); }
+
+fetch('data.json').then((r) => r.json()).then((data) => {
+  D = data;
+  const tiendas = [...new Set(D.metas.map((m) => m.tienda))];
+  d3.select('#f-tienda').selectAll('option.o').data(tiendas).join('option').attr('class', 'o').text((d) => d);
+  d3.select('#f-cat').selectAll('option.o').data(CAT).join('option').attr('class', 'o').text((d) => d);
+  d3.select('#f-tienda').on('change', function () { F.tienda = this.value; render(); });
+  d3.select('#f-cat').on('change', function () { F.categoria = this.value; render(); });
+  d3.select('#f-canal').on('change', function () { F.canal = this.value; render(); });
+  d3.select('#f-reset').on('click', () => { F = {tienda: '', categoria: '', canal: ''}; syncSelects(); render(); });
+  d3.select('#play').on('click', play);
+  narrativa(); render(); liveDraw(0);
+  let t; window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => { render(); liveDraw(liveIdx); }, 150); });
+}).catch((e) => { document.getElementById('lead').textContent = 'No se pudieron cargar los datos (' + e.message + ').'; });
+</script>
+</body></html>

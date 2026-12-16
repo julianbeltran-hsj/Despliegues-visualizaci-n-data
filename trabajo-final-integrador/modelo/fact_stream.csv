@@ -1,0 +1,901 @@
+ts,tienda,categoria,canal,monto
+2024-12-20 07:07:56,Bogotá Sur,Juguetes,Online,255600
+2024-12-20 07:25:26,Bogotá Sur,Tecnología,Tienda,3397600
+2024-12-20 07:27:35,Cali Sur,Electrodomésticos,Tienda,1072300
+2024-12-20 07:28:05,Medellín Centro,Alimentos,Tienda,70400
+2024-12-20 07:28:34,Bucaramanga,Alimentos,Tienda,97500
+2024-12-20 07:39:25,Cali Sur,Alimentos,Tienda,32500
+2024-12-20 07:45:43,Barranquilla,Ropa,Tienda,177100
+2024-12-20 07:53:12,Barranquilla,Electrodomésticos,Online,786000
+2024-12-20 07:55:39,Bogotá Sur,Ropa,Tienda,97700
+2024-12-20 07:56:02,Barranquilla,Aseo y hogar,Tienda,69400
+2024-12-20 08:00:32,Barranquilla,Tecnología,Tienda,3101900
+2024-12-20 08:02:35,Medellín Poblado,Alimentos,Tienda,18100
+2024-12-20 08:05:08,Bucaramanga,Aseo y hogar,Tienda,17800
+2024-12-20 08:07:31,Bogotá Norte,Alimentos,Tienda,31000
+2024-12-20 08:07:57,Medellín Poblado,Aseo y hogar,Tienda,12200
+2024-12-20 08:07:57,Bucaramanga,Aseo y hogar,Tienda,87800
+2024-12-20 08:09:50,Medellín Poblado,Alimentos,Tienda,28700
+2024-12-20 08:11:04,Medellín Centro,Alimentos,Tienda,28600
+2024-12-20 08:11:37,Bogotá Norte,Electrodomésticos,Tienda,1189400
+2024-12-20 08:12:37,Cali Sur,Aseo y hogar,Tienda,32900
+2024-12-20 08:13:33,Bogotá Norte,Juguetes,Tienda,169900
+2024-12-20 08:15:29,Medellín Centro,Alimentos,Tienda,30900
+2024-12-20 08:18:02,Bogotá Norte,Aseo y hogar,Tienda,26700
+2024-12-20 08:19:58,Villavicencio,Juguetes,Tienda,114000
+2024-12-20 08:20:08,Villavicencio,Juguetes,Tienda,63200
+2024-12-20 08:25:11,Barranquilla,Electrodomésticos,Tienda,1427500
+2024-12-20 08:26:03,Medellín Centro,Alimentos,Tienda,24200
+2024-12-20 08:26:06,Bogotá Norte,Electrodomésticos,Tienda,1366900
+2024-12-20 08:31:00,Medellín Poblado,Alimentos,Tienda,52000
+2024-12-20 08:32:16,Barranquilla,Ropa,Online,92200
+2024-12-20 08:32:43,Bucaramanga,Alimentos,Tienda,28800
+2024-12-20 08:33:57,Medellín Poblado,Alimentos,Tienda,35600
+2024-12-20 08:35:21,Villavicencio,Alimentos,Tienda,41000
+2024-12-20 08:38:26,Medellín Poblado,Ropa,Tienda,47700
+2024-12-20 08:39:54,Cali Sur,Tecnología,Tienda,3218500
+2024-12-20 08:40:21,Medellín Centro,Electrodomésticos,Tienda,919700
+2024-12-20 08:43:58,Bogotá Sur,Alimentos,Tienda,40500
+2024-12-20 08:44:07,Medellín Poblado,Electrodomésticos,Tienda,524700
+2024-12-20 08:44:20,Medellín Centro,Electrodomésticos,Tienda,550200
+2024-12-20 08:46:20,Medellín Poblado,Alimentos,Tienda,65900
+2024-12-20 08:48:08,Medellín Poblado,Aseo y hogar,Tienda,40300
+2024-12-20 08:48:44,Barranquilla,Alimentos,Tienda,46500
+2024-12-20 08:49:46,Bogotá Norte,Electrodomésticos,Tienda,2742300
+2024-12-20 08:50:20,Bogotá Sur,Tecnología,Tienda,3064900
+2024-12-20 08:50:29,Medellín Centro,Electrodomésticos,Tienda,432100
+2024-12-20 08:54:28,Medellín Poblado,Electrodomésticos,Tienda,591500
+2024-12-20 08:57:36,Bogotá Sur,Ropa,Tienda,276800
+2024-12-20 08:58:51,Medellín Centro,Ropa,Tienda,128100
+2024-12-20 09:00:50,Bucaramanga,Alimentos,Tienda,40500
+2024-12-20 09:02:24,Bogotá Sur,Alimentos,Tienda,22200
+2024-12-20 09:07:08,Bogotá Norte,Aseo y hogar,Tienda,47600
+2024-12-20 09:08:25,Medellín Poblado,Tecnología,Tienda,1167900
+2024-12-20 09:09:37,Medellín Centro,Aseo y hogar,Tienda,42500
+2024-12-20 09:09:58,Bogotá Norte,Alimentos,Online,22900
+2024-12-20 09:10:24,Bogotá Norte,Tecnología,Online,4628000
+2024-12-20 09:11:33,Bucaramanga,Aseo y hogar,Tienda,20200
+2024-12-20 09:13:50,Medellín Poblado,Alimentos,Online,41700
+2024-12-20 09:15:35,Bucaramanga,Electrodomésticos,Tienda,1278300
+2024-12-20 09:15:58,Bogotá Norte,Electrodomésticos,Tienda,1091500
+2024-12-20 09:16:07,Bucaramanga,Alimentos,Tienda,22100
+2024-12-20 09:16:20,Cali Sur,Alimentos,Tienda,33400
+2024-12-20 09:18:49,Medellín Poblado,Alimentos,Online,19500
+2024-12-20 09:22:49,Bogotá Sur,Juguetes,Tienda,98000
+2024-12-20 09:23:14,Bogotá Sur,Ropa,Tienda,195700
+2024-12-20 09:23:21,Bogotá Norte,Ropa,Tienda,384100
+2024-12-20 09:26:30,Medellín Centro,Aseo y hogar,Tienda,50400
+2024-12-20 09:31:50,Bogotá Norte,Aseo y hogar,Tienda,8300
+2024-12-20 09:32:35,Barranquilla,Juguetes,Tienda,146900
+2024-12-20 09:33:43,Bucaramanga,Alimentos,Tienda,41000
+2024-12-20 09:33:58,Bogotá Norte,Alimentos,Tienda,27800
+2024-12-20 09:39:15,Medellín Poblado,Electrodomésticos,Tienda,790600
+2024-12-20 09:39:55,Bogotá Norte,Tecnología,Tienda,1706000
+2024-12-20 09:41:12,Cali Sur,Electrodomésticos,Tienda,1306000
+2024-12-20 09:45:36,Cali Sur,Aseo y hogar,Tienda,30800
+2024-12-20 09:46:04,Bogotá Sur,Alimentos,Tienda,55700
+2024-12-20 09:46:37,Bogotá Sur,Tecnología,Tienda,5183800
+2024-12-20 09:47:20,Medellín Poblado,Tecnología,Tienda,5056600
+2024-12-20 09:48:56,Villavicencio,Electrodomésticos,Tienda,307000
+2024-12-20 09:50:16,Cali Sur,Alimentos,Tienda,25700
+2024-12-20 09:51:56,Bogotá Norte,Juguetes,Tienda,103400
+2024-12-20 09:52:00,Villavicencio,Ropa,Tienda,122900
+2024-12-20 09:55:44,Medellín Centro,Alimentos,Tienda,63400
+2024-12-20 09:59:05,Barranquilla,Ropa,Tienda,142000
+2024-12-20 10:00:17,Medellín Centro,Electrodomésticos,Tienda,565200
+2024-12-20 10:00:50,Bogotá Sur,Aseo y hogar,Online,65900
+2024-12-20 10:01:29,Barranquilla,Juguetes,Tienda,102900
+2024-12-20 10:02:30,Cali Sur,Alimentos,Tienda,26800
+2024-12-20 10:03:12,Bogotá Norte,Alimentos,Tienda,6200
+2024-12-20 10:03:17,Barranquilla,Juguetes,Tienda,117800
+2024-12-20 10:04:20,Villavicencio,Ropa,Tienda,63100
+2024-12-20 10:05:05,Cali Sur,Tecnología,Tienda,5320800
+2024-12-20 10:06:43,Bucaramanga,Aseo y hogar,Tienda,49400
+2024-12-20 10:07:33,Villavicencio,Alimentos,Tienda,8800
+2024-12-20 10:08:22,Medellín Centro,Electrodomésticos,Tienda,600400
+2024-12-20 10:08:37,Bogotá Norte,Tecnología,Tienda,1531700
+2024-12-20 10:09:49,Medellín Centro,Alimentos,Tienda,21600
+2024-12-20 10:11:00,Villavicencio,Alimentos,Tienda,42000
+2024-12-20 10:11:17,Bogotá Norte,Alimentos,Tienda,30100
+2024-12-20 10:13:32,Barranquilla,Aseo y hogar,Tienda,24600
+2024-12-20 10:14:22,Medellín Poblado,Alimentos,Tienda,84100
+2024-12-20 10:14:40,Bogotá Norte,Alimentos,Tienda,9400
+2024-12-20 10:15:36,Villavicencio,Alimentos,Tienda,54100
+2024-12-20 10:17:02,Cali Sur,Tecnología,Tienda,3140800
+2024-12-20 10:17:31,Medellín Centro,Aseo y hogar,Tienda,16200
+2024-12-20 10:17:44,Medellín Poblado,Aseo y hogar,Tienda,20600
+2024-12-20 10:18:31,Bogotá Sur,Tecnología,Tienda,1738400
+2024-12-20 10:21:29,Bucaramanga,Ropa,Tienda,155000
+2024-12-20 10:23:01,Bucaramanga,Tecnología,Online,2536700
+2024-12-20 10:23:15,Barranquilla,Ropa,Tienda,126700
+2024-12-20 10:25:58,Medellín Poblado,Electrodomésticos,Online,766300
+2024-12-20 10:26:54,Cali Sur,Juguetes,Online,148900
+2024-12-20 10:27:58,Medellín Poblado,Aseo y hogar,Tienda,20000
+2024-12-20 10:28:45,Bogotá Norte,Ropa,Online,176000
+2024-12-20 10:29:51,Medellín Poblado,Alimentos,Tienda,21500
+2024-12-20 10:31:30,Medellín Poblado,Electrodomésticos,Online,305100
+2024-12-20 10:32:51,Bogotá Sur,Aseo y hogar,Tienda,54400
+2024-12-20 10:33:17,Cali Sur,Electrodomésticos,Tienda,971100
+2024-12-20 10:33:23,Medellín Centro,Electrodomésticos,Tienda,467300
+2024-12-20 10:33:30,Medellín Poblado,Alimentos,Tienda,33700
+2024-12-20 10:38:01,Medellín Poblado,Alimentos,Tienda,64300
+2024-12-20 10:40:07,Barranquilla,Juguetes,Online,144500
+2024-12-20 10:40:12,Medellín Poblado,Tecnología,Tienda,5180800
+2024-12-20 10:40:50,Bogotá Norte,Juguetes,Tienda,90200
+2024-12-20 10:42:04,Medellín Centro,Aseo y hogar,Online,17400
+2024-12-20 10:42:48,Barranquilla,Electrodomésticos,Tienda,953800
+2024-12-20 10:42:52,Medellín Centro,Electrodomésticos,Tienda,915100
+2024-12-20 10:43:19,Medellín Poblado,Tecnología,Online,3730600
+2024-12-20 10:44:09,Cali Sur,Electrodomésticos,Tienda,529100
+2024-12-20 10:46:27,Bogotá Sur,Electrodomésticos,Online,565000
+2024-12-20 10:46:56,Medellín Poblado,Alimentos,Online,10600
+2024-12-20 10:47:00,Bucaramanga,Ropa,Tienda,136200
+2024-12-20 10:47:20,Bucaramanga,Tecnología,Tienda,5564400
+2024-12-20 10:51:17,Medellín Poblado,Ropa,Tienda,104400
+2024-12-20 10:52:39,Barranquilla,Juguetes,Tienda,97000
+2024-12-20 10:53:17,Bucaramanga,Electrodomésticos,Tienda,465100
+2024-12-20 10:53:49,Barranquilla,Electrodomésticos,Tienda,527700
+2024-12-20 10:54:48,Medellín Centro,Tecnología,Tienda,5965300
+2024-12-20 10:55:02,Bucaramanga,Alimentos,Tienda,81500
+2024-12-20 10:55:06,Bogotá Sur,Electrodomésticos,Tienda,1404200
+2024-12-20 10:55:27,Medellín Poblado,Aseo y hogar,Tienda,13900
+2024-12-20 10:57:17,Villavicencio,Ropa,Tienda,131600
+2024-12-20 10:58:38,Barranquilla,Alimentos,Tienda,10800
+2024-12-20 10:58:45,Bucaramanga,Tecnología,Tienda,4007100
+2024-12-20 10:59:29,Barranquilla,Alimentos,Tienda,11500
+2024-12-20 10:59:38,Bucaramanga,Juguetes,Tienda,154200
+2024-12-20 11:00:00,Barranquilla,Aseo y hogar,Tienda,46100
+2024-12-20 11:00:11,Medellín Poblado,Aseo y hogar,Tienda,15600
+2024-12-20 11:00:58,Cali Sur,Ropa,Tienda,90500
+2024-12-20 11:01:01,Bogotá Norte,Alimentos,Tienda,17900
+2024-12-20 11:05:55,Medellín Centro,Juguetes,Online,56500
+2024-12-20 11:06:26,Barranquilla,Tecnología,Tienda,4242400
+2024-12-20 11:06:31,Bogotá Norte,Alimentos,Tienda,14500
+2024-12-20 11:08:50,Barranquilla,Alimentos,Tienda,12600
+2024-12-20 11:10:49,Barranquilla,Alimentos,Tienda,82600
+2024-12-20 11:10:53,Medellín Poblado,Electrodomésticos,Tienda,2263200
+2024-12-20 11:11:55,Medellín Poblado,Ropa,Tienda,125900
+2024-12-20 11:13:08,Medellín Poblado,Alimentos,Tienda,39500
+2024-12-20 11:15:03,Bogotá Sur,Ropa,Tienda,209800
+2024-12-20 11:15:57,Barranquilla,Alimentos,Tienda,16600
+2024-12-20 11:17:23,Medellín Poblado,Tecnología,Tienda,2314100
+2024-12-20 11:17:59,Medellín Centro,Juguetes,Tienda,105600
+2024-12-20 11:19:02,Villavicencio,Aseo y hogar,Tienda,86600
+2024-12-20 11:19:14,Medellín Centro,Aseo y hogar,Online,87000
+2024-12-20 11:19:42,Bogotá Norte,Electrodomésticos,Online,375500
+2024-12-20 11:19:53,Medellín Poblado,Juguetes,Tienda,81700
+2024-12-20 11:21:04,Barranquilla,Alimentos,Tienda,27200
+2024-12-20 11:21:04,Villavicencio,Aseo y hogar,Tienda,37100
+2024-12-20 11:22:41,Cali Sur,Tecnología,Tienda,4609400
+2024-12-20 11:22:45,Cali Sur,Ropa,Tienda,278400
+2024-12-20 11:22:48,Medellín Centro,Alimentos,Tienda,16500
+2024-12-20 11:24:43,Bogotá Sur,Aseo y hogar,Tienda,45900
+2024-12-20 11:24:52,Cali Sur,Alimentos,Tienda,22600
+2024-12-20 11:25:41,Villavicencio,Ropa,Tienda,512200
+2024-12-20 11:26:02,Bogotá Norte,Electrodomésticos,Tienda,772500
+2024-12-20 11:26:11,Bucaramanga,Electrodomésticos,Tienda,1088100
+2024-12-20 11:27:06,Medellín Poblado,Electrodomésticos,Tienda,1037200
+2024-12-20 11:27:17,Barranquilla,Alimentos,Tienda,30800
+2024-12-20 11:27:55,Barranquilla,Tecnología,Tienda,2453800
+2024-12-20 11:29:14,Medellín Centro,Tecnología,Tienda,1506700
+2024-12-20 11:29:24,Medellín Poblado,Tecnología,Tienda,2865400
+2024-12-20 11:32:49,Bogotá Sur,Alimentos,Online,16800
+2024-12-20 11:33:09,Bucaramanga,Alimentos,Online,24200
+2024-12-20 11:33:21,Bogotá Sur,Electrodomésticos,Tienda,627000
+2024-12-20 11:35:48,Bucaramanga,Alimentos,Online,26300
+2024-12-20 11:35:52,Bogotá Norte,Electrodomésticos,Tienda,585400
+2024-12-20 11:38:46,Medellín Poblado,Alimentos,Online,24100
+2024-12-20 11:40:42,Bucaramanga,Tecnología,Tienda,1199500
+2024-12-20 11:41:56,Cali Sur,Aseo y hogar,Online,15300
+2024-12-20 11:42:43,Villavicencio,Ropa,Tienda,101000
+2024-12-20 11:42:53,Cali Sur,Alimentos,Tienda,76000
+2024-12-20 11:43:58,Cali Sur,Tecnología,Tienda,2000200
+2024-12-20 11:45:05,Medellín Poblado,Alimentos,Tienda,27000
+2024-12-20 11:48:40,Cali Sur,Tecnología,Tienda,3069600
+2024-12-20 11:49:19,Medellín Poblado,Tecnología,Online,1922200
+2024-12-20 11:49:36,Villavicencio,Alimentos,Tienda,28000
+2024-12-20 11:50:28,Cali Sur,Tecnología,Tienda,1750000
+2024-12-20 11:50:33,Bogotá Sur,Alimentos,Tienda,24700
+2024-12-20 11:50:52,Medellín Poblado,Tecnología,Tienda,2747800
+2024-12-20 11:51:05,Medellín Poblado,Alimentos,Tienda,77800
+2024-12-20 11:51:52,Bogotá Sur,Alimentos,Online,35100
+2024-12-20 11:52:13,Medellín Centro,Alimentos,Tienda,22400
+2024-12-20 11:52:28,Barranquilla,Alimentos,Online,65900
+2024-12-20 11:54:06,Bogotá Norte,Tecnología,Tienda,4902200
+2024-12-20 11:55:23,Bucaramanga,Aseo y hogar,Tienda,21100
+2024-12-20 11:55:58,Medellín Poblado,Juguetes,Online,81800
+2024-12-20 11:56:35,Cali Sur,Alimentos,Tienda,78400
+2024-12-20 11:58:15,Bogotá Norte,Alimentos,Tienda,86200
+2024-12-20 11:58:54,Bogotá Sur,Aseo y hogar,Tienda,16800
+2024-12-20 11:58:56,Medellín Poblado,Electrodomésticos,Online,425700
+2024-12-20 12:01:00,Villavicencio,Aseo y hogar,Tienda,30000
+2024-12-20 12:01:05,Medellín Poblado,Alimentos,Online,40800
+2024-12-20 12:02:37,Cali Sur,Alimentos,Tienda,22000
+2024-12-20 12:05:36,Bogotá Sur,Aseo y hogar,Tienda,35700
+2024-12-20 12:06:43,Bucaramanga,Tecnología,Tienda,2316000
+2024-12-20 12:07:15,Barranquilla,Alimentos,Tienda,23100
+2024-12-20 12:10:36,Bogotá Norte,Ropa,Tienda,85300
+2024-12-20 12:11:16,Medellín Centro,Juguetes,Tienda,58700
+2024-12-20 12:11:53,Bogotá Sur,Tecnología,Online,3587800
+2024-12-20 12:12:02,Bogotá Norte,Alimentos,Tienda,36500
+2024-12-20 12:13:02,Medellín Centro,Electrodomésticos,Tienda,822000
+2024-12-20 12:13:17,Bogotá Sur,Aseo y hogar,Tienda,48400
+2024-12-20 12:13:27,Barranquilla,Aseo y hogar,Tienda,49000
+2024-12-20 12:14:33,Bogotá Sur,Aseo y hogar,Tienda,16200
+2024-12-20 12:15:36,Cali Sur,Alimentos,Tienda,40200
+2024-12-20 12:16:44,Bogotá Sur,Electrodomésticos,Tienda,598300
+2024-12-20 12:16:58,Bogotá Sur,Ropa,Tienda,53500
+2024-12-20 12:17:33,Medellín Poblado,Tecnología,Tienda,2087900
+2024-12-20 12:18:20,Barranquilla,Aseo y hogar,Online,17100
+2024-12-20 12:20:22,Bogotá Norte,Aseo y hogar,Tienda,38500
+2024-12-20 12:21:08,Cali Sur,Electrodomésticos,Tienda,758900
+2024-12-20 12:22:05,Barranquilla,Tecnología,Tienda,1037500
+2024-12-20 12:22:22,Bogotá Sur,Ropa,Tienda,64300
+2024-12-20 12:22:40,Bogotá Sur,Alimentos,Online,55700
+2024-12-20 12:25:57,Medellín Poblado,Ropa,Tienda,90100
+2024-12-20 12:26:38,Barranquilla,Ropa,Tienda,131900
+2024-12-20 12:27:01,Bogotá Norte,Alimentos,Tienda,20200
+2024-12-20 12:29:29,Villavicencio,Tecnología,Tienda,2419300
+2024-12-20 12:30:05,Bogotá Norte,Tecnología,Tienda,3139000
+2024-12-20 12:30:28,Cali Sur,Juguetes,Tienda,82800
+2024-12-20 12:30:56,Bucaramanga,Alimentos,Tienda,34900
+2024-12-20 12:31:55,Bogotá Sur,Alimentos,Online,56900
+2024-12-20 12:32:24,Medellín Centro,Alimentos,Tienda,33300
+2024-12-20 12:33:12,Cali Sur,Alimentos,Tienda,21300
+2024-12-20 12:34:45,Bucaramanga,Ropa,Tienda,224800
+2024-12-20 12:35:22,Barranquilla,Ropa,Tienda,166500
+2024-12-20 12:37:43,Barranquilla,Juguetes,Tienda,115500
+2024-12-20 12:37:58,Bogotá Sur,Aseo y hogar,Tienda,13200
+2024-12-20 12:40:47,Bogotá Sur,Tecnología,Tienda,2530300
+2024-12-20 12:41:04,Bucaramanga,Aseo y hogar,Tienda,73400
+2024-12-20 12:41:25,Bogotá Norte,Tecnología,Tienda,3737800
+2024-12-20 12:42:46,Bogotá Sur,Alimentos,Tienda,51200
+2024-12-20 12:43:20,Cali Sur,Electrodomésticos,Online,488500
+2024-12-20 12:43:35,Bucaramanga,Alimentos,Tienda,23700
+2024-12-20 12:44:08,Bogotá Sur,Tecnología,Tienda,3689700
+2024-12-20 12:48:01,Bogotá Norte,Electrodomésticos,Tienda,841100
+2024-12-20 12:48:27,Bucaramanga,Juguetes,Tienda,178900
+2024-12-20 12:48:34,Medellín Poblado,Ropa,Online,113100
+2024-12-20 12:48:57,Medellín Poblado,Electrodomésticos,Tienda,890300
+2024-12-20 12:52:46,Bucaramanga,Aseo y hogar,Tienda,20300
+2024-12-20 12:55:30,Bogotá Norte,Juguetes,Tienda,146200
+2024-12-20 12:55:52,Medellín Poblado,Tecnología,Tienda,4446500
+2024-12-20 12:56:16,Bogotá Sur,Aseo y hogar,Tienda,29800
+2024-12-20 12:56:32,Villavicencio,Tecnología,Tienda,1911100
+2024-12-20 12:57:07,Medellín Poblado,Alimentos,Tienda,22800
+2024-12-20 12:57:14,Bogotá Norte,Alimentos,Tienda,25900
+2024-12-20 12:58:12,Cali Sur,Electrodomésticos,Tienda,518500
+2024-12-20 12:58:36,Medellín Poblado,Electrodomésticos,Tienda,598600
+2024-12-20 13:00:45,Bucaramanga,Juguetes,Tienda,61700
+2024-12-20 13:00:49,Medellín Poblado,Alimentos,Tienda,19800
+2024-12-20 13:00:49,Medellín Centro,Alimentos,Tienda,16400
+2024-12-20 13:01:19,Bucaramanga,Electrodomésticos,Tienda,583300
+2024-12-20 13:01:24,Cali Sur,Alimentos,Tienda,38400
+2024-12-20 13:02:07,Bogotá Norte,Aseo y hogar,Tienda,29700
+2024-12-20 13:03:44,Cali Sur,Alimentos,Online,79500
+2024-12-20 13:05:01,Medellín Centro,Juguetes,Tienda,115900
+2024-12-20 13:05:08,Medellín Poblado,Alimentos,Tienda,16600
+2024-12-20 13:05:21,Bucaramanga,Juguetes,Tienda,99000
+2024-12-20 13:05:30,Bogotá Norte,Alimentos,Tienda,32500
+2024-12-20 13:05:44,Medellín Poblado,Ropa,Online,94700
+2024-12-20 13:07:04,Bogotá Norte,Tecnología,Tienda,3055700
+2024-12-20 13:07:44,Bogotá Sur,Tecnología,Tienda,2455600
+2024-12-20 13:10:11,Bucaramanga,Tecnología,Tienda,4454600
+2024-12-20 13:10:23,Cali Sur,Alimentos,Tienda,61200
+2024-12-20 13:11:16,Bogotá Sur,Alimentos,Tienda,15600
+2024-12-20 13:12:39,Medellín Poblado,Electrodomésticos,Tienda,1166600
+2024-12-20 13:13:23,Bucaramanga,Alimentos,Tienda,26600
+2024-12-20 13:14:33,Medellín Poblado,Electrodomésticos,Tienda,860100
+2024-12-20 13:15:23,Bogotá Sur,Alimentos,Tienda,115200
+2024-12-20 13:15:40,Barranquilla,Electrodomésticos,Tienda,407600
+2024-12-20 13:16:10,Barranquilla,Electrodomésticos,Tienda,424100
+2024-12-20 13:17:20,Bucaramanga,Aseo y hogar,Tienda,15500
+2024-12-20 13:17:47,Bucaramanga,Tecnología,Tienda,2994600
+2024-12-20 13:18:19,Bogotá Norte,Alimentos,Tienda,15800
+2024-12-20 13:18:29,Bucaramanga,Electrodomésticos,Online,1287300
+2024-12-20 13:19:00,Villavicencio,Electrodomésticos,Tienda,1409000
+2024-12-20 13:20:54,Bucaramanga,Electrodomésticos,Tienda,572600
+2024-12-20 13:22:20,Bogotá Sur,Tecnología,Tienda,1984700
+2024-12-20 13:22:54,Medellín Poblado,Electrodomésticos,Tienda,381300
+2024-12-20 13:23:28,Medellín Centro,Tecnología,Tienda,2648400
+2024-12-20 13:23:44,Medellín Centro,Juguetes,Online,114700
+2024-12-20 13:25:14,Medellín Centro,Electrodomésticos,Tienda,1113300
+2024-12-20 13:25:54,Bogotá Norte,Aseo y hogar,Tienda,51200
+2024-12-20 13:26:28,Bucaramanga,Electrodomésticos,Tienda,1296400
+2024-12-20 13:26:57,Bogotá Norte,Electrodomésticos,Online,929500
+2024-12-20 13:27:48,Cali Sur,Alimentos,Tienda,39200
+2024-12-20 13:28:00,Cali Sur,Electrodomésticos,Tienda,1206400
+2024-12-20 13:28:29,Cali Sur,Alimentos,Tienda,67500
+2024-12-20 13:32:15,Barranquilla,Electrodomésticos,Tienda,490900
+2024-12-20 13:32:23,Medellín Centro,Tecnología,Online,2751300
+2024-12-20 13:32:44,Bogotá Norte,Alimentos,Tienda,18400
+2024-12-20 13:33:08,Barranquilla,Alimentos,Tienda,26600
+2024-12-20 13:35:07,Medellín Poblado,Aseo y hogar,Tienda,41300
+2024-12-20 13:36:14,Medellín Poblado,Alimentos,Tienda,13400
+2024-12-20 13:37:58,Bogotá Sur,Tecnología,Tienda,1642500
+2024-12-20 13:40:43,Cali Sur,Electrodomésticos,Tienda,506000
+2024-12-20 13:40:49,Barranquilla,Ropa,Tienda,326700
+2024-12-20 13:41:34,Barranquilla,Alimentos,Tienda,43400
+2024-12-20 13:42:16,Medellín Poblado,Aseo y hogar,Online,48000
+2024-12-20 13:42:48,Bogotá Norte,Alimentos,Tienda,14800
+2024-12-20 13:43:11,Villavicencio,Tecnología,Tienda,3685000
+2024-12-20 13:44:22,Medellín Poblado,Alimentos,Tienda,16000
+2024-12-20 13:46:08,Cali Sur,Electrodomésticos,Tienda,1814500
+2024-12-20 13:48:06,Bogotá Norte,Alimentos,Tienda,31200
+2024-12-20 13:48:12,Barranquilla,Electrodomésticos,Tienda,817000
+2024-12-20 13:48:29,Medellín Poblado,Alimentos,Tienda,80300
+2024-12-20 13:50:58,Cali Sur,Aseo y hogar,Online,16600
+2024-12-20 13:51:11,Medellín Centro,Alimentos,Tienda,21900
+2024-12-20 13:54:52,Bogotá Sur,Alimentos,Tienda,22800
+2024-12-20 13:55:04,Bogotá Norte,Electrodomésticos,Tienda,1681300
+2024-12-20 13:55:30,Villavicencio,Aseo y hogar,Tienda,9800
+2024-12-20 13:55:32,Cali Sur,Electrodomésticos,Online,1345800
+2024-12-20 13:57:14,Barranquilla,Electrodomésticos,Tienda,1241100
+2024-12-20 13:57:24,Bogotá Norte,Alimentos,Online,11500
+2024-12-20 13:57:35,Bogotá Sur,Alimentos,Tienda,73300
+2024-12-20 14:00:03,Medellín Poblado,Electrodomésticos,Online,517200
+2024-12-20 14:00:46,Medellín Centro,Juguetes,Tienda,98000
+2024-12-20 14:01:00,Bogotá Norte,Electrodomésticos,Online,661900
+2024-12-20 14:01:02,Bucaramanga,Aseo y hogar,Tienda,69300
+2024-12-20 14:01:24,Villavicencio,Aseo y hogar,Tienda,18500
+2024-12-20 14:03:34,Bucaramanga,Juguetes,Online,220700
+2024-12-20 14:04:50,Bogotá Sur,Alimentos,Tienda,61700
+2024-12-20 14:05:41,Medellín Poblado,Tecnología,Tienda,5406500
+2024-12-20 14:06:54,Villavicencio,Alimentos,Tienda,52200
+2024-12-20 14:08:20,Cali Sur,Ropa,Tienda,115000
+2024-12-20 14:08:38,Barranquilla,Ropa,Tienda,72500
+2024-12-20 14:09:34,Bucaramanga,Electrodomésticos,Tienda,633400
+2024-12-20 14:10:29,Bogotá Norte,Alimentos,Tienda,18900
+2024-12-20 14:11:42,Bucaramanga,Ropa,Tienda,324700
+2024-12-20 14:12:09,Bogotá Sur,Alimentos,Tienda,33200
+2024-12-20 14:12:18,Villavicencio,Tecnología,Tienda,5983800
+2024-12-20 14:12:20,Cali Sur,Tecnología,Tienda,2700000
+2024-12-20 14:12:25,Barranquilla,Aseo y hogar,Tienda,18000
+2024-12-20 14:16:35,Villavicencio,Alimentos,Online,29500
+2024-12-20 14:16:45,Medellín Poblado,Alimentos,Tienda,42300
+2024-12-20 14:18:50,Bogotá Norte,Electrodomésticos,Tienda,373600
+2024-12-20 14:19:08,Bogotá Norte,Ropa,Online,162700
+2024-12-20 14:21:55,Medellín Centro,Alimentos,Tienda,20200
+2024-12-20 14:22:02,Cali Sur,Tecnología,Online,1833200
+2024-12-20 14:22:19,Bogotá Sur,Electrodomésticos,Tienda,1494100
+2024-12-20 14:23:53,Villavicencio,Tecnología,Tienda,1819200
+2024-12-20 14:24:00,Cali Sur,Alimentos,Tienda,20500
+2024-12-20 14:25:04,Barranquilla,Alimentos,Tienda,21000
+2024-12-20 14:26:32,Barranquilla,Juguetes,Tienda,56600
+2024-12-20 14:27:56,Cali Sur,Electrodomésticos,Online,871100
+2024-12-20 14:28:01,Barranquilla,Alimentos,Tienda,45800
+2024-12-20 14:28:25,Bogotá Norte,Ropa,Online,84400
+2024-12-20 14:28:42,Bogotá Sur,Alimentos,Tienda,31300
+2024-12-20 14:29:56,Villavicencio,Ropa,Tienda,149800
+2024-12-20 14:30:20,Medellín Centro,Tecnología,Tienda,3338400
+2024-12-20 14:30:49,Medellín Poblado,Alimentos,Tienda,20100
+2024-12-20 14:36:32,Cali Sur,Alimentos,Tienda,70900
+2024-12-20 14:36:35,Medellín Centro,Alimentos,Online,28000
+2024-12-20 14:38:35,Bucaramanga,Alimentos,Tienda,28700
+2024-12-20 14:40:15,Villavicencio,Juguetes,Online,114400
+2024-12-20 14:41:33,Medellín Poblado,Alimentos,Tienda,21700
+2024-12-20 14:43:13,Bogotá Norte,Electrodomésticos,Tienda,315500
+2024-12-20 14:46:11,Medellín Centro,Ropa,Tienda,105500
+2024-12-20 14:46:31,Medellín Poblado,Ropa,Tienda,144100
+2024-12-20 14:47:51,Barranquilla,Tecnología,Tienda,2411100
+2024-12-20 14:50:37,Bucaramanga,Aseo y hogar,Tienda,20900
+2024-12-20 14:51:12,Villavicencio,Aseo y hogar,Tienda,26900
+2024-12-20 14:52:50,Bogotá Norte,Alimentos,Tienda,37800
+2024-12-20 14:54:51,Cali Sur,Aseo y hogar,Tienda,16500
+2024-12-20 14:56:32,Barranquilla,Electrodomésticos,Tienda,711300
+2024-12-20 14:56:34,Medellín Poblado,Alimentos,Tienda,41900
+2024-12-20 14:57:47,Bucaramanga,Electrodomésticos,Tienda,876800
+2024-12-20 14:58:49,Bogotá Sur,Ropa,Tienda,275500
+2024-12-20 15:00:15,Medellín Centro,Alimentos,Tienda,19500
+2024-12-20 15:00:29,Bogotá Sur,Alimentos,Tienda,37100
+2024-12-20 15:00:54,Medellín Centro,Alimentos,Tienda,21400
+2024-12-20 15:02:31,Barranquilla,Electrodomésticos,Tienda,614700
+2024-12-20 15:05:06,Medellín Centro,Alimentos,Tienda,22700
+2024-12-20 15:05:55,Bogotá Sur,Aseo y hogar,Online,35300
+2024-12-20 15:06:15,Medellín Poblado,Alimentos,Tienda,55100
+2024-12-20 15:07:22,Bogotá Norte,Ropa,Tienda,250500
+2024-12-20 15:09:30,Bogotá Norte,Alimentos,Tienda,27300
+2024-12-20 15:09:30,Barranquilla,Alimentos,Tienda,57800
+2024-12-20 15:10:29,Cali Sur,Electrodomésticos,Tienda,179200
+2024-12-20 15:12:02,Villavicencio,Tecnología,Tienda,1923600
+2024-12-20 15:13:05,Bogotá Sur,Tecnología,Online,2454400
+2024-12-20 15:13:29,Cali Sur,Tecnología,Tienda,1751000
+2024-12-20 15:13:44,Cali Sur,Aseo y hogar,Tienda,9400
+2024-12-20 15:15:08,Barranquilla,Ropa,Tienda,32700
+2024-12-20 15:16:05,Bogotá Norte,Ropa,Online,112100
+2024-12-20 15:17:41,Barranquilla,Alimentos,Online,49300
+2024-12-20 15:18:13,Bogotá Sur,Ropa,Tienda,139100
+2024-12-20 15:18:47,Bogotá Sur,Ropa,Tienda,162100
+2024-12-20 15:20:52,Medellín Poblado,Aseo y hogar,Tienda,13900
+2024-12-20 15:23:25,Barranquilla,Aseo y hogar,Tienda,46100
+2024-12-20 15:24:09,Bucaramanga,Ropa,Tienda,518900
+2024-12-20 15:24:34,Medellín Centro,Alimentos,Tienda,49700
+2024-12-20 15:25:03,Bucaramanga,Tecnología,Tienda,2020600
+2024-12-20 15:27:48,Medellín Poblado,Alimentos,Tienda,33200
+2024-12-20 15:28:03,Medellín Poblado,Electrodomésticos,Tienda,621900
+2024-12-20 15:28:08,Medellín Centro,Tecnología,Tienda,5759400
+2024-12-20 15:28:28,Cali Sur,Electrodomésticos,Tienda,1335400
+2024-12-20 15:29:38,Cali Sur,Ropa,Tienda,127800
+2024-12-20 15:30:00,Medellín Poblado,Aseo y hogar,Online,31800
+2024-12-20 15:31:14,Bogotá Norte,Alimentos,Tienda,32200
+2024-12-20 15:32:04,Barranquilla,Alimentos,Tienda,8400
+2024-12-20 15:35:01,Medellín Poblado,Alimentos,Tienda,37600
+2024-12-20 15:35:45,Medellín Centro,Alimentos,Tienda,56700
+2024-12-20 15:38:32,Villavicencio,Tecnología,Tienda,2274700
+2024-12-20 15:39:00,Medellín Poblado,Alimentos,Tienda,37600
+2024-12-20 15:39:26,Bogotá Sur,Tecnología,Tienda,1875900
+2024-12-20 15:41:53,Medellín Poblado,Ropa,Tienda,162200
+2024-12-20 15:43:22,Medellín Centro,Tecnología,Tienda,2536200
+2024-12-20 15:44:15,Barranquilla,Tecnología,Tienda,3035400
+2024-12-20 15:45:30,Cali Sur,Juguetes,Tienda,125500
+2024-12-20 15:45:36,Bogotá Norte,Alimentos,Tienda,29400
+2024-12-20 15:47:03,Barranquilla,Juguetes,Tienda,125900
+2024-12-20 15:47:19,Bogotá Norte,Alimentos,Tienda,55600
+2024-12-20 15:47:35,Medellín Centro,Aseo y hogar,Tienda,32300
+2024-12-20 15:47:46,Medellín Poblado,Alimentos,Tienda,22000
+2024-12-20 15:47:57,Medellín Poblado,Tecnología,Tienda,10280200
+2024-12-20 15:49:24,Barranquilla,Alimentos,Online,35700
+2024-12-20 15:51:53,Barranquilla,Ropa,Tienda,268000
+2024-12-20 15:53:53,Bogotá Sur,Aseo y hogar,Tienda,28900
+2024-12-20 15:55:44,Cali Sur,Electrodomésticos,Tienda,1011200
+2024-12-20 15:58:28,Bogotá Norte,Tecnología,Tienda,2210700
+2024-12-20 16:00:03,Bogotá Norte,Alimentos,Online,38300
+2024-12-20 16:00:35,Barranquilla,Alimentos,Online,34800
+2024-12-20 16:00:43,Villavicencio,Alimentos,Tienda,13600
+2024-12-20 16:01:19,Cali Sur,Tecnología,Tienda,1459300
+2024-12-20 16:01:58,Cali Sur,Electrodomésticos,Tienda,2577800
+2024-12-20 16:02:02,Medellín Centro,Juguetes,Tienda,72700
+2024-12-20 16:02:14,Medellín Poblado,Alimentos,Tienda,39200
+2024-12-20 16:04:05,Bogotá Sur,Alimentos,Tienda,130900
+2024-12-20 16:04:27,Cali Sur,Alimentos,Tienda,24600
+2024-12-20 16:05:47,Medellín Poblado,Alimentos,Tienda,21900
+2024-12-20 16:06:57,Medellín Poblado,Tecnología,Tienda,1997200
+2024-12-20 16:07:07,Bogotá Sur,Tecnología,Tienda,2872200
+2024-12-20 16:07:08,Bogotá Norte,Aseo y hogar,Online,27300
+2024-12-20 16:07:48,Cali Sur,Electrodomésticos,Tienda,507400
+2024-12-20 16:07:53,Bogotá Sur,Ropa,Tienda,202900
+2024-12-20 16:08:11,Bogotá Sur,Ropa,Tienda,84300
+2024-12-20 16:08:15,Barranquilla,Juguetes,Tienda,84500
+2024-12-20 16:08:27,Villavicencio,Electrodomésticos,Tienda,440900
+2024-12-20 16:09:10,Medellín Poblado,Alimentos,Tienda,32700
+2024-12-20 16:09:33,Bogotá Sur,Alimentos,Tienda,58900
+2024-12-20 16:09:58,Bogotá Sur,Alimentos,Tienda,9800
+2024-12-20 16:11:46,Cali Sur,Juguetes,Online,112500
+2024-12-20 16:11:58,Cali Sur,Alimentos,Tienda,83300
+2024-12-20 16:12:27,Villavicencio,Electrodomésticos,Online,384300
+2024-12-20 16:12:58,Barranquilla,Alimentos,Tienda,74700
+2024-12-20 16:15:13,Medellín Poblado,Ropa,Tienda,221400
+2024-12-20 16:16:26,Bogotá Norte,Aseo y hogar,Tienda,17900
+2024-12-20 16:16:42,Medellín Poblado,Ropa,Tienda,256300
+2024-12-20 16:17:19,Bogotá Sur,Electrodomésticos,Tienda,1378700
+2024-12-20 16:19:00,Bogotá Norte,Electrodomésticos,Tienda,517400
+2024-12-20 16:20:01,Cali Sur,Electrodomésticos,Tienda,1007000
+2024-12-20 16:20:15,Bogotá Norte,Aseo y hogar,Tienda,48200
+2024-12-20 16:21:09,Medellín Poblado,Juguetes,Tienda,56500
+2024-12-20 16:22:26,Bogotá Sur,Electrodomésticos,Online,913200
+2024-12-20 16:22:26,Villavicencio,Alimentos,Online,32400
+2024-12-20 16:22:37,Bogotá Sur,Tecnología,Tienda,1202600
+2024-12-20 16:23:12,Medellín Centro,Aseo y hogar,Online,15700
+2024-12-20 16:23:16,Medellín Centro,Tecnología,Tienda,2092500
+2024-12-20 16:23:29,Bucaramanga,Tecnología,Tienda,2255700
+2024-12-20 16:24:06,Bogotá Sur,Aseo y hogar,Tienda,27300
+2024-12-20 16:24:08,Villavicencio,Electrodomésticos,Tienda,449500
+2024-12-20 16:27:08,Bogotá Norte,Alimentos,Tienda,23800
+2024-12-20 16:27:14,Bogotá Sur,Tecnología,Tienda,3496200
+2024-12-20 16:28:08,Bogotá Norte,Alimentos,Tienda,84200
+2024-12-20 16:28:08,Medellín Centro,Ropa,Online,131800
+2024-12-20 16:28:42,Medellín Poblado,Alimentos,Tienda,22400
+2024-12-20 16:29:51,Bucaramanga,Aseo y hogar,Online,21100
+2024-12-20 16:29:56,Medellín Centro,Alimentos,Tienda,67400
+2024-12-20 16:31:41,Bucaramanga,Alimentos,Tienda,9900
+2024-12-20 16:31:44,Medellín Centro,Alimentos,Tienda,56500
+2024-12-20 16:32:19,Bogotá Norte,Aseo y hogar,Online,23000
+2024-12-20 16:33:27,Bogotá Sur,Electrodomésticos,Tienda,648900
+2024-12-20 16:33:50,Medellín Centro,Electrodomésticos,Tienda,530600
+2024-12-20 16:34:27,Barranquilla,Tecnología,Tienda,2299500
+2024-12-20 16:34:38,Bogotá Norte,Tecnología,Tienda,1489400
+2024-12-20 16:35:38,Bogotá Norte,Alimentos,Online,18700
+2024-12-20 16:36:03,Villavicencio,Electrodomésticos,Tienda,359000
+2024-12-20 16:37:00,Bogotá Norte,Juguetes,Tienda,62100
+2024-12-20 16:38:16,Barranquilla,Alimentos,Tienda,44000
+2024-12-20 16:38:52,Medellín Poblado,Alimentos,Tienda,15700
+2024-12-20 16:40:15,Bogotá Sur,Juguetes,Online,127900
+2024-12-20 16:40:29,Medellín Poblado,Tecnología,Tienda,3201800
+2024-12-20 16:40:31,Bogotá Norte,Alimentos,Tienda,63500
+2024-12-20 16:40:31,Bucaramanga,Alimentos,Tienda,39500
+2024-12-20 16:40:57,Medellín Poblado,Electrodomésticos,Online,1018700
+2024-12-20 16:40:59,Bogotá Norte,Ropa,Tienda,212700
+2024-12-20 16:41:00,Bogotá Sur,Aseo y hogar,Tienda,57200
+2024-12-20 16:41:05,Bucaramanga,Juguetes,Online,66000
+2024-12-20 16:41:24,Bucaramanga,Alimentos,Online,26600
+2024-12-20 16:43:20,Medellín Centro,Alimentos,Tienda,31300
+2024-12-20 16:44:44,Bucaramanga,Alimentos,Tienda,60700
+2024-12-20 16:46:32,Medellín Poblado,Alimentos,Tienda,71000
+2024-12-20 16:48:28,Cali Sur,Tecnología,Tienda,8228400
+2024-12-20 16:49:22,Bogotá Sur,Aseo y hogar,Tienda,18300
+2024-12-20 16:51:22,Bogotá Norte,Electrodomésticos,Tienda,332700
+2024-12-20 16:52:48,Medellín Poblado,Ropa,Tienda,119200
+2024-12-20 16:52:59,Bucaramanga,Aseo y hogar,Tienda,48400
+2024-12-20 16:53:20,Bucaramanga,Ropa,Online,128600
+2024-12-20 16:53:28,Bogotá Sur,Alimentos,Tienda,67000
+2024-12-20 16:53:52,Villavicencio,Electrodomésticos,Online,589400
+2024-12-20 16:55:14,Bucaramanga,Alimentos,Online,137400
+2024-12-20 16:56:14,Bogotá Sur,Alimentos,Tienda,20000
+2024-12-20 16:57:07,Villavicencio,Alimentos,Tienda,38600
+2024-12-20 16:57:10,Cali Sur,Ropa,Tienda,60800
+2024-12-20 16:57:31,Bogotá Norte,Alimentos,Tienda,21600
+2024-12-20 16:58:01,Medellín Centro,Alimentos,Tienda,23300
+2024-12-20 16:59:07,Barranquilla,Alimentos,Tienda,31000
+2024-12-20 17:00:23,Medellín Poblado,Alimentos,Tienda,13800
+2024-12-20 17:01:03,Medellín Poblado,Ropa,Tienda,249900
+2024-12-20 17:01:09,Bogotá Sur,Alimentos,Tienda,27600
+2024-12-20 17:01:34,Medellín Poblado,Tecnología,Tienda,1447800
+2024-12-20 17:01:51,Villavicencio,Alimentos,Tienda,16100
+2024-12-20 17:02:03,Medellín Poblado,Alimentos,Tienda,18500
+2024-12-20 17:02:29,Barranquilla,Alimentos,Online,15800
+2024-12-20 17:03:35,Villavicencio,Tecnología,Tienda,5414400
+2024-12-20 17:03:43,Bogotá Norte,Ropa,Tienda,66000
+2024-12-20 17:07:28,Medellín Centro,Tecnología,Tienda,4300600
+2024-12-20 17:07:43,Cali Sur,Tecnología,Tienda,1017900
+2024-12-20 17:07:55,Bogotá Norte,Tecnología,Tienda,2339900
+2024-12-20 17:08:53,Medellín Centro,Electrodomésticos,Tienda,438000
+2024-12-20 17:10:14,Bogotá Sur,Tecnología,Tienda,2115900
+2024-12-20 17:11:14,Medellín Centro,Ropa,Tienda,163300
+2024-12-20 17:11:44,Barranquilla,Alimentos,Tienda,11600
+2024-12-20 17:13:06,Barranquilla,Electrodomésticos,Tienda,621500
+2024-12-20 17:14:14,Bogotá Sur,Alimentos,Tienda,103900
+2024-12-20 17:14:52,Barranquilla,Aseo y hogar,Tienda,25600
+2024-12-20 17:17:53,Barranquilla,Alimentos,Online,26500
+2024-12-20 17:17:57,Bucaramanga,Tecnología,Tienda,1975600
+2024-12-20 17:17:59,Bogotá Norte,Aseo y hogar,Tienda,28600
+2024-12-20 17:18:24,Medellín Poblado,Ropa,Tienda,51900
+2024-12-20 17:18:56,Bogotá Sur,Electrodomésticos,Tienda,755200
+2024-12-20 17:19:12,Bogotá Norte,Aseo y hogar,Tienda,10600
+2024-12-20 17:19:23,Medellín Poblado,Aseo y hogar,Tienda,11500
+2024-12-20 17:19:29,Bogotá Norte,Electrodomésticos,Online,693900
+2024-12-20 17:20:04,Bogotá Norte,Electrodomésticos,Online,792600
+2024-12-20 17:20:14,Barranquilla,Alimentos,Tienda,39600
+2024-12-20 17:20:20,Villavicencio,Electrodomésticos,Tienda,1431500
+2024-12-20 17:20:31,Bogotá Sur,Alimentos,Tienda,18500
+2024-12-20 17:21:10,Barranquilla,Alimentos,Tienda,42200
+2024-12-20 17:21:34,Villavicencio,Alimentos,Tienda,50700
+2024-12-20 17:21:49,Bucaramanga,Ropa,Tienda,174000
+2024-12-20 17:21:53,Bogotá Norte,Alimentos,Tienda,19600
+2024-12-20 17:22:07,Bogotá Sur,Ropa,Tienda,200100
+2024-12-20 17:23:04,Villavicencio,Ropa,Tienda,156600
+2024-12-20 17:23:32,Cali Sur,Juguetes,Online,236600
+2024-12-20 17:23:48,Barranquilla,Aseo y hogar,Tienda,52600
+2024-12-20 17:24:11,Bogotá Norte,Aseo y hogar,Tienda,20600
+2024-12-20 17:24:17,Bogotá Norte,Aseo y hogar,Tienda,13300
+2024-12-20 17:25:42,Barranquilla,Electrodomésticos,Tienda,408200
+2024-12-20 17:26:40,Cali Sur,Alimentos,Tienda,13400
+2024-12-20 17:27:14,Medellín Poblado,Ropa,Tienda,133700
+2024-12-20 17:27:40,Medellín Poblado,Electrodomésticos,Online,323200
+2024-12-20 17:27:45,Bogotá Norte,Alimentos,Tienda,49400
+2024-12-20 17:28:23,Villavicencio,Alimentos,Tienda,35500
+2024-12-20 17:28:29,Bucaramanga,Alimentos,Online,40100
+2024-12-20 17:28:30,Cali Sur,Aseo y hogar,Tienda,42700
+2024-12-20 17:29:32,Cali Sur,Electrodomésticos,Tienda,568000
+2024-12-20 17:30:02,Bogotá Sur,Electrodomésticos,Online,711900
+2024-12-20 17:30:06,Cali Sur,Ropa,Tienda,264600
+2024-12-20 17:30:09,Cali Sur,Juguetes,Online,81200
+2024-12-20 17:30:47,Bogotá Sur,Ropa,Tienda,200800
+2024-12-20 17:31:09,Medellín Centro,Tecnología,Tienda,3082900
+2024-12-20 17:31:19,Bogotá Norte,Electrodomésticos,Tienda,974800
+2024-12-20 17:31:42,Medellín Poblado,Electrodomésticos,Tienda,739300
+2024-12-20 17:32:08,Bogotá Sur,Electrodomésticos,Tienda,504700
+2024-12-20 17:32:54,Bogotá Norte,Alimentos,Tienda,54900
+2024-12-20 17:32:57,Medellín Poblado,Aseo y hogar,Tienda,42700
+2024-12-20 17:33:08,Bogotá Norte,Electrodomésticos,Tienda,307900
+2024-12-20 17:33:10,Medellín Poblado,Electrodomésticos,Tienda,1030900
+2024-12-20 17:35:24,Barranquilla,Alimentos,Tienda,28100
+2024-12-20 17:35:27,Barranquilla,Tecnología,Tienda,3896400
+2024-12-20 17:35:39,Medellín Centro,Aseo y hogar,Tienda,32600
+2024-12-20 17:37:04,Bucaramanga,Tecnología,Tienda,3549900
+2024-12-20 17:39:31,Villavicencio,Aseo y hogar,Online,33500
+2024-12-20 17:39:33,Medellín Poblado,Tecnología,Tienda,1477500
+2024-12-20 17:40:01,Bogotá Norte,Alimentos,Tienda,18100
+2024-12-20 17:40:57,Bogotá Sur,Aseo y hogar,Tienda,22200
+2024-12-20 17:42:50,Cali Sur,Tecnología,Tienda,3891200
+2024-12-20 17:43:12,Bogotá Norte,Alimentos,Tienda,41700
+2024-12-20 17:43:19,Bucaramanga,Alimentos,Tienda,37800
+2024-12-20 17:43:55,Medellín Centro,Alimentos,Tienda,18500
+2024-12-20 17:44:52,Villavicencio,Electrodomésticos,Online,1762500
+2024-12-20 17:44:53,Bogotá Sur,Electrodomésticos,Tienda,803100
+2024-12-20 17:46:52,Bogotá Sur,Alimentos,Online,11500
+2024-12-20 17:47:32,Medellín Poblado,Tecnología,Online,2916000
+2024-12-20 17:48:28,Barranquilla,Juguetes,Tienda,85300
+2024-12-20 17:50:32,Medellín Poblado,Alimentos,Tienda,16300
+2024-12-20 17:51:01,Villavicencio,Alimentos,Online,19800
+2024-12-20 17:51:24,Bogotá Sur,Aseo y hogar,Tienda,27500
+2024-12-20 17:51:34,Bogotá Norte,Aseo y hogar,Tienda,38200
+2024-12-20 17:51:35,Medellín Centro,Alimentos,Online,47300
+2024-12-20 17:52:23,Bucaramanga,Tecnología,Tienda,4469500
+2024-12-20 17:53:07,Bogotá Norte,Aseo y hogar,Tienda,36200
+2024-12-20 17:53:23,Cali Sur,Ropa,Tienda,107900
+2024-12-20 17:53:40,Bucaramanga,Electrodomésticos,Tienda,435300
+2024-12-20 17:53:42,Medellín Centro,Alimentos,Tienda,16600
+2024-12-20 17:54:42,Bogotá Norte,Aseo y hogar,Tienda,13000
+2024-12-20 17:54:45,Medellín Centro,Aseo y hogar,Tienda,23600
+2024-12-20 17:55:29,Bogotá Sur,Ropa,Tienda,89700
+2024-12-20 17:55:33,Bogotá Norte,Alimentos,Tienda,62600
+2024-12-20 17:56:13,Villavicencio,Aseo y hogar,Tienda,42900
+2024-12-20 17:56:39,Medellín Poblado,Aseo y hogar,Tienda,36700
+2024-12-20 17:56:53,Bogotá Sur,Aseo y hogar,Tienda,25900
+2024-12-20 17:57:52,Bogotá Sur,Alimentos,Tienda,33400
+2024-12-20 17:58:22,Bogotá Sur,Alimentos,Tienda,16400
+2024-12-20 17:58:22,Cali Sur,Ropa,Tienda,73900
+2024-12-20 17:59:35,Bogotá Norte,Ropa,Online,104700
+2024-12-20 18:00:01,Barranquilla,Tecnología,Tienda,1439900
+2024-12-20 18:01:37,Barranquilla,Tecnología,Tienda,5003100
+2024-12-20 18:01:47,Medellín Centro,Juguetes,Tienda,140500
+2024-12-20 18:02:25,Cali Sur,Electrodomésticos,Online,351300
+2024-12-20 18:02:40,Medellín Poblado,Alimentos,Online,56500
+2024-12-20 18:02:48,Bogotá Norte,Tecnología,Tienda,2851000
+2024-12-20 18:03:30,Bogotá Sur,Alimentos,Tienda,68200
+2024-12-20 18:03:44,Bogotá Sur,Alimentos,Tienda,81700
+2024-12-20 18:03:48,Cali Sur,Electrodomésticos,Online,841400
+2024-12-20 18:03:53,Villavicencio,Tecnología,Tienda,8198100
+2024-12-20 18:03:55,Cali Sur,Tecnología,Tienda,1987600
+2024-12-20 18:06:01,Medellín Centro,Ropa,Tienda,279300
+2024-12-20 18:06:25,Medellín Centro,Tecnología,Tienda,1251800
+2024-12-20 18:07:45,Bogotá Sur,Tecnología,Tienda,3396700
+2024-12-20 18:07:57,Barranquilla,Alimentos,Tienda,48900
+2024-12-20 18:08:25,Villavicencio,Alimentos,Tienda,33800
+2024-12-20 18:08:46,Bogotá Norte,Electrodomésticos,Tienda,1115700
+2024-12-20 18:09:46,Medellín Poblado,Electrodomésticos,Tienda,282900
+2024-12-20 18:09:50,Medellín Centro,Tecnología,Tienda,2667900
+2024-12-20 18:10:18,Cali Sur,Electrodomésticos,Online,307500
+2024-12-20 18:10:25,Bogotá Norte,Electrodomésticos,Tienda,1241900
+2024-12-20 18:11:08,Bucaramanga,Tecnología,Tienda,1012900
+2024-12-20 18:11:08,Medellín Poblado,Ropa,Tienda,92000
+2024-12-20 18:12:04,Barranquilla,Alimentos,Tienda,40500
+2024-12-20 18:12:33,Barranquilla,Ropa,Tienda,169200
+2024-12-20 18:13:50,Medellín Centro,Tecnología,Tienda,3535400
+2024-12-20 18:14:04,Bucaramanga,Ropa,Tienda,142100
+2024-12-20 18:14:39,Barranquilla,Alimentos,Tienda,54200
+2024-12-20 18:14:51,Bogotá Norte,Alimentos,Tienda,20600
+2024-12-20 18:14:57,Villavicencio,Electrodomésticos,Tienda,429900
+2024-12-20 18:16:12,Bogotá Sur,Electrodomésticos,Tienda,2057600
+2024-12-20 18:16:24,Barranquilla,Alimentos,Tienda,39500
+2024-12-20 18:17:01,Cali Sur,Alimentos,Tienda,20700
+2024-12-20 18:17:28,Bogotá Norte,Tecnología,Tienda,5461300
+2024-12-20 18:17:31,Bogotá Norte,Ropa,Tienda,113900
+2024-12-20 18:17:56,Cali Sur,Alimentos,Tienda,69700
+2024-12-20 18:19:33,Bogotá Norte,Electrodomésticos,Tienda,1462000
+2024-12-20 18:19:50,Bogotá Norte,Alimentos,Tienda,25300
+2024-12-20 18:20:11,Barranquilla,Alimentos,Tienda,31800
+2024-12-20 18:20:34,Bogotá Norte,Aseo y hogar,Online,21600
+2024-12-20 18:21:00,Bogotá Norte,Electrodomésticos,Tienda,825600
+2024-12-20 18:22:04,Medellín Centro,Alimentos,Tienda,38200
+2024-12-20 18:24:05,Cali Sur,Alimentos,Tienda,29100
+2024-12-20 18:24:05,Barranquilla,Aseo y hogar,Tienda,27400
+2024-12-20 18:25:32,Cali Sur,Tecnología,Tienda,3955400
+2024-12-20 18:28:01,Cali Sur,Alimentos,Tienda,40600
+2024-12-20 18:28:31,Villavicencio,Alimentos,Tienda,51800
+2024-12-20 18:29:37,Bogotá Norte,Alimentos,Tienda,38000
+2024-12-20 18:29:37,Bogotá Norte,Ropa,Tienda,87500
+2024-12-20 18:30:14,Cali Sur,Aseo y hogar,Online,23100
+2024-12-20 18:31:32,Barranquilla,Alimentos,Tienda,36700
+2024-12-20 18:32:07,Medellín Centro,Electrodomésticos,Tienda,786300
+2024-12-20 18:32:26,Medellín Centro,Tecnología,Tienda,2297900
+2024-12-20 18:32:27,Medellín Centro,Alimentos,Tienda,24900
+2024-12-20 18:34:29,Villavicencio,Electrodomésticos,Tienda,359500
+2024-12-20 18:34:32,Bogotá Norte,Electrodomésticos,Tienda,623400
+2024-12-20 18:35:38,Bogotá Norte,Alimentos,Tienda,22400
+2024-12-20 18:35:46,Bogotá Sur,Aseo y hogar,Tienda,22600
+2024-12-20 18:35:58,Bogotá Norte,Tecnología,Tienda,1986100
+2024-12-20 18:36:04,Medellín Poblado,Aseo y hogar,Online,14600
+2024-12-20 18:36:10,Bogotá Sur,Electrodomésticos,Tienda,317600
+2024-12-20 18:36:23,Bucaramanga,Alimentos,Online,10700
+2024-12-20 18:36:32,Cali Sur,Tecnología,Tienda,5444900
+2024-12-20 18:38:04,Cali Sur,Alimentos,Tienda,75200
+2024-12-20 18:38:12,Barranquilla,Alimentos,Tienda,32700
+2024-12-20 18:39:19,Medellín Poblado,Aseo y hogar,Tienda,21100
+2024-12-20 18:39:23,Bogotá Norte,Aseo y hogar,Online,18200
+2024-12-20 18:40:41,Bogotá Norte,Electrodomésticos,Tienda,256500
+2024-12-20 18:41:02,Bogotá Norte,Tecnología,Tienda,2330500
+2024-12-20 18:41:42,Medellín Poblado,Electrodomésticos,Tienda,484100
+2024-12-20 18:41:54,Medellín Centro,Aseo y hogar,Tienda,85300
+2024-12-20 18:43:34,Barranquilla,Tecnología,Tienda,5531400
+2024-12-20 18:43:54,Bucaramanga,Alimentos,Tienda,50200
+2024-12-20 18:44:16,Bogotá Norte,Alimentos,Online,35900
+2024-12-20 18:44:53,Cali Sur,Alimentos,Tienda,51200
+2024-12-20 18:45:08,Medellín Poblado,Electrodomésticos,Tienda,631800
+2024-12-20 18:45:56,Medellín Poblado,Alimentos,Tienda,27800
+2024-12-20 18:45:57,Bogotá Norte,Electrodomésticos,Tienda,755000
+2024-12-20 18:46:04,Bucaramanga,Alimentos,Tienda,14600
+2024-12-20 18:46:20,Bogotá Norte,Electrodomésticos,Tienda,453900
+2024-12-20 18:47:14,Medellín Centro,Alimentos,Tienda,23500
+2024-12-20 18:50:07,Barranquilla,Juguetes,Tienda,106800
+2024-12-20 18:50:40,Medellín Poblado,Alimentos,Tienda,45700
+2024-12-20 18:50:50,Bogotá Norte,Alimentos,Tienda,67200
+2024-12-20 18:51:18,Bogotá Sur,Ropa,Tienda,197000
+2024-12-20 18:51:23,Medellín Poblado,Ropa,Tienda,157000
+2024-12-20 18:52:20,Bogotá Norte,Tecnología,Tienda,5993300
+2024-12-20 18:52:32,Bogotá Norte,Juguetes,Tienda,48400
+2024-12-20 18:52:37,Bogotá Norte,Electrodomésticos,Tienda,588400
+2024-12-20 18:52:38,Bogotá Norte,Electrodomésticos,Online,354600
+2024-12-20 18:52:47,Bogotá Norte,Alimentos,Tienda,21200
+2024-12-20 18:52:52,Bogotá Norte,Alimentos,Tienda,34700
+2024-12-20 18:54:03,Barranquilla,Ropa,Tienda,201800
+2024-12-20 18:54:22,Medellín Centro,Tecnología,Tienda,8718700
+2024-12-20 18:54:57,Bogotá Sur,Alimentos,Tienda,63600
+2024-12-20 18:55:17,Medellín Poblado,Tecnología,Tienda,2125900
+2024-12-20 18:55:41,Cali Sur,Aseo y hogar,Tienda,39000
+2024-12-20 18:55:58,Bogotá Norte,Tecnología,Tienda,2800100
+2024-12-20 18:56:49,Bogotá Norte,Tecnología,Tienda,5009700
+2024-12-20 18:56:53,Bogotá Sur,Juguetes,Tienda,38000
+2024-12-20 18:57:15,Medellín Centro,Aseo y hogar,Tienda,30800
+2024-12-20 18:57:45,Medellín Centro,Aseo y hogar,Tienda,34600
+2024-12-20 18:57:47,Bogotá Norte,Alimentos,Tienda,20000
+2024-12-20 18:58:13,Bogotá Norte,Alimentos,Tienda,38700
+2024-12-20 18:58:48,Medellín Centro,Tecnología,Tienda,2246100
+2024-12-20 18:58:53,Medellín Poblado,Aseo y hogar,Tienda,20200
+2024-12-20 18:59:41,Bucaramanga,Electrodomésticos,Tienda,808800
+2024-12-20 19:00:43,Bucaramanga,Alimentos,Tienda,17100
+2024-12-20 19:02:09,Barranquilla,Alimentos,Tienda,46200
+2024-12-20 19:02:22,Medellín Poblado,Alimentos,Tienda,48700
+2024-12-20 19:02:38,Bogotá Norte,Tecnología,Tienda,2706100
+2024-12-20 19:04:46,Bucaramanga,Ropa,Tienda,88000
+2024-12-20 19:05:00,Bogotá Norte,Tecnología,Tienda,4496000
+2024-12-20 19:05:10,Cali Sur,Aseo y hogar,Tienda,10200
+2024-12-20 19:05:23,Bucaramanga,Alimentos,Tienda,37500
+2024-12-20 19:05:48,Cali Sur,Tecnología,Online,2189300
+2024-12-20 19:07:21,Villavicencio,Aseo y hogar,Tienda,36400
+2024-12-20 19:07:24,Medellín Centro,Ropa,Tienda,87700
+2024-12-20 19:07:54,Medellín Poblado,Aseo y hogar,Tienda,18500
+2024-12-20 19:08:38,Villavicencio,Alimentos,Tienda,23600
+2024-12-20 19:08:39,Barranquilla,Alimentos,Online,14200
+2024-12-20 19:09:57,Bucaramanga,Electrodomésticos,Tienda,1214500
+2024-12-20 19:10:35,Cali Sur,Alimentos,Tienda,104000
+2024-12-20 19:10:57,Bogotá Norte,Electrodomésticos,Online,514700
+2024-12-20 19:11:19,Villavicencio,Electrodomésticos,Tienda,683700
+2024-12-20 19:12:09,Bogotá Norte,Electrodomésticos,Tienda,1156600
+2024-12-20 19:13:14,Medellín Centro,Alimentos,Tienda,14600
+2024-12-20 19:13:25,Medellín Poblado,Tecnología,Tienda,963200
+2024-12-20 19:14:49,Medellín Poblado,Ropa,Tienda,110800
+2024-12-20 19:14:55,Cali Sur,Electrodomésticos,Tienda,683800
+2024-12-20 19:14:58,Bucaramanga,Tecnología,Online,1862400
+2024-12-20 19:15:14,Medellín Poblado,Tecnología,Tienda,1179200
+2024-12-20 19:16:07,Barranquilla,Electrodomésticos,Tienda,460200
+2024-12-20 19:16:13,Medellín Poblado,Alimentos,Tienda,73400
+2024-12-20 19:17:17,Medellín Centro,Electrodomésticos,Tienda,776600
+2024-12-20 19:17:22,Bogotá Norte,Tecnología,Tienda,2398100
+2024-12-20 19:17:26,Bogotá Norte,Tecnología,Tienda,4336200
+2024-12-20 19:18:01,Bucaramanga,Ropa,Online,107400
+2024-12-20 19:18:46,Medellín Poblado,Tecnología,Tienda,2391100
+2024-12-20 19:18:58,Bucaramanga,Alimentos,Tienda,18900
+2024-12-20 19:19:36,Medellín Centro,Tecnología,Tienda,3050800
+2024-12-20 19:19:42,Medellín Poblado,Ropa,Tienda,56100
+2024-12-20 19:20:38,Bogotá Sur,Juguetes,Tienda,58900
+2024-12-20 19:20:59,Bogotá Norte,Electrodomésticos,Tienda,859500
+2024-12-20 19:21:05,Medellín Centro,Juguetes,Tienda,171500
+2024-12-20 19:22:09,Medellín Centro,Alimentos,Tienda,38600
+2024-12-20 19:23:52,Medellín Poblado,Tecnología,Online,2000300
+2024-12-20 19:24:09,Medellín Poblado,Juguetes,Tienda,106500
+2024-12-20 19:24:37,Bucaramanga,Tecnología,Tienda,1272900
+2024-12-20 19:27:57,Bogotá Norte,Aseo y hogar,Tienda,24800
+2024-12-20 19:28:31,Bogotá Norte,Alimentos,Tienda,25700
+2024-12-20 19:29:03,Bogotá Sur,Alimentos,Tienda,27400
+2024-12-20 19:29:37,Bogotá Sur,Electrodomésticos,Tienda,1137400
+2024-12-20 19:30:28,Medellín Poblado,Alimentos,Online,41500
+2024-12-20 19:31:13,Bucaramanga,Aseo y hogar,Tienda,32100
+2024-12-20 19:33:11,Medellín Poblado,Alimentos,Tienda,20700
+2024-12-20 19:33:35,Barranquilla,Electrodomésticos,Online,571300
+2024-12-20 19:33:39,Bogotá Sur,Tecnología,Online,3036500
+2024-12-20 19:34:59,Cali Sur,Electrodomésticos,Tienda,935800
+2024-12-20 19:35:09,Bogotá Norte,Tecnología,Tienda,1793900
+2024-12-20 19:35:13,Bogotá Sur,Alimentos,Tienda,31400
+2024-12-20 19:35:42,Bucaramanga,Alimentos,Tienda,21600
+2024-12-20 19:36:03,Cali Sur,Electrodomésticos,Tienda,1317200
+2024-12-20 19:36:18,Medellín Centro,Electrodomésticos,Tienda,846600
+2024-12-20 19:36:45,Cali Sur,Alimentos,Tienda,36700
+2024-12-20 19:39:04,Cali Sur,Alimentos,Tienda,24600
+2024-12-20 19:41:06,Barranquilla,Aseo y hogar,Online,16800
+2024-12-20 19:41:13,Bucaramanga,Alimentos,Tienda,58100
+2024-12-20 19:42:03,Bogotá Norte,Ropa,Tienda,145200
+2024-12-20 19:42:39,Villavicencio,Juguetes,Tienda,152400
+2024-12-20 19:43:02,Medellín Poblado,Ropa,Tienda,100500
+2024-12-20 19:43:07,Medellín Centro,Tecnología,Tienda,4872000
+2024-12-20 19:46:01,Cali Sur,Juguetes,Tienda,232800
+2024-12-20 19:46:12,Bogotá Sur,Juguetes,Tienda,93600
+2024-12-20 19:48:08,Medellín Poblado,Tecnología,Online,864500
+2024-12-20 19:49:08,Bogotá Norte,Tecnología,Tienda,2608100
+2024-12-20 19:49:12,Medellín Poblado,Alimentos,Tienda,78200
+2024-12-20 19:49:24,Villavicencio,Aseo y hogar,Tienda,29300
+2024-12-20 19:49:58,Villavicencio,Electrodomésticos,Tienda,1251100
+2024-12-20 19:50:36,Medellín Poblado,Electrodomésticos,Tienda,603300
+2024-12-20 19:50:58,Cali Sur,Electrodomésticos,Tienda,504300
+2024-12-20 19:51:02,Bogotá Norte,Tecnología,Tienda,2661800
+2024-12-20 19:53:14,Bogotá Norte,Ropa,Tienda,80500
+2024-12-20 19:55:00,Medellín Poblado,Juguetes,Tienda,106800
+2024-12-20 19:55:02,Villavicencio,Ropa,Tienda,80000
+2024-12-20 19:56:47,Barranquilla,Alimentos,Online,42400
+2024-12-20 19:56:54,Cali Sur,Alimentos,Tienda,40800
+2024-12-20 19:57:12,Bogotá Norte,Electrodomésticos,Tienda,773700
+2024-12-20 19:57:43,Villavicencio,Aseo y hogar,Tienda,66500
+2024-12-20 19:58:37,Medellín Poblado,Aseo y hogar,Tienda,22400
+2024-12-20 20:01:12,Bogotá Norte,Juguetes,Tienda,156700
+2024-12-20 20:05:04,Cali Sur,Alimentos,Tienda,34500
+2024-12-20 20:07:11,Medellín Poblado,Aseo y hogar,Tienda,22000
+2024-12-20 20:07:53,Medellín Poblado,Tecnología,Tienda,1727400
+2024-12-20 20:08:12,Bogotá Norte,Tecnología,Tienda,1908100
+2024-12-20 20:08:52,Bogotá Norte,Alimentos,Online,59900
+2024-12-20 20:10:23,Medellín Centro,Alimentos,Tienda,65100
+2024-12-20 20:10:43,Medellín Poblado,Tecnología,Tienda,3474300
+2024-12-20 20:11:32,Bogotá Norte,Electrodomésticos,Tienda,564700
+2024-12-20 20:11:53,Medellín Poblado,Alimentos,Tienda,59400
+2024-12-20 20:13:13,Villavicencio,Alimentos,Tienda,50600
+2024-12-20 20:14:03,Bucaramanga,Aseo y hogar,Tienda,25800
+2024-12-20 20:15:28,Bogotá Norte,Electrodomésticos,Tienda,293300
+2024-12-20 20:16:57,Barranquilla,Aseo y hogar,Tienda,56300
+2024-12-20 20:17:10,Medellín Poblado,Alimentos,Online,13400
+2024-12-20 20:17:16,Bucaramanga,Tecnología,Online,1163900
+2024-12-20 20:17:19,Medellín Poblado,Alimentos,Tienda,26300
+2024-12-20 20:19:00,Bogotá Norte,Tecnología,Tienda,4133300
+2024-12-20 20:22:50,Medellín Centro,Tecnología,Online,4996800
+2024-12-20 20:24:34,Medellín Centro,Tecnología,Tienda,3574600
+2024-12-20 20:25:11,Bogotá Norte,Electrodomésticos,Tienda,642800
+2024-12-20 20:25:45,Bogotá Norte,Alimentos,Tienda,49600
+2024-12-20 20:27:46,Bogotá Sur,Electrodomésticos,Tienda,1333200
+2024-12-20 20:29:41,Medellín Poblado,Ropa,Online,120700
+2024-12-20 20:30:43,Villavicencio,Alimentos,Tienda,55900
+2024-12-20 20:31:34,Bucaramanga,Alimentos,Tienda,56700
+2024-12-20 20:32:14,Barranquilla,Alimentos,Tienda,15700
+2024-12-20 20:34:23,Bogotá Norte,Electrodomésticos,Online,444400
+2024-12-20 20:35:05,Bogotá Norte,Electrodomésticos,Tienda,1263100
+2024-12-20 20:35:53,Bogotá Norte,Tecnología,Tienda,2337300
+2024-12-20 20:36:40,Bogotá Sur,Aseo y hogar,Tienda,29300
+2024-12-20 20:39:34,Medellín Poblado,Ropa,Tienda,396400
+2024-12-20 20:40:10,Medellín Poblado,Electrodomésticos,Online,439100
+2024-12-20 20:43:08,Medellín Poblado,Electrodomésticos,Online,501600
+2024-12-20 20:44:08,Medellín Poblado,Tecnología,Tienda,2442600
+2024-12-20 20:44:44,Barranquilla,Alimentos,Tienda,33600
+2024-12-20 20:44:53,Bogotá Norte,Alimentos,Online,22400
+2024-12-20 20:45:14,Medellín Poblado,Alimentos,Online,58600
+2024-12-20 20:45:24,Barranquilla,Aseo y hogar,Online,25200
+2024-12-20 20:47:23,Bucaramanga,Alimentos,Tienda,35400
+2024-12-20 20:47:29,Cali Sur,Alimentos,Tienda,24300
+2024-12-20 20:48:21,Bogotá Sur,Ropa,Tienda,118100
+2024-12-20 20:48:24,Cali Sur,Tecnología,Tienda,3776700
+2024-12-20 20:49:45,Medellín Poblado,Tecnología,Tienda,2104500
+2024-12-20 20:51:06,Bogotá Norte,Alimentos,Tienda,24500
+2024-12-20 20:51:29,Bogotá Norte,Alimentos,Tienda,36200
+2024-12-20 20:53:19,Bucaramanga,Electrodomésticos,Online,313000
+2024-12-20 20:54:26,Cali Sur,Electrodomésticos,Online,588800
+2024-12-20 20:54:29,Cali Sur,Alimentos,Tienda,29400
+2024-12-20 20:56:06,Bogotá Sur,Juguetes,Tienda,86800
+2024-12-20 20:56:49,Cali Sur,Electrodomésticos,Online,1707500
+2024-12-20 20:56:49,Bucaramanga,Tecnología,Tienda,988300
+2024-12-20 20:57:21,Medellín Poblado,Electrodomésticos,Tienda,621500
+2024-12-20 20:59:47,Bogotá Norte,Ropa,Tienda,79100
+2024-12-20 20:59:54,Barranquilla,Alimentos,Tienda,38100
+2024-12-20 21:02:27,Bogotá Sur,Alimentos,Tienda,22900
+2024-12-20 21:03:50,Bogotá Sur,Tecnología,Tienda,10706200
+2024-12-20 21:07:42,Villavicencio,Tecnología,Tienda,3580500
+2024-12-20 21:08:32,Cali Sur,Alimentos,Online,18900
+2024-12-20 21:12:44,Barranquilla,Juguetes,Tienda,235300
+2024-12-20 21:15:24,Villavicencio,Alimentos,Tienda,16600
+2024-12-20 21:20:46,Medellín Centro,Ropa,Tienda,119400
+2024-12-20 21:23:25,Villavicencio,Alimentos,Online,19000
+2024-12-20 21:25:16,Bogotá Norte,Tecnología,Tienda,3375900
+2024-12-20 21:29:50,Medellín Poblado,Aseo y hogar,Tienda,14800
+2024-12-20 21:29:54,Bucaramanga,Alimentos,Tienda,26300
+2024-12-20 21:30:47,Medellín Centro,Tecnología,Tienda,2078600
+2024-12-20 21:32:59,Medellín Poblado,Tecnología,Tienda,2299900
+2024-12-20 21:35:07,Medellín Centro,Electrodomésticos,Tienda,649300
+2024-12-20 21:41:28,Medellín Centro,Alimentos,Tienda,26800
+2024-12-20 21:42:49,Medellín Poblado,Electrodomésticos,Tienda,678900
+2024-12-20 21:42:52,Bucaramanga,Juguetes,Tienda,72800
+2024-12-20 21:43:07,Barranquilla,Tecnología,Tienda,4276600
+2024-12-20 21:43:48,Cali Sur,Aseo y hogar,Tienda,44400
+2024-12-20 21:47:42,Cali Sur,Alimentos,Tienda,27900
+2024-12-20 21:48:47,Cali Sur,Juguetes,Online,47900
+2024-12-20 21:53:24,Bucaramanga,Alimentos,Tienda,20600
+2024-12-20 21:53:32,Villavicencio,Electrodomésticos,Tienda,1045200
+2024-12-20 21:54:32,Barranquilla,Tecnología,Tienda,3117400
+2024-12-20 21:55:43,Cali Sur,Electrodomésticos,Tienda,1833700
+2024-12-20 21:55:53,Medellín Poblado,Electrodomésticos,Tienda,1366500
+2024-12-20 21:56:13,Medellín Poblado,Alimentos,Online,32800
+2024-12-20 21:58:15,Bogotá Norte,Ropa,Tienda,60500

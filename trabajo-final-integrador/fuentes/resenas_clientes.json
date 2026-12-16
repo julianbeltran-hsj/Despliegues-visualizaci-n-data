@@ -1,0 +1,8178 @@
+[
+ {
+  "resena_id": 1,
+  "fecha": "2024-01-01",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 2,
+  "fecha": "2024-01-13",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 3,
+  "fecha": "2024-01-01",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 4,
+  "fecha": "2024-01-10",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 5,
+  "fecha": "2024-01-12",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 6,
+  "fecha": "2024-01-09",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 7,
+  "fecha": "2024-01-19",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 8,
+  "fecha": "2024-01-15",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 9,
+  "fecha": "2024-01-07",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 10,
+  "fecha": "2024-01-22",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 11,
+  "fecha": "2024-01-02",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 12,
+  "fecha": "2024-02-22",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 13,
+  "fecha": "2024-02-27",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 14,
+  "fecha": "2024-02-10",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Productos agotados y nadie sabía cuándo llegaban"
+ },
+ {
+  "resena_id": 15,
+  "fecha": "2024-02-15",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 16,
+  "fecha": "2024-02-02",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 17,
+  "fecha": "2024-02-19",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 18,
+  "fecha": "2024-02-09",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 19,
+  "fecha": "2024-02-19",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 20,
+  "fecha": "2024-02-13",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 21,
+  "fecha": "2024-02-16",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 22,
+  "fecha": "2024-02-07",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 23,
+  "fecha": "2024-02-11",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 24,
+  "fecha": "2024-03-13",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 25,
+  "fecha": "2024-03-28",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 26,
+  "fecha": "2024-03-20",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 27,
+  "fecha": "2024-03-17",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 28,
+  "fecha": "2024-03-11",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 29,
+  "fecha": "2024-03-27",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 30,
+  "fecha": "2024-03-09",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 31,
+  "fecha": "2024-03-25",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 32,
+  "fecha": "2024-03-15",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 33,
+  "fecha": "2024-03-17",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 34,
+  "fecha": "2024-04-05",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 35,
+  "fecha": "2024-04-09",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 36,
+  "fecha": "2024-04-05",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 37,
+  "fecha": "2024-04-16",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 38,
+  "fecha": "2024-04-11",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 39,
+  "fecha": "2024-04-17",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 40,
+  "fecha": "2024-04-04",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 41,
+  "fecha": "2024-04-28",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 42,
+  "fecha": "2024-04-22",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 43,
+  "fecha": "2024-04-17",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 44,
+  "fecha": "2024-04-03",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 45,
+  "fecha": "2024-04-23",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 46,
+  "fecha": "2024-04-19",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 47,
+  "fecha": "2024-05-13",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 48,
+  "fecha": "2024-05-14",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 49,
+  "fecha": "2024-05-20",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 50,
+  "fecha": "2024-05-26",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 51,
+  "fecha": "2024-05-04",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 52,
+  "fecha": "2024-05-27",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 53,
+  "fecha": "2024-05-15",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 54,
+  "fecha": "2024-05-11",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 55,
+  "fecha": "2024-05-14",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 56,
+  "fecha": "2024-05-28",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 57,
+  "fecha": "2024-06-08",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 58,
+  "fecha": "2024-06-10",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 59,
+  "fecha": "2024-06-22",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 60,
+  "fecha": "2024-06-24",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 61,
+  "fecha": "2024-06-19",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 62,
+  "fecha": "2024-06-10",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 63,
+  "fecha": "2024-06-22",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 64,
+  "fecha": "2024-06-20",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 65,
+  "fecha": "2024-06-25",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 66,
+  "fecha": "2024-06-22",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 67,
+  "fecha": "2024-06-06",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 68,
+  "fecha": "2024-07-27",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 69,
+  "fecha": "2024-07-23",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 70,
+  "fecha": "2024-07-04",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 71,
+  "fecha": "2024-07-03",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 72,
+  "fecha": "2024-07-02",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 73,
+  "fecha": "2024-07-09",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 74,
+  "fecha": "2024-07-19",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 75,
+  "fecha": "2024-07-09",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 76,
+  "fecha": "2024-07-04",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 77,
+  "fecha": "2024-07-11",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 78,
+  "fecha": "2024-08-19",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 79,
+  "fecha": "2024-08-16",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 80,
+  "fecha": "2024-08-16",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 81,
+  "fecha": "2024-08-01",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 82,
+  "fecha": "2024-08-21",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 83,
+  "fecha": "2024-08-07",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 84,
+  "fecha": "2024-08-02",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 85,
+  "fecha": "2024-08-08",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 86,
+  "fecha": "2024-08-12",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 87,
+  "fecha": "2024-08-05",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 88,
+  "fecha": "2024-08-08",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 89,
+  "fecha": "2024-08-25",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 90,
+  "fecha": "2024-09-07",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 91,
+  "fecha": "2024-09-27",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 92,
+  "fecha": "2024-09-14",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 93,
+  "fecha": "2024-09-16",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 94,
+  "fecha": "2024-09-28",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 95,
+  "fecha": "2024-09-04",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 96,
+  "fecha": "2024-09-16",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 97,
+  "fecha": "2024-09-14",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 98,
+  "fecha": "2024-09-18",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 99,
+  "fecha": "2024-10-14",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 100,
+  "fecha": "2024-10-16",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 101,
+  "fecha": "2024-10-18",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 102,
+  "fecha": "2024-10-21",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 103,
+  "fecha": "2024-10-08",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 104,
+  "fecha": "2024-10-11",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 105,
+  "fecha": "2024-10-26",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 106,
+  "fecha": "2024-10-21",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 107,
+  "fecha": "2024-10-11",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 108,
+  "fecha": "2024-10-07",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 109,
+  "fecha": "2024-10-11",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 110,
+  "fecha": "2024-11-23",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 111,
+  "fecha": "2024-11-26",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 112,
+  "fecha": "2024-11-16",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 113,
+  "fecha": "2024-11-01",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 114,
+  "fecha": "2024-11-05",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 115,
+  "fecha": "2024-11-14",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 116,
+  "fecha": "2024-11-13",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 117,
+  "fecha": "2024-11-16",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 118,
+  "fecha": "2024-11-11",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 119,
+  "fecha": "2024-11-07",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 120,
+  "fecha": "2024-11-24",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 121,
+  "fecha": "2024-12-07",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 122,
+  "fecha": "2024-12-23",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 123,
+  "fecha": "2024-12-27",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 124,
+  "fecha": "2024-12-28",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 125,
+  "fecha": "2024-12-01",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 126,
+  "fecha": "2024-12-22",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 127,
+  "fecha": "2024-12-27",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 128,
+  "fecha": "2024-12-28",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 129,
+  "fecha": "2024-12-12",
+  "tienda": "Bogotá Norte",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 130,
+  "fecha": "2024-12-05",
+  "tienda": "Bogotá Norte",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 131,
+  "fecha": "2024-01-04",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 132,
+  "fecha": "2024-01-02",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 133,
+  "fecha": "2024-01-14",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 134,
+  "fecha": "2024-01-22",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 135,
+  "fecha": "2024-01-21",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 136,
+  "fecha": "2024-01-12",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 137,
+  "fecha": "2024-01-21",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 138,
+  "fecha": "2024-01-22",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 139,
+  "fecha": "2024-01-24",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 140,
+  "fecha": "2024-01-14",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 141,
+  "fecha": "2024-01-20",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 142,
+  "fecha": "2024-01-26",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 143,
+  "fecha": "2024-02-06",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 144,
+  "fecha": "2024-02-14",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 145,
+  "fecha": "2024-02-10",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 146,
+  "fecha": "2024-02-04",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 147,
+  "fecha": "2024-02-06",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 148,
+  "fecha": "2024-02-09",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 149,
+  "fecha": "2024-02-06",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 150,
+  "fecha": "2024-02-19",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 151,
+  "fecha": "2024-02-06",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 152,
+  "fecha": "2024-02-13",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Productos agotados y nadie sabía cuándo llegaban"
+ },
+ {
+  "resena_id": 153,
+  "fecha": "2024-02-11",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 154,
+  "fecha": "2024-02-18",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 155,
+  "fecha": "2024-03-07",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 156,
+  "fecha": "2024-03-22",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 157,
+  "fecha": "2024-03-19",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 158,
+  "fecha": "2024-03-10",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 159,
+  "fecha": "2024-03-10",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 160,
+  "fecha": "2024-03-14",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 161,
+  "fecha": "2024-03-19",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 162,
+  "fecha": "2024-03-28",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 163,
+  "fecha": "2024-04-24",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 164,
+  "fecha": "2024-04-27",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 165,
+  "fecha": "2024-04-19",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 166,
+  "fecha": "2024-04-10",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 167,
+  "fecha": "2024-04-15",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 168,
+  "fecha": "2024-04-16",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 169,
+  "fecha": "2024-04-18",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 170,
+  "fecha": "2024-04-05",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 171,
+  "fecha": "2024-05-28",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 172,
+  "fecha": "2024-05-01",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 173,
+  "fecha": "2024-05-16",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 174,
+  "fecha": "2024-05-05",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 175,
+  "fecha": "2024-05-10",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 176,
+  "fecha": "2024-05-20",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 177,
+  "fecha": "2024-05-25",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 178,
+  "fecha": "2024-05-15",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 179,
+  "fecha": "2024-05-17",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 180,
+  "fecha": "2024-05-09",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 181,
+  "fecha": "2024-06-27",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los estantes de aseo estaban vacíos, mala experiencia"
+ },
+ {
+  "resena_id": 182,
+  "fecha": "2024-06-27",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 183,
+  "fecha": "2024-06-22",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 184,
+  "fecha": "2024-06-24",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 185,
+  "fecha": "2024-06-13",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 186,
+  "fecha": "2024-06-23",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 187,
+  "fecha": "2024-06-04",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 188,
+  "fecha": "2024-06-17",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 189,
+  "fecha": "2024-06-17",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 190,
+  "fecha": "2024-06-24",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 191,
+  "fecha": "2024-06-15",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 192,
+  "fecha": "2024-07-17",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "No había el producto que buscaba, estaba agotado otra vez"
+ },
+ {
+  "resena_id": 193,
+  "fecha": "2024-07-06",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 194,
+  "fecha": "2024-07-09",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 195,
+  "fecha": "2024-07-14",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Los estantes de aseo estaban vacíos, mala experiencia"
+ },
+ {
+  "resena_id": 196,
+  "fecha": "2024-07-09",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "No había el producto que buscaba, estaba agotado otra vez"
+ },
+ {
+  "resena_id": 197,
+  "fecha": "2024-07-01",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 198,
+  "fecha": "2024-07-18",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 199,
+  "fecha": "2024-07-05",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 200,
+  "fecha": "2024-07-09",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 201,
+  "fecha": "2024-07-03",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 202,
+  "fecha": "2024-07-18",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 203,
+  "fecha": "2024-07-01",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 204,
+  "fecha": "2024-07-03",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 205,
+  "fecha": "2024-08-19",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 206,
+  "fecha": "2024-08-27",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 207,
+  "fecha": "2024-08-15",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 208,
+  "fecha": "2024-08-08",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 209,
+  "fecha": "2024-08-27",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 210,
+  "fecha": "2024-08-19",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 211,
+  "fecha": "2024-08-10",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 212,
+  "fecha": "2024-08-01",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 213,
+  "fecha": "2024-08-08",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 214,
+  "fecha": "2024-09-02",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 215,
+  "fecha": "2024-09-25",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 216,
+  "fecha": "2024-09-25",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 217,
+  "fecha": "2024-09-12",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 218,
+  "fecha": "2024-09-23",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los estantes de aseo estaban vacíos, mala experiencia"
+ },
+ {
+  "resena_id": 219,
+  "fecha": "2024-09-23",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 220,
+  "fecha": "2024-09-28",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 221,
+  "fecha": "2024-09-06",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 222,
+  "fecha": "2024-09-11",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 223,
+  "fecha": "2024-09-13",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "No había el producto que buscaba, estaba agotado otra vez"
+ },
+ {
+  "resena_id": 224,
+  "fecha": "2024-09-18",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 225,
+  "fecha": "2024-09-20",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 226,
+  "fecha": "2024-10-02",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 227,
+  "fecha": "2024-10-15",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 228,
+  "fecha": "2024-10-05",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 229,
+  "fecha": "2024-10-28",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 230,
+  "fecha": "2024-10-06",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los estantes de aseo estaban vacíos, mala experiencia"
+ },
+ {
+  "resena_id": 231,
+  "fecha": "2024-10-12",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 232,
+  "fecha": "2024-10-22",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Productos agotados y nadie sabía cuándo llegaban"
+ },
+ {
+  "resena_id": 233,
+  "fecha": "2024-10-28",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 234,
+  "fecha": "2024-10-28",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 235,
+  "fecha": "2024-10-24",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 236,
+  "fecha": "2024-10-27",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 237,
+  "fecha": "2024-10-10",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 238,
+  "fecha": "2024-10-05",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 239,
+  "fecha": "2024-11-07",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 240,
+  "fecha": "2024-11-04",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 241,
+  "fecha": "2024-11-13",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 242,
+  "fecha": "2024-11-25",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Productos agotados y nadie sabía cuándo llegaban"
+ },
+ {
+  "resena_id": 243,
+  "fecha": "2024-11-12",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "No había el producto que buscaba, estaba agotado otra vez"
+ },
+ {
+  "resena_id": 244,
+  "fecha": "2024-11-24",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 245,
+  "fecha": "2024-11-10",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 246,
+  "fecha": "2024-11-22",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 247,
+  "fecha": "2024-11-01",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 248,
+  "fecha": "2024-12-04",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 249,
+  "fecha": "2024-12-15",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 250,
+  "fecha": "2024-12-09",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 251,
+  "fecha": "2024-12-13",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 252,
+  "fecha": "2024-12-09",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 253,
+  "fecha": "2024-12-23",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 254,
+  "fecha": "2024-12-21",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Productos agotados y nadie sabía cuándo llegaban"
+ },
+ {
+  "resena_id": 255,
+  "fecha": "2024-12-26",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 256,
+  "fecha": "2024-12-02",
+  "tienda": "Bogotá Sur",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 257,
+  "fecha": "2024-12-20",
+  "tienda": "Bogotá Sur",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 258,
+  "fecha": "2024-01-08",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 259,
+  "fecha": "2024-01-18",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 260,
+  "fecha": "2024-01-15",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 261,
+  "fecha": "2024-01-15",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 262,
+  "fecha": "2024-01-11",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 263,
+  "fecha": "2024-01-19",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 264,
+  "fecha": "2024-01-21",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 265,
+  "fecha": "2024-01-14",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 266,
+  "fecha": "2024-01-22",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 267,
+  "fecha": "2024-01-13",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 268,
+  "fecha": "2024-01-05",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 269,
+  "fecha": "2024-02-14",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 270,
+  "fecha": "2024-02-07",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 271,
+  "fecha": "2024-02-05",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 272,
+  "fecha": "2024-02-03",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 273,
+  "fecha": "2024-02-23",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 274,
+  "fecha": "2024-02-03",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 275,
+  "fecha": "2024-02-05",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 276,
+  "fecha": "2024-02-23",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 277,
+  "fecha": "2024-02-07",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 278,
+  "fecha": "2024-02-26",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 279,
+  "fecha": "2024-02-14",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 280,
+  "fecha": "2024-02-01",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 281,
+  "fecha": "2024-02-27",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 282,
+  "fecha": "2024-03-18",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "No había el producto que buscaba, estaba agotado otra vez"
+ },
+ {
+  "resena_id": 283,
+  "fecha": "2024-03-09",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 284,
+  "fecha": "2024-03-28",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 285,
+  "fecha": "2024-03-10",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 286,
+  "fecha": "2024-03-01",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Los estantes de aseo estaban vacíos, mala experiencia"
+ },
+ {
+  "resena_id": 287,
+  "fecha": "2024-03-09",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 288,
+  "fecha": "2024-03-04",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 289,
+  "fecha": "2024-03-28",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 290,
+  "fecha": "2024-03-02",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 291,
+  "fecha": "2024-03-21",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 292,
+  "fecha": "2024-03-01",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 293,
+  "fecha": "2024-04-01",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 294,
+  "fecha": "2024-04-16",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 295,
+  "fecha": "2024-04-09",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 296,
+  "fecha": "2024-04-25",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 297,
+  "fecha": "2024-04-12",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 298,
+  "fecha": "2024-04-15",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 299,
+  "fecha": "2024-04-05",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 300,
+  "fecha": "2024-04-05",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 301,
+  "fecha": "2024-05-13",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 302,
+  "fecha": "2024-05-17",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 303,
+  "fecha": "2024-05-04",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 304,
+  "fecha": "2024-05-18",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 305,
+  "fecha": "2024-05-05",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 306,
+  "fecha": "2024-05-20",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 307,
+  "fecha": "2024-05-09",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 308,
+  "fecha": "2024-05-23",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 309,
+  "fecha": "2024-05-13",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 310,
+  "fecha": "2024-06-22",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 311,
+  "fecha": "2024-06-12",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 312,
+  "fecha": "2024-06-23",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 313,
+  "fecha": "2024-06-03",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 314,
+  "fecha": "2024-06-25",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 315,
+  "fecha": "2024-06-16",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 316,
+  "fecha": "2024-06-04",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 317,
+  "fecha": "2024-06-02",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 318,
+  "fecha": "2024-06-26",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 319,
+  "fecha": "2024-06-06",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 320,
+  "fecha": "2024-07-01",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 321,
+  "fecha": "2024-07-20",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 322,
+  "fecha": "2024-07-01",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 323,
+  "fecha": "2024-07-07",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 324,
+  "fecha": "2024-07-14",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 325,
+  "fecha": "2024-07-08",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 326,
+  "fecha": "2024-07-01",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 327,
+  "fecha": "2024-07-21",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 328,
+  "fecha": "2024-07-13",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 329,
+  "fecha": "2024-08-26",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 330,
+  "fecha": "2024-08-07",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 331,
+  "fecha": "2024-08-26",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 332,
+  "fecha": "2024-08-05",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 333,
+  "fecha": "2024-08-28",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 334,
+  "fecha": "2024-08-04",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 335,
+  "fecha": "2024-08-07",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 336,
+  "fecha": "2024-08-03",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 337,
+  "fecha": "2024-08-04",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 338,
+  "fecha": "2024-08-19",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 339,
+  "fecha": "2024-08-09",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 340,
+  "fecha": "2024-08-27",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 341,
+  "fecha": "2024-08-22",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 342,
+  "fecha": "2024-09-05",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 343,
+  "fecha": "2024-09-16",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 344,
+  "fecha": "2024-09-27",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 345,
+  "fecha": "2024-09-28",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 346,
+  "fecha": "2024-09-06",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 347,
+  "fecha": "2024-09-25",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 348,
+  "fecha": "2024-09-19",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los estantes de aseo estaban vacíos, mala experiencia"
+ },
+ {
+  "resena_id": 349,
+  "fecha": "2024-09-07",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 350,
+  "fecha": "2024-10-28",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 351,
+  "fecha": "2024-10-21",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 352,
+  "fecha": "2024-10-11",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 353,
+  "fecha": "2024-10-07",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 354,
+  "fecha": "2024-10-02",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 355,
+  "fecha": "2024-10-28",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 356,
+  "fecha": "2024-10-13",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 357,
+  "fecha": "2024-10-19",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 358,
+  "fecha": "2024-10-14",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 359,
+  "fecha": "2024-10-24",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 360,
+  "fecha": "2024-11-27",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 361,
+  "fecha": "2024-11-21",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 362,
+  "fecha": "2024-11-01",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 363,
+  "fecha": "2024-11-08",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 364,
+  "fecha": "2024-11-11",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 365,
+  "fecha": "2024-11-17",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 366,
+  "fecha": "2024-11-18",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 367,
+  "fecha": "2024-11-16",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 368,
+  "fecha": "2024-11-12",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 369,
+  "fecha": "2024-12-16",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 370,
+  "fecha": "2024-12-24",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 371,
+  "fecha": "2024-12-13",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 372,
+  "fecha": "2024-12-07",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 373,
+  "fecha": "2024-12-15",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 374,
+  "fecha": "2024-12-20",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 375,
+  "fecha": "2024-12-06",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 376,
+  "fecha": "2024-12-13",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 377,
+  "fecha": "2024-12-01",
+  "tienda": "Medellín Poblado",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 378,
+  "fecha": "2024-12-17",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 379,
+  "fecha": "2024-12-03",
+  "tienda": "Medellín Poblado",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 380,
+  "fecha": "2024-01-28",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 381,
+  "fecha": "2024-01-04",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 382,
+  "fecha": "2024-01-19",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 383,
+  "fecha": "2024-01-20",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 384,
+  "fecha": "2024-01-26",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 385,
+  "fecha": "2024-01-02",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 386,
+  "fecha": "2024-01-15",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 387,
+  "fecha": "2024-01-13",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 388,
+  "fecha": "2024-01-08",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 389,
+  "fecha": "2024-01-15",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 390,
+  "fecha": "2024-01-10",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 391,
+  "fecha": "2024-01-28",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 392,
+  "fecha": "2024-02-16",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 393,
+  "fecha": "2024-02-07",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 394,
+  "fecha": "2024-02-15",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 395,
+  "fecha": "2024-02-08",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 396,
+  "fecha": "2024-02-14",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 397,
+  "fecha": "2024-02-08",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 398,
+  "fecha": "2024-02-12",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 399,
+  "fecha": "2024-02-27",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 400,
+  "fecha": "2024-02-08",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 401,
+  "fecha": "2024-02-11",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 402,
+  "fecha": "2024-02-24",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 403,
+  "fecha": "2024-02-28",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 404,
+  "fecha": "2024-03-24",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 405,
+  "fecha": "2024-03-02",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 406,
+  "fecha": "2024-03-19",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 407,
+  "fecha": "2024-03-26",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 408,
+  "fecha": "2024-03-19",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 409,
+  "fecha": "2024-03-28",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 410,
+  "fecha": "2024-03-21",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 411,
+  "fecha": "2024-03-11",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 412,
+  "fecha": "2024-03-16",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 413,
+  "fecha": "2024-03-13",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 414,
+  "fecha": "2024-04-11",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 415,
+  "fecha": "2024-04-15",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 416,
+  "fecha": "2024-04-03",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 417,
+  "fecha": "2024-04-20",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 418,
+  "fecha": "2024-04-08",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 419,
+  "fecha": "2024-04-05",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 420,
+  "fecha": "2024-04-17",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 421,
+  "fecha": "2024-04-11",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 422,
+  "fecha": "2024-05-25",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 423,
+  "fecha": "2024-05-21",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 424,
+  "fecha": "2024-05-02",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 425,
+  "fecha": "2024-05-19",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 426,
+  "fecha": "2024-05-23",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 427,
+  "fecha": "2024-05-17",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 428,
+  "fecha": "2024-05-28",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 429,
+  "fecha": "2024-05-05",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 430,
+  "fecha": "2024-05-24",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 431,
+  "fecha": "2024-05-10",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 432,
+  "fecha": "2024-05-17",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 433,
+  "fecha": "2024-06-28",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 434,
+  "fecha": "2024-06-18",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 435,
+  "fecha": "2024-06-18",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 436,
+  "fecha": "2024-06-13",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 437,
+  "fecha": "2024-06-04",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 438,
+  "fecha": "2024-06-20",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 439,
+  "fecha": "2024-06-08",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 440,
+  "fecha": "2024-06-06",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 441,
+  "fecha": "2024-06-25",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 442,
+  "fecha": "2024-06-09",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 443,
+  "fecha": "2024-06-06",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 444,
+  "fecha": "2024-06-27",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 445,
+  "fecha": "2024-06-20",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 446,
+  "fecha": "2024-07-22",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 447,
+  "fecha": "2024-07-10",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 448,
+  "fecha": "2024-07-27",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 449,
+  "fecha": "2024-07-28",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 450,
+  "fecha": "2024-07-26",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 451,
+  "fecha": "2024-07-02",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 452,
+  "fecha": "2024-07-24",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 453,
+  "fecha": "2024-07-14",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 454,
+  "fecha": "2024-07-05",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 455,
+  "fecha": "2024-08-21",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 456,
+  "fecha": "2024-08-28",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los estantes de aseo estaban vacíos, mala experiencia"
+ },
+ {
+  "resena_id": 457,
+  "fecha": "2024-08-19",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 458,
+  "fecha": "2024-08-06",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 459,
+  "fecha": "2024-08-03",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 460,
+  "fecha": "2024-08-03",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 461,
+  "fecha": "2024-08-04",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 462,
+  "fecha": "2024-08-10",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 463,
+  "fecha": "2024-08-26",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 464,
+  "fecha": "2024-08-04",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 465,
+  "fecha": "2024-08-08",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 466,
+  "fecha": "2024-09-05",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 467,
+  "fecha": "2024-09-14",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 468,
+  "fecha": "2024-09-01",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 469,
+  "fecha": "2024-09-04",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 470,
+  "fecha": "2024-09-03",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 471,
+  "fecha": "2024-09-01",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 472,
+  "fecha": "2024-09-21",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 473,
+  "fecha": "2024-09-11",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 474,
+  "fecha": "2024-09-15",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 475,
+  "fecha": "2024-09-24",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 476,
+  "fecha": "2024-09-13",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 477,
+  "fecha": "2024-09-16",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 478,
+  "fecha": "2024-10-22",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 479,
+  "fecha": "2024-10-14",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 480,
+  "fecha": "2024-10-27",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 481,
+  "fecha": "2024-10-16",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 482,
+  "fecha": "2024-10-27",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 483,
+  "fecha": "2024-10-02",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 484,
+  "fecha": "2024-10-01",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 485,
+  "fecha": "2024-10-18",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 486,
+  "fecha": "2024-10-17",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 487,
+  "fecha": "2024-10-06",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 488,
+  "fecha": "2024-10-23",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 489,
+  "fecha": "2024-10-04",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 490,
+  "fecha": "2024-10-18",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 491,
+  "fecha": "2024-11-20",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 492,
+  "fecha": "2024-11-08",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 493,
+  "fecha": "2024-11-20",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 494,
+  "fecha": "2024-11-22",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Productos agotados y nadie sabía cuándo llegaban"
+ },
+ {
+  "resena_id": 495,
+  "fecha": "2024-11-08",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 496,
+  "fecha": "2024-11-10",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 497,
+  "fecha": "2024-11-10",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 498,
+  "fecha": "2024-11-06",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 499,
+  "fecha": "2024-11-10",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 500,
+  "fecha": "2024-11-27",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 501,
+  "fecha": "2024-12-28",
+  "tienda": "Medellín Centro",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 502,
+  "fecha": "2024-12-21",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 503,
+  "fecha": "2024-12-26",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 504,
+  "fecha": "2024-12-10",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 505,
+  "fecha": "2024-12-09",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 506,
+  "fecha": "2024-12-17",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 507,
+  "fecha": "2024-12-13",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 508,
+  "fecha": "2024-12-24",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 509,
+  "fecha": "2024-12-06",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 510,
+  "fecha": "2024-12-06",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 511,
+  "fecha": "2024-12-24",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 512,
+  "fecha": "2024-12-17",
+  "tienda": "Medellín Centro",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 513,
+  "fecha": "2024-01-22",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 514,
+  "fecha": "2024-01-02",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 515,
+  "fecha": "2024-01-27",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 516,
+  "fecha": "2024-01-27",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 517,
+  "fecha": "2024-01-13",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 518,
+  "fecha": "2024-01-09",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 519,
+  "fecha": "2024-01-11",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 520,
+  "fecha": "2024-01-25",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 521,
+  "fecha": "2024-01-21",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 522,
+  "fecha": "2024-01-20",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 523,
+  "fecha": "2024-02-06",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 524,
+  "fecha": "2024-02-24",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 525,
+  "fecha": "2024-02-08",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 526,
+  "fecha": "2024-02-12",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "No había el producto que buscaba, estaba agotado otra vez"
+ },
+ {
+  "resena_id": 527,
+  "fecha": "2024-02-03",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 528,
+  "fecha": "2024-02-25",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 529,
+  "fecha": "2024-02-23",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 530,
+  "fecha": "2024-02-23",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 531,
+  "fecha": "2024-03-21",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 532,
+  "fecha": "2024-03-27",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 533,
+  "fecha": "2024-03-23",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 534,
+  "fecha": "2024-03-06",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 535,
+  "fecha": "2024-03-04",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 536,
+  "fecha": "2024-03-01",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 537,
+  "fecha": "2024-03-02",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 538,
+  "fecha": "2024-03-01",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 539,
+  "fecha": "2024-03-28",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 540,
+  "fecha": "2024-04-04",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 541,
+  "fecha": "2024-04-24",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 542,
+  "fecha": "2024-04-09",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 543,
+  "fecha": "2024-04-16",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 544,
+  "fecha": "2024-04-09",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 545,
+  "fecha": "2024-04-12",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 546,
+  "fecha": "2024-04-15",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 547,
+  "fecha": "2024-04-22",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 548,
+  "fecha": "2024-04-21",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 549,
+  "fecha": "2024-04-16",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 550,
+  "fecha": "2024-04-21",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 551,
+  "fecha": "2024-04-01",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 552,
+  "fecha": "2024-04-23",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 553,
+  "fecha": "2024-05-11",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 554,
+  "fecha": "2024-05-06",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 555,
+  "fecha": "2024-05-22",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 556,
+  "fecha": "2024-05-24",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 557,
+  "fecha": "2024-05-28",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 558,
+  "fecha": "2024-05-12",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 559,
+  "fecha": "2024-05-26",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 560,
+  "fecha": "2024-05-12",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 561,
+  "fecha": "2024-05-22",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 562,
+  "fecha": "2024-05-23",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 563,
+  "fecha": "2024-05-03",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 564,
+  "fecha": "2024-06-01",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 565,
+  "fecha": "2024-06-12",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 566,
+  "fecha": "2024-06-09",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 567,
+  "fecha": "2024-06-21",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 568,
+  "fecha": "2024-06-20",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 569,
+  "fecha": "2024-06-18",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 570,
+  "fecha": "2024-06-24",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 571,
+  "fecha": "2024-06-17",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 572,
+  "fecha": "2024-06-11",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 573,
+  "fecha": "2024-06-23",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 574,
+  "fecha": "2024-06-22",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 575,
+  "fecha": "2024-07-05",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 576,
+  "fecha": "2024-07-07",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 577,
+  "fecha": "2024-07-10",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 578,
+  "fecha": "2024-07-05",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 579,
+  "fecha": "2024-07-07",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 580,
+  "fecha": "2024-07-19",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "No había el producto que buscaba, estaba agotado otra vez"
+ },
+ {
+  "resena_id": 581,
+  "fecha": "2024-07-10",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 582,
+  "fecha": "2024-07-22",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 583,
+  "fecha": "2024-08-03",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 584,
+  "fecha": "2024-08-27",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 585,
+  "fecha": "2024-08-27",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 586,
+  "fecha": "2024-08-16",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 587,
+  "fecha": "2024-08-02",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 588,
+  "fecha": "2024-08-23",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 589,
+  "fecha": "2024-08-01",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 590,
+  "fecha": "2024-08-07",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 591,
+  "fecha": "2024-08-05",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 592,
+  "fecha": "2024-09-03",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 593,
+  "fecha": "2024-09-05",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 594,
+  "fecha": "2024-09-16",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 595,
+  "fecha": "2024-09-25",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 596,
+  "fecha": "2024-09-10",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 597,
+  "fecha": "2024-09-02",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 598,
+  "fecha": "2024-09-10",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 599,
+  "fecha": "2024-09-12",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 600,
+  "fecha": "2024-09-04",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 601,
+  "fecha": "2024-10-02",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 602,
+  "fecha": "2024-10-28",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 603,
+  "fecha": "2024-10-20",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 604,
+  "fecha": "2024-10-18",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 605,
+  "fecha": "2024-10-22",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 606,
+  "fecha": "2024-10-28",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 607,
+  "fecha": "2024-10-27",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 608,
+  "fecha": "2024-10-12",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 609,
+  "fecha": "2024-10-16",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 610,
+  "fecha": "2024-10-23",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 611,
+  "fecha": "2024-10-20",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 612,
+  "fecha": "2024-10-24",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 613,
+  "fecha": "2024-11-12",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 614,
+  "fecha": "2024-11-27",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 615,
+  "fecha": "2024-11-06",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 616,
+  "fecha": "2024-11-20",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 617,
+  "fecha": "2024-11-14",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 618,
+  "fecha": "2024-11-02",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 619,
+  "fecha": "2024-11-07",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 620,
+  "fecha": "2024-11-21",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 621,
+  "fecha": "2024-11-25",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 622,
+  "fecha": "2024-11-25",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 623,
+  "fecha": "2024-11-03",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 624,
+  "fecha": "2024-12-13",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 625,
+  "fecha": "2024-12-16",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 626,
+  "fecha": "2024-12-24",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 627,
+  "fecha": "2024-12-16",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 628,
+  "fecha": "2024-12-14",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 629,
+  "fecha": "2024-12-04",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 630,
+  "fecha": "2024-12-16",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 631,
+  "fecha": "2024-12-26",
+  "tienda": "Cali Sur",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 632,
+  "fecha": "2024-12-20",
+  "tienda": "Cali Sur",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 633,
+  "fecha": "2024-01-26",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 634,
+  "fecha": "2024-01-22",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 635,
+  "fecha": "2024-01-16",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 636,
+  "fecha": "2024-01-04",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 637,
+  "fecha": "2024-01-06",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 638,
+  "fecha": "2024-01-26",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 639,
+  "fecha": "2024-01-17",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 640,
+  "fecha": "2024-01-04",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 641,
+  "fecha": "2024-01-09",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 642,
+  "fecha": "2024-01-03",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 643,
+  "fecha": "2024-01-02",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 644,
+  "fecha": "2024-02-16",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 645,
+  "fecha": "2024-02-03",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 646,
+  "fecha": "2024-02-09",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 647,
+  "fecha": "2024-02-07",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 648,
+  "fecha": "2024-02-15",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 649,
+  "fecha": "2024-02-23",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 650,
+  "fecha": "2024-02-19",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 651,
+  "fecha": "2024-02-11",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 652,
+  "fecha": "2024-02-10",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 653,
+  "fecha": "2024-03-20",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 654,
+  "fecha": "2024-03-22",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 655,
+  "fecha": "2024-03-01",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 656,
+  "fecha": "2024-03-23",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 657,
+  "fecha": "2024-03-02",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 658,
+  "fecha": "2024-03-06",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 659,
+  "fecha": "2024-03-20",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 660,
+  "fecha": "2024-03-26",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 661,
+  "fecha": "2024-03-22",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 662,
+  "fecha": "2024-03-13",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 663,
+  "fecha": "2024-03-12",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 664,
+  "fecha": "2024-03-02",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 665,
+  "fecha": "2024-03-02",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 666,
+  "fecha": "2024-04-24",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 667,
+  "fecha": "2024-04-14",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los estantes de aseo estaban vacíos, mala experiencia"
+ },
+ {
+  "resena_id": 668,
+  "fecha": "2024-04-17",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 669,
+  "fecha": "2024-04-06",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Productos agotados y nadie sabía cuándo llegaban"
+ },
+ {
+  "resena_id": 670,
+  "fecha": "2024-04-26",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 671,
+  "fecha": "2024-04-26",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 672,
+  "fecha": "2024-04-26",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 673,
+  "fecha": "2024-04-15",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 674,
+  "fecha": "2024-04-08",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 675,
+  "fecha": "2024-05-08",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 676,
+  "fecha": "2024-05-15",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 677,
+  "fecha": "2024-05-28",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 678,
+  "fecha": "2024-05-06",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 679,
+  "fecha": "2024-05-14",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 680,
+  "fecha": "2024-05-20",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los estantes de aseo estaban vacíos, mala experiencia"
+ },
+ {
+  "resena_id": 681,
+  "fecha": "2024-05-11",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 682,
+  "fecha": "2024-05-13",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 683,
+  "fecha": "2024-05-27",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 684,
+  "fecha": "2024-05-12",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 685,
+  "fecha": "2024-06-14",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 686,
+  "fecha": "2024-06-23",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 687,
+  "fecha": "2024-06-07",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 688,
+  "fecha": "2024-06-17",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 689,
+  "fecha": "2024-06-11",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 690,
+  "fecha": "2024-06-07",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 691,
+  "fecha": "2024-06-26",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 692,
+  "fecha": "2024-06-16",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 693,
+  "fecha": "2024-06-17",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 694,
+  "fecha": "2024-07-09",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 695,
+  "fecha": "2024-07-24",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 696,
+  "fecha": "2024-07-24",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 697,
+  "fecha": "2024-07-05",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 698,
+  "fecha": "2024-07-02",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "No había el producto que buscaba, estaba agotado otra vez"
+ },
+ {
+  "resena_id": 699,
+  "fecha": "2024-07-26",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 700,
+  "fecha": "2024-07-03",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 701,
+  "fecha": "2024-07-04",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 702,
+  "fecha": "2024-08-08",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 703,
+  "fecha": "2024-08-28",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Productos agotados y nadie sabía cuándo llegaban"
+ },
+ {
+  "resena_id": 704,
+  "fecha": "2024-08-09",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 705,
+  "fecha": "2024-08-10",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 706,
+  "fecha": "2024-08-12",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 707,
+  "fecha": "2024-08-21",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 708,
+  "fecha": "2024-08-21",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 709,
+  "fecha": "2024-08-15",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 710,
+  "fecha": "2024-08-21",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 711,
+  "fecha": "2024-09-14",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 712,
+  "fecha": "2024-09-05",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 713,
+  "fecha": "2024-09-01",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "No había el producto que buscaba, estaba agotado otra vez"
+ },
+ {
+  "resena_id": 714,
+  "fecha": "2024-09-02",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 715,
+  "fecha": "2024-09-11",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 716,
+  "fecha": "2024-09-06",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 717,
+  "fecha": "2024-09-18",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 718,
+  "fecha": "2024-09-21",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 719,
+  "fecha": "2024-09-05",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 720,
+  "fecha": "2024-09-24",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 721,
+  "fecha": "2024-09-21",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 722,
+  "fecha": "2024-09-11",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 723,
+  "fecha": "2024-09-11",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 724,
+  "fecha": "2024-10-01",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "No había el producto que buscaba, estaba agotado otra vez"
+ },
+ {
+  "resena_id": 725,
+  "fecha": "2024-10-25",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 726,
+  "fecha": "2024-10-11",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 727,
+  "fecha": "2024-10-06",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 728,
+  "fecha": "2024-10-27",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 729,
+  "fecha": "2024-10-26",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 730,
+  "fecha": "2024-10-02",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 731,
+  "fecha": "2024-10-07",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 732,
+  "fecha": "2024-10-06",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 733,
+  "fecha": "2024-10-09",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 734,
+  "fecha": "2024-10-03",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "No había el producto que buscaba, estaba agotado otra vez"
+ },
+ {
+  "resena_id": 735,
+  "fecha": "2024-10-25",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 736,
+  "fecha": "2024-10-14",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 737,
+  "fecha": "2024-11-05",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 738,
+  "fecha": "2024-11-06",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 739,
+  "fecha": "2024-11-03",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 740,
+  "fecha": "2024-11-10",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 741,
+  "fecha": "2024-11-05",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 742,
+  "fecha": "2024-11-14",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 743,
+  "fecha": "2024-11-24",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 744,
+  "fecha": "2024-11-02",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 745,
+  "fecha": "2024-11-11",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 746,
+  "fecha": "2024-11-16",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "No había el producto que buscaba, estaba agotado otra vez"
+ },
+ {
+  "resena_id": 747,
+  "fecha": "2024-11-11",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 748,
+  "fecha": "2024-12-11",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 749,
+  "fecha": "2024-12-11",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 750,
+  "fecha": "2024-12-13",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 751,
+  "fecha": "2024-12-24",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 752,
+  "fecha": "2024-12-21",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Productos agotados y nadie sabía cuándo llegaban"
+ },
+ {
+  "resena_id": 753,
+  "fecha": "2024-12-24",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 754,
+  "fecha": "2024-12-16",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 755,
+  "fecha": "2024-12-14",
+  "tienda": "Barranquilla",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 756,
+  "fecha": "2024-12-22",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 757,
+  "fecha": "2024-12-11",
+  "tienda": "Barranquilla",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 758,
+  "fecha": "2024-01-13",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 759,
+  "fecha": "2024-01-24",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 760,
+  "fecha": "2024-01-09",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 761,
+  "fecha": "2024-01-28",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 762,
+  "fecha": "2024-01-04",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 763,
+  "fecha": "2024-01-19",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 764,
+  "fecha": "2024-01-06",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 765,
+  "fecha": "2024-01-23",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 766,
+  "fecha": "2024-01-09",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "No había el producto que buscaba, estaba agotado otra vez"
+ },
+ {
+  "resena_id": 767,
+  "fecha": "2024-01-28",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 768,
+  "fecha": "2024-01-07",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 769,
+  "fecha": "2024-01-01",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 770,
+  "fecha": "2024-02-06",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 771,
+  "fecha": "2024-02-16",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 772,
+  "fecha": "2024-02-07",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 773,
+  "fecha": "2024-02-19",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 774,
+  "fecha": "2024-02-18",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 775,
+  "fecha": "2024-02-05",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 776,
+  "fecha": "2024-02-07",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 777,
+  "fecha": "2024-02-25",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 778,
+  "fecha": "2024-02-16",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 779,
+  "fecha": "2024-03-13",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 780,
+  "fecha": "2024-03-10",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 781,
+  "fecha": "2024-03-19",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 782,
+  "fecha": "2024-03-22",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 783,
+  "fecha": "2024-03-09",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 784,
+  "fecha": "2024-03-27",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 785,
+  "fecha": "2024-03-27",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 786,
+  "fecha": "2024-03-14",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 787,
+  "fecha": "2024-03-03",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 788,
+  "fecha": "2024-03-27",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 789,
+  "fecha": "2024-03-26",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 790,
+  "fecha": "2024-03-28",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 791,
+  "fecha": "2024-04-07",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 792,
+  "fecha": "2024-04-26",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 793,
+  "fecha": "2024-04-03",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 794,
+  "fecha": "2024-04-25",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 795,
+  "fecha": "2024-04-11",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 796,
+  "fecha": "2024-04-16",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 797,
+  "fecha": "2024-04-25",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 798,
+  "fecha": "2024-04-23",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 799,
+  "fecha": "2024-05-08",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 800,
+  "fecha": "2024-05-21",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 801,
+  "fecha": "2024-05-21",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 802,
+  "fecha": "2024-05-01",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 803,
+  "fecha": "2024-05-23",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 804,
+  "fecha": "2024-05-01",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 805,
+  "fecha": "2024-05-21",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 806,
+  "fecha": "2024-05-27",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 807,
+  "fecha": "2024-05-17",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 808,
+  "fecha": "2024-06-24",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 809,
+  "fecha": "2024-06-01",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 810,
+  "fecha": "2024-06-25",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 811,
+  "fecha": "2024-06-27",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Productos agotados y nadie sabía cuándo llegaban"
+ },
+ {
+  "resena_id": 812,
+  "fecha": "2024-06-23",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 813,
+  "fecha": "2024-06-09",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 814,
+  "fecha": "2024-06-03",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 815,
+  "fecha": "2024-06-16",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 816,
+  "fecha": "2024-06-12",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 817,
+  "fecha": "2024-06-01",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 818,
+  "fecha": "2024-06-05",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 819,
+  "fecha": "2024-07-19",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 820,
+  "fecha": "2024-07-03",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 821,
+  "fecha": "2024-07-14",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 822,
+  "fecha": "2024-07-16",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 823,
+  "fecha": "2024-07-18",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 824,
+  "fecha": "2024-07-23",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 825,
+  "fecha": "2024-07-08",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 826,
+  "fecha": "2024-07-28",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 827,
+  "fecha": "2024-07-24",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 828,
+  "fecha": "2024-07-18",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 829,
+  "fecha": "2024-07-18",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 830,
+  "fecha": "2024-07-04",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "No había el producto que buscaba, estaba agotado otra vez"
+ },
+ {
+  "resena_id": 831,
+  "fecha": "2024-08-10",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 832,
+  "fecha": "2024-08-23",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 833,
+  "fecha": "2024-08-07",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 834,
+  "fecha": "2024-08-01",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 835,
+  "fecha": "2024-08-03",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 836,
+  "fecha": "2024-08-23",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 837,
+  "fecha": "2024-08-02",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 838,
+  "fecha": "2024-08-17",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 839,
+  "fecha": "2024-08-03",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 840,
+  "fecha": "2024-08-21",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 841,
+  "fecha": "2024-08-24",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 842,
+  "fecha": "2024-09-03",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 843,
+  "fecha": "2024-09-10",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 844,
+  "fecha": "2024-09-19",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 845,
+  "fecha": "2024-09-02",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 846,
+  "fecha": "2024-09-02",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 847,
+  "fecha": "2024-09-16",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 848,
+  "fecha": "2024-09-07",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 849,
+  "fecha": "2024-09-16",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 850,
+  "fecha": "2024-09-17",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 851,
+  "fecha": "2024-10-14",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 852,
+  "fecha": "2024-10-16",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 853,
+  "fecha": "2024-10-07",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 854,
+  "fecha": "2024-10-15",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 855,
+  "fecha": "2024-10-06",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 856,
+  "fecha": "2024-10-07",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 857,
+  "fecha": "2024-10-18",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 858,
+  "fecha": "2024-10-06",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 859,
+  "fecha": "2024-10-27",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 860,
+  "fecha": "2024-10-24",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 861,
+  "fecha": "2024-11-21",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 862,
+  "fecha": "2024-11-06",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 863,
+  "fecha": "2024-11-12",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 864,
+  "fecha": "2024-11-20",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 865,
+  "fecha": "2024-11-18",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 866,
+  "fecha": "2024-11-23",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 867,
+  "fecha": "2024-11-28",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 868,
+  "fecha": "2024-11-22",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 869,
+  "fecha": "2024-11-07",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 870,
+  "fecha": "2024-11-16",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 871,
+  "fecha": "2024-11-11",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 872,
+  "fecha": "2024-11-04",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 873,
+  "fecha": "2024-11-20",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 874,
+  "fecha": "2024-12-19",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 875,
+  "fecha": "2024-12-01",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 876,
+  "fecha": "2024-12-27",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 877,
+  "fecha": "2024-12-20",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 878,
+  "fecha": "2024-12-13",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 879,
+  "fecha": "2024-12-01",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 880,
+  "fecha": "2024-12-26",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 881,
+  "fecha": "2024-12-18",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 882,
+  "fecha": "2024-12-14",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 883,
+  "fecha": "2024-12-16",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 884,
+  "fecha": "2024-12-21",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 885,
+  "fecha": "2024-12-18",
+  "tienda": "Bucaramanga",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 886,
+  "fecha": "2024-12-13",
+  "tienda": "Bucaramanga",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 887,
+  "fecha": "2024-01-16",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 888,
+  "fecha": "2024-01-10",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 889,
+  "fecha": "2024-01-06",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 890,
+  "fecha": "2024-01-26",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 891,
+  "fecha": "2024-01-19",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 892,
+  "fecha": "2024-01-15",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 893,
+  "fecha": "2024-01-13",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 894,
+  "fecha": "2024-01-05",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 895,
+  "fecha": "2024-01-14",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 896,
+  "fecha": "2024-01-15",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 897,
+  "fecha": "2024-01-19",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 898,
+  "fecha": "2024-01-28",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 899,
+  "fecha": "2024-01-24",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 900,
+  "fecha": "2024-02-13",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 901,
+  "fecha": "2024-02-04",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 902,
+  "fecha": "2024-02-28",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 903,
+  "fecha": "2024-02-06",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 904,
+  "fecha": "2024-02-01",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 905,
+  "fecha": "2024-02-07",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 906,
+  "fecha": "2024-02-14",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 907,
+  "fecha": "2024-02-06",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 908,
+  "fecha": "2024-02-18",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 909,
+  "fecha": "2024-02-17",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 910,
+  "fecha": "2024-03-16",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 911,
+  "fecha": "2024-03-02",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 912,
+  "fecha": "2024-03-10",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 913,
+  "fecha": "2024-03-07",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Fui por arroz y aceite y no había, siempre agotado"
+ },
+ {
+  "resena_id": 914,
+  "fecha": "2024-03-03",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 915,
+  "fecha": "2024-03-09",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "No había el producto que buscaba, estaba agotado otra vez"
+ },
+ {
+  "resena_id": 916,
+  "fecha": "2024-03-17",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 917,
+  "fecha": "2024-03-26",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 918,
+  "fecha": "2024-03-04",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 919,
+  "fecha": "2024-03-26",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 920,
+  "fecha": "2024-03-17",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 921,
+  "fecha": "2024-03-13",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 922,
+  "fecha": "2024-04-09",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 923,
+  "fecha": "2024-04-02",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 924,
+  "fecha": "2024-04-02",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 925,
+  "fecha": "2024-04-09",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 926,
+  "fecha": "2024-04-23",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 927,
+  "fecha": "2024-04-24",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 928,
+  "fecha": "2024-04-21",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 929,
+  "fecha": "2024-04-02",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 930,
+  "fecha": "2024-04-03",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 931,
+  "fecha": "2024-04-18",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 932,
+  "fecha": "2024-04-09",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "El pedido online llegó con demora de cuatro días"
+ },
+ {
+  "resena_id": 933,
+  "fecha": "2024-04-17",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 934,
+  "fecha": "2024-04-01",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 935,
+  "fecha": "2024-05-27",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 936,
+  "fecha": "2024-05-05",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 937,
+  "fecha": "2024-05-22",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 938,
+  "fecha": "2024-05-13",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 939,
+  "fecha": "2024-05-02",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 940,
+  "fecha": "2024-05-14",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 941,
+  "fecha": "2024-05-12",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 942,
+  "fecha": "2024-05-01",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 943,
+  "fecha": "2024-05-01",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 944,
+  "fecha": "2024-05-23",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 945,
+  "fecha": "2024-05-22",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 946,
+  "fecha": "2024-05-11",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 947,
+  "fecha": "2024-05-01",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 948,
+  "fecha": "2024-06-24",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Productos agotados y nadie sabía cuándo llegaban"
+ },
+ {
+  "resena_id": 949,
+  "fecha": "2024-06-19",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 950,
+  "fecha": "2024-06-01",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 951,
+  "fecha": "2024-06-20",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Productos agotados y nadie sabía cuándo llegaban"
+ },
+ {
+  "resena_id": 952,
+  "fecha": "2024-06-24",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 953,
+  "fecha": "2024-06-25",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 954,
+  "fecha": "2024-06-25",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 955,
+  "fecha": "2024-06-13",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 956,
+  "fecha": "2024-06-10",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 957,
+  "fecha": "2024-06-08",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Los estantes de aseo estaban vacíos, mala experiencia"
+ },
+ {
+  "resena_id": 958,
+  "fecha": "2024-07-02",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 1,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 959,
+  "fecha": "2024-07-22",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 960,
+  "fecha": "2024-07-05",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 961,
+  "fecha": "2024-07-17",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 962,
+  "fecha": "2024-07-08",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 963,
+  "fecha": "2024-07-13",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 964,
+  "fecha": "2024-07-10",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 965,
+  "fecha": "2024-07-26",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 966,
+  "fecha": "2024-07-27",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 967,
+  "fecha": "2024-07-15",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 968,
+  "fecha": "2024-07-19",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 969,
+  "fecha": "2024-07-03",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 970,
+  "fecha": "2024-07-17",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 971,
+  "fecha": "2024-08-26",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 972,
+  "fecha": "2024-08-22",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 973,
+  "fecha": "2024-08-14",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 974,
+  "fecha": "2024-08-22",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Pésimo servicio de domicilio, demora y nadie responde"
+ },
+ {
+  "resena_id": 975,
+  "fecha": "2024-08-05",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 976,
+  "fecha": "2024-08-18",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 977,
+  "fecha": "2024-08-08",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 978,
+  "fecha": "2024-08-14",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 979,
+  "fecha": "2024-08-21",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 980,
+  "fecha": "2024-08-06",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 981,
+  "fecha": "2024-08-16",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 982,
+  "fecha": "2024-09-02",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 983,
+  "fecha": "2024-09-28",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 984,
+  "fecha": "2024-09-06",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 985,
+  "fecha": "2024-09-07",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 986,
+  "fecha": "2024-09-12",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 987,
+  "fecha": "2024-09-10",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 988,
+  "fecha": "2024-09-27",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 989,
+  "fecha": "2024-09-10",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 990,
+  "fecha": "2024-09-20",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 991,
+  "fecha": "2024-09-07",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 992,
+  "fecha": "2024-10-06",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 993,
+  "fecha": "2024-10-02",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 994,
+  "fecha": "2024-10-11",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 995,
+  "fecha": "2024-10-06",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 996,
+  "fecha": "2024-10-24",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 997,
+  "fecha": "2024-10-26",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 998,
+  "fecha": "2024-10-20",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 999,
+  "fecha": "2024-10-15",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Productos agotados y nadie sabía cuándo llegaban"
+ },
+ {
+  "resena_id": 1000,
+  "fecha": "2024-10-19",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Encontré todo lo que necesitaba, muy recomendado"
+ },
+ {
+  "resena_id": 1001,
+  "fecha": "2024-10-17",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 5,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 1002,
+  "fecha": "2024-10-08",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Mala atención en caja, filas muy largas"
+ },
+ {
+  "resena_id": 1003,
+  "fecha": "2024-10-20",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 1004,
+  "fecha": "2024-10-08",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 1005,
+  "fecha": "2024-11-08",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "Muy caro comparado con otros supermercados"
+ },
+ {
+  "resena_id": 1006,
+  "fecha": "2024-11-20",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 1,
+  "texto": "Los precios subieron mucho, está caro"
+ },
+ {
+  "resena_id": 1007,
+  "fecha": "2024-11-16",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "El personal fue grosero y lento"
+ },
+ {
+  "resena_id": 1008,
+  "fecha": "2024-11-02",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Buenos precios y mucha variedad"
+ },
+ {
+  "resena_id": 1009,
+  "fecha": "2024-11-01",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Tienda limpia y ordenada, volveré"
+ },
+ {
+  "resena_id": 1010,
+  "fecha": "2024-11-06",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 1011,
+  "fecha": "2024-11-12",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 3,
+  "texto": "La entrega llegó tarde y el producto incompleto"
+ },
+ {
+  "resena_id": 1012,
+  "fecha": "2024-11-02",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 1013,
+  "fecha": "2024-12-17",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Excelente atención, el personal fue muy amable"
+ },
+ {
+  "resena_id": 1014,
+  "fecha": "2024-12-18",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Muy buena experiencia de compra, rápida y fácil"
+ },
+ {
+  "resena_id": 1015,
+  "fecha": "2024-12-05",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 1016,
+  "fecha": "2024-12-22",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 3,
+  "texto": "Los estantes de aseo estaban vacíos, mala experiencia"
+ },
+ {
+  "resena_id": 1017,
+  "fecha": "2024-12-09",
+  "tienda": "Villavicencio",
+  "canal": "Online",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 1018,
+  "fecha": "2024-12-25",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 5,
+  "texto": "La entrega llegó rápido y en perfecto estado"
+ },
+ {
+  "resena_id": 1019,
+  "fecha": "2024-12-04",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Me atendieron rápido en caja"
+ },
+ {
+  "resena_id": 1020,
+  "fecha": "2024-12-07",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "No había el producto que buscaba, estaba agotado otra vez"
+ },
+ {
+  "resena_id": 1021,
+  "fecha": "2024-12-25",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 4,
+  "texto": "Las promociones valieron la pena, excelente"
+ },
+ {
+  "resena_id": 1022,
+  "fecha": "2024-12-23",
+  "tienda": "Villavicencio",
+  "canal": "Tienda",
+  "calificacion": 2,
+  "texto": "No había el producto que buscaba, estaba agotado otra vez"
+ }
+]
